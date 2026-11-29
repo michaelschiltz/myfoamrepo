@@ -404,3 +404,9 @@ Project hub for the book. Atomic notes hang off both this project MOC and a them
 - [[The absorbing barrier is a second route to the hypothesis not a sharpening of the first]]
 - [[Retained surplus gives a form a multiplicative trajectory of its own]]
 - [[Shielding raises the variance an entity can carry]]
+
+## Notes — Inwood Stoic readers
+
+- [[Musonius's bee dies alone - the Stoic hive argued from the member's ruin]]
+- [[Antipater sorts communities by the Stoic theory of mixture]]
+- [[Hierocles values brothers for cooperating at a distance]]

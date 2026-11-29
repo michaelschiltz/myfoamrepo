@@ -49,7 +49,7 @@ The Part 2 WP1 session's *ideas* are written as atomic notes (below) and kept un
 
 ## Notes (epigraph and the Stoic loci)
 
-- [[Stoic loci on cooperation - only two argue from interdependence]] — the candidate passages sorted by whether they argue interdependence or mere membership, with the objection a classicist will raise and the case for citing *Meditations* 6.42 alongside the retained 6.54
+- [[Stoic loci on cooperation - few argue from interdependence]] — the candidate passages sorted by whether they argue interdependence or mere membership, with the objection a classicist will raise and the case for citing *Meditations* 6.42 alongside the retained 6.54
 - [[Extending a pool along kin proximity buys N without buying decorrelation]] — the constraint the Hierocles passage exposes, and the coding consequence it hands Objective 1
 - [[The hexagon is optimal only among neighbours]] — the comb as the material object behind 6.54: optimum on the configuration, enjoyed by each cell severally; an emblem of cost-sharing, not of the time-average mechanism
 
@@ -83,3 +83,8 @@ The Part 2 WP1 session's *ideas* are written as atomic notes (below) and kept un
 
 - [[Model-read mathematical manuscripts - Godel had a proof checker, Lighthouse a false-positive protocol]] — two outside precedents for model reading under external verification; the blind-coding design does the work Coq does for von Plato
 - [[Two blind model transcribers agree where both are wrong - agreement is not a reference]] — first measured transcription error rates of the protocol (ER-0023, ER-0024), and why agreement between model readers is not a reference
+
+## Added 2026-11-29 — the Inwood Stoic readers
+
+- [[Stoic loci on cooperation - few argue from interdependence]] — revised; 6.54 stays the epigraph, and the verification status of every locus is now recorded
+- [[Musonius's bee dies alone - the Stoic hive argued from the member's ruin]] — one sentence beside 6.42 in Objective 1's prose, after the Greek is checked

@@ -43,6 +43,8 @@ The *ie* is the institutional case closest to the hive's route: a household foun
 - [[The fictive household supplied partition and perpetuity without legal personality]]
 - [[Arthur's lock-in and capital lock-in are different objects]]
 - [[Mandeville's hive is the game-theoretic hive]]
+- [[Musonius's bee dies alone - the Stoic hive argued from the member's ruin]] — the Stoic bee spent on the conjugal household as the city's defence
+- [[Antipater sorts communities by the Stoic theory of mixture]] — heap, total blending, fusion: a vocabulary for a unit whose members persist
 - [[MOC - Entity-shielding and corporate forms]]
 - [[MOC - HistorEE]]
 

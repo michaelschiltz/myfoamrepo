@@ -38,7 +38,7 @@ Clejan, Congleton and Lerch 2022 define the emergent group fitness as the domina
 - [[The growth-rate criterion is asymptotic and the horizon comparison cuts both ways]]
 - [[Pooling raises the rate and individuation draws the boundary]]
 - [[Pooling approaches the infinite ensemble and perpetual succession the infinite horizon]]
-- [[Stoic loci on cooperation - only two argue from interdependence]]
+- [[Stoic loci on cooperation - few argue from interdependence]]
 - [[MOC - Ergodicity and the time-ensemble distinction]]
 - [[MOC - Defending the ergodicity claim]]
 - [[MOC - HistorEE]]

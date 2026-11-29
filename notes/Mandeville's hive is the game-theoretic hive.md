@@ -21,11 +21,12 @@ status: seed
 
 ## Consequences
 
-The epigraph is not neutral, and one sentence in Part 1 acknowledging the rival hive would forestall a reader who knows Mandeville [decide after reading Dale 2026]. And Rodgers's warning against naturalising analogies is the historian's version of Cremer and Sixt's insistence on phenomenological analogy ([[Social immunity is a consequence of individuation not evidence for it]]): the hive is to be used as the image of a formal structure, and said to be one. [[Stoic loci on cooperation - only two argue from interdependence]] already separates membership loci from interdependence loci; Mandeville belongs to neither, which is why he is the true opponent.
+The epigraph is not neutral, and one sentence in Part 1 acknowledging the rival hive would forestall a reader who knows Mandeville [decide after reading Dale 2026]. And Rodgers's warning against naturalising analogies is the historian's version of Cremer and Sixt's insistence on phenomenological analogy ([[Social immunity is a consequence of individuation not evidence for it]]): the hive is to be used as the image of a formal structure, and said to be one. [[Stoic loci on cooperation - few argue from interdependence]] already separates membership loci from interdependence loci; Mandeville belongs to neither, which is why he is the true opponent.
 
 ## Links
 
-- [[Stoic loci on cooperation - only two argue from interdependence]]
+- [[Stoic loci on cooperation - few argue from interdependence]]
+- [[Musonius's bee dies alone - the Stoic hive argued from the member's ruin]] — the Stoic counter-position: a self-interested creature is a wolf, and wolves make no hive
 - [[Endogenous games rewrite the rules but never the player]]
 - [[Darwin's bee series is a space-for-time substitution that licenses possibility not pathway]]
 - [[Fitness decoupling may be a short-horizon artefact]]

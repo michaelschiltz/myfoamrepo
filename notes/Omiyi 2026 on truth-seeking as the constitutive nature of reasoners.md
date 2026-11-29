@@ -39,7 +39,7 @@ Source note. A philosophy-of-alignment preprint, circulated by Peters on 27 Nove
 - **Correlated ruin.** "Correlated ruin is worse than individual ruin, since no one survives to record the lesson" (p. 22). The first clause is [[Pooling's sign is set by the correlation of its baskets]] and [[A perfectly correlated peril leaves only the time average]]. The second clause links to [[The record of non-survivors survives where failure was administered]]. Omiyi treats the corpus of others' mistakes as given; the archive survey shows that specific institutions produce it, and only where failure was administered.
 - **Reversibility in place of discounting (§9, pp. 19–20).** Omiyi explicitly declines to rest the preservation of correctors on discounting. He rests it on the asymmetry between a cost that can be recovered and a loss that cannot. That is an ordering, not a maximand, as in [[Under absorption the time-average criterion is an ordering not a maximand]].
 - **Decorrelated correctors.** §11.1's rule — agreement among correctors who share a method, training or source is not independent corroboration (pp. 25–26) — is the vault's working rule in [[Two blind model transcribers agree where both are wrong - agreement is not a reference]].
-- **Stoic loci.** *Meditations* 4.4, 5.16, 7.9 and 7.13 (pp. 24, 31) are all membership loci by the classification in [[Stoic loci on cooperation - only two argue from interdependence]], and none is in its census. Omiyi notes the parallel "without being leaned on" (p. 24), which matches the vault's verdict. Add them if the census is revised.
+- **Stoic loci.** *Meditations* 4.4, 5.16, 7.9 and 7.13 (pp. 24, 31) are all membership loci by the classification in [[Stoic loci on cooperation - few argue from interdependence]], and none is in its census. Omiyi notes the parallel "without being leaned on" (p. 24), which matches the vault's verdict. Add them if the census is revised.
 
 ## Luhmann
 
@@ -65,7 +65,7 @@ Not citable in the application: it is unrefereed, it belongs to a self-published
 - [[The record of non-survivors survives where failure was administered]]
 - [[Taleb reads survival as evidence about the survivor and we read it as evidence about the filter]]
 - [[Two blind model transcribers agree where both are wrong - agreement is not a reference]]
-- [[Stoic loci on cooperation - only two argue from interdependence]]
+- [[Stoic loci on cooperation - few argue from interdependence]]
 - [[MOC - Defending the ergodicity claim]]
 - [[MOC - Ergodicity and the time-ensemble distinction]]
 - [[MOC - HistorEE]]

@@ -32,7 +32,7 @@ Hales's argument (see [[Hales 2001 - the honeycomb theorem and the architecture 
 
 ## The epigraph reading
 
-*Meditations* 6.54 — τὸ τῷ σμήνει μὴ συμφέρον οὐδὲ τῇ μελίσσῃ συμφέρει [verify] — is retained because it states the alignment of collective and individual advantage directly ([[Stoic loci on cooperation - only two argue from interdependence]]). The comb is the material object behind the image, and it shows the alignment without altruism: no cell sacrifices for the comb; each is cheaper in it. That is the structure of the pooling proposition — the case for cooperation never passes through obligation — and it is cognate with Seneca's arch (*Ep.* 95.53), which also stands by mutual pressure, more than with the membership loci.
+*Meditations* 6.54 — τὸ τῷ σμήνει μὴ συμφέρον οὐδὲ τῇ μελίσσῃ συμφέρει [verify] — is retained because it states the alignment of collective and individual advantage directly ([[Stoic loci on cooperation - few argue from interdependence]]). The comb is the material object behind the image, and it shows the alignment without altruism: no cell sacrifices for the comb; each is cheaper in it. That is the structure of the pooling proposition — the case for cooperation never passes through obligation — and it is cognate with Seneca's arch (*Ep.* 95.53), which also stands by mutual pressure, more than with the membership loci.
 
 ## What the image can and cannot carry
 
@@ -44,7 +44,7 @@ Two limits remain. The image still has no barrier and no correlation structure i
 
 ## Links
 
-- [[Stoic loci on cooperation - only two argue from interdependence]]
+- [[Stoic loci on cooperation - few argue from interdependence]]
 - [[Hales 2001 - the honeycomb theorem and the architecture of its proof]]
 - [[Practice answers the problem as posed and the proof says which problem that was]]
 - [[Time-average optimization is a survivorship property not an intention]]

@@ -60,7 +60,7 @@ The analogy with the Gigerenzer–Taleb pairing in Part 1 is legitimate only as 
 - [[Jensen supplies the gap but only the dynamic privileges the logarithm]]
 - [[Absorption without ergodicity economics is just ruin theory]]
 - [[Doctrine has been read as subsistence protection but never through the time average]]
-- [[Stoic loci on cooperation - only two argue from interdependence]]
+- [[Stoic loci on cooperation - few argue from interdependence]]
 - [[MOC - Defending the ergodicity claim]]
 - [[MOC - Historiography and method]]
 - [[MOC - HistorEE]]

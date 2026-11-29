@@ -38,7 +38,7 @@ The test of individuation in a historical form becomes, in part: does a member's
 - [[Three immune functions mark a pool that has become a person]]
 - [[The hive models the corporation's emergent layer not the route by which it formed]]
 - [[Fitness decoupling may be a short-horizon artefact]]
-- [[Stoic loci on cooperation - only two argue from interdependence]]
+- [[Stoic loci on cooperation - few argue from interdependence]]
 - [[Vanhoyweghen Verbeken and Ginis 2026 on absorbing boundaries]]
 - [[MOC - Entity-shielding and corporate forms]]
 - [[MOC - Ergodicity and the time-ensemble distinction]]
