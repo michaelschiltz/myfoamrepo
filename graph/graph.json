@@ -257,7 +257,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Absorbing barrier",
-      "value": 63,
+      "value": 64,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -375,6 +375,15 @@
       "group": "seed",
       "label": "Antifragility is defined by an ensemble Jensen gap",
       "value": 24,
+      "color": "#e6ab02",
+      "shape": "dot"
+    },
+    {
+      "id": "Antipater sorts communities by the Stoic theory of mixture",
+      "type": "permanent",
+      "group": "seed",
+      "label": "Antipater sorts communities by the Stoic theory of mixture",
+      "value": 18,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -1427,7 +1436,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Diversification runs across bottoms not across partners",
-      "value": 27,
+      "value": 28,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -1670,7 +1679,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Extending a pool along kin proximity buys N without buying decorrelation",
-      "value": 23,
+      "value": 28,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -2080,6 +2089,15 @@
       "shape": "dot"
     },
     {
+      "id": "Hierocles values brothers for cooperating at a distance",
+      "type": "permanent",
+      "group": "seed",
+      "label": "Hierocles values brothers for cooperating at a distance",
+      "value": 16,
+      "color": "#e6ab02",
+      "shape": "dot"
+    },
+    {
       "id": "Hierro Anibarro 2005 on the asiento de averia and the privileged company",
       "type": "source",
       "group": "source",
@@ -2228,7 +2246,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Individuation moves the absorbing barrier from the member to the unit",
-      "value": 33,
+      "value": 35,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -2561,7 +2579,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Legal scaffolding gives a pool collective properties it does not yet own",
-      "value": 18,
+      "value": 19,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -2651,7 +2669,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Mandeville's hive is the game-theoretic hive",
-      "value": 14,
+      "value": 18,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -2778,6 +2796,15 @@
       "group": "seed",
       "label": "Multiplicative amplification is indifferent to what it amplifies",
       "value": 20,
+      "color": "#e6ab02",
+      "shape": "dot"
+    },
+    {
+      "id": "Musonius's bee dies alone - the Stoic hive argued from the member's ruin",
+      "type": "permanent",
+      "group": "seed",
+      "label": "Musonius's bee dies alone - the Stoic hive argued from the member's ruin",
+      "value": 23,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -3191,7 +3218,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Perpetual succession redefines the unit of survival from a line to a union of lines",
-      "value": 23,
+      "value": 25,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -3290,7 +3317,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Pooling raises the rate and individuation draws the boundary",
-      "value": 35,
+      "value": 36,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -3299,7 +3326,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Pooling's sign is set by the correlation of its baskets",
-      "value": 69,
+      "value": 70,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -4172,7 +4199,7 @@
       "type": "source",
       "group": "source",
       "label": "Stoic loci on cooperation - only two argue from interdependence",
-      "value": 22,
+      "value": 40,
       "color": "#7570b3",
       "shape": "dot"
     },
@@ -5009,7 +5036,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "The hexagon is optimal only among neighbours",
-      "value": 30,
+      "value": 31,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -5018,7 +5045,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "The hive models the corporation's emergent layer not the route by which it formed",
-      "value": 27,
+      "value": 33,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -5027,7 +5054,7 @@
       "type": "permanent",
       "group": "stub",
       "label": "The ie as entity-shielding",
-      "value": 27,
+      "value": 28,
       "color": "#666666",
       "shape": "dot"
     },
@@ -5657,7 +5684,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Under absorption pooling raises the probability of ruin to the power of the pool",
-      "value": 61,
+      "value": 63,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -5981,7 +6008,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - ERC Synergy Grant",
-      "value": 93,
+      "value": 96,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -5990,7 +6017,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - Entity-shielding and corporate forms",
-      "value": 175,
+      "value": 177,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -6044,7 +6071,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - HistorEE",
-      "value": 627,
+      "value": 633,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -6116,7 +6143,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - Risk-sharing vs risk-pricing",
-      "value": 231,
+      "value": 236,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -7809,6 +7836,38 @@
     {
       "from": "Antifragility is defined by an ensemble Jensen gap",
       "to": "Time-average"
+    },
+    {
+      "from": "Antipater sorts communities by the Stoic theory of mixture",
+      "to": "MOC - Entity-shielding and corporate forms"
+    },
+    {
+      "from": "Antipater sorts communities by the Stoic theory of mixture",
+      "to": "MOC - HistorEE"
+    },
+    {
+      "from": "Antipater sorts communities by the Stoic theory of mixture",
+      "to": "Musonius's bee dies alone - the Stoic hive argued from the member's ruin"
+    },
+    {
+      "from": "Antipater sorts communities by the Stoic theory of mixture",
+      "to": "Perpetual succession redefines the unit of survival from a line to a union of lines"
+    },
+    {
+      "from": "Antipater sorts communities by the Stoic theory of mixture",
+      "to": "Pooling raises the rate and individuation draws the boundary"
+    },
+    {
+      "from": "Antipater sorts communities by the Stoic theory of mixture",
+      "to": "Stoic loci on cooperation - only two argue from interdependence"
+    },
+    {
+      "from": "Antipater sorts communities by the Stoic theory of mixture",
+      "to": "The hive models the corporation's emergent layer not the route by which it formed"
+    },
+    {
+      "from": "Antipater sorts communities by the Stoic theory of mixture",
+      "to": "The ie as entity-shielding"
     },
     {
       "from": "Antiquarian booksellers - the top tier and where economic history sits",
@@ -12124,6 +12183,10 @@
     },
     {
       "from": "Extending a pool along kin proximity buys N without buying decorrelation",
+      "to": "Hierocles values brothers for cooperating at a distance"
+    },
+    {
+      "from": "Extending a pool along kin proximity buys N without buying decorrelation",
       "to": "MOC - HistorEE"
     },
     {
@@ -13633,6 +13696,30 @@
     {
       "from": "Het Utrechts Archief",
       "to": "Stadsarchief Amsterdam - the notarial archive"
+    },
+    {
+      "from": "Hierocles values brothers for cooperating at a distance",
+      "to": "Diversification runs across bottoms not across partners"
+    },
+    {
+      "from": "Hierocles values brothers for cooperating at a distance",
+      "to": "Extending a pool along kin proximity buys N without buying decorrelation"
+    },
+    {
+      "from": "Hierocles values brothers for cooperating at a distance",
+      "to": "MOC - HistorEE"
+    },
+    {
+      "from": "Hierocles values brothers for cooperating at a distance",
+      "to": "MOC - Risk-sharing vs risk-pricing"
+    },
+    {
+      "from": "Hierocles values brothers for cooperating at a distance",
+      "to": "Pooling's sign is set by the correlation of its baskets"
+    },
+    {
+      "from": "Hierocles values brothers for cooperating at a distance",
+      "to": "Stoic loci on cooperation - only two argue from interdependence"
     },
     {
       "from": "Hierro Anibarro 2005 on the asiento de averia and the privileged company",
@@ -16416,6 +16503,10 @@
     },
     {
       "from": "MOC - ERC Synergy Grant",
+      "to": "Musonius's bee dies alone - the Stoic hive argued from the member's ruin"
+    },
+    {
+      "from": "MOC - ERC Synergy Grant",
       "to": "Nothing in the ergodic theorem fails in geometric Brownian motion"
     },
     {
@@ -16505,6 +16596,10 @@
     {
       "from": "MOC - Entity-shielding and corporate forms",
       "to": "Absorption is a path-dependence mechanism distinct from reinforcement"
+    },
+    {
+      "from": "MOC - Entity-shielding and corporate forms",
+      "to": "Antipater sorts communities by the Stoic theory of mixture"
     },
     {
       "from": "MOC - Entity-shielding and corporate forms",
@@ -17912,6 +18007,10 @@
     },
     {
       "from": "MOC - HistorEE",
+      "to": "Antipater sorts communities by the Stoic theory of mixture"
+    },
+    {
+      "from": "MOC - HistorEE",
       "to": "Arrow-Debreu dissolves time rather than neglecting it"
     },
     {
@@ -18116,6 +18215,10 @@
     },
     {
       "from": "MOC - HistorEE",
+      "to": "Hierocles values brothers for cooperating at a distance"
+    },
+    {
+      "from": "MOC - HistorEE",
       "to": "Hierro Anibarro 2005 on the asiento de averia and the privileged company"
     },
     {
@@ -18213,6 +18316,10 @@
     {
       "from": "MOC - HistorEE",
       "to": "More than the sum requires a non-additive aggregation rule"
+    },
+    {
+      "from": "MOC - HistorEE",
+      "to": "Musonius's bee dies alone - the Stoic hive argued from the member's ruin"
     },
     {
       "from": "MOC - HistorEE",
@@ -20096,6 +20203,10 @@
     },
     {
       "from": "MOC - Risk-sharing vs risk-pricing",
+      "to": "Hierocles values brothers for cooperating at a distance"
+    },
+    {
+      "from": "MOC - Risk-sharing vs risk-pricing",
       "to": "Insurance is a split-off from the sea loan not a coordinate mechanism"
     },
     {
@@ -20129,6 +20240,10 @@
     {
       "from": "MOC - Risk-sharing vs risk-pricing",
       "to": "Monte delle doti coding session 2026-10-15"
+    },
+    {
+      "from": "MOC - Risk-sharing vs risk-pricing",
+      "to": "Musonius's bee dies alone - the Stoic hive argued from the member's ruin"
     },
     {
       "from": "MOC - Risk-sharing vs risk-pricing",
@@ -20812,6 +20927,10 @@
     },
     {
       "from": "Mandeville's hive is the game-theoretic hive",
+      "to": "Musonius's bee dies alone - the Stoic hive argued from the member's ruin"
+    },
+    {
+      "from": "Mandeville's hive is the game-theoretic hive",
       "to": "Social immunity is a consequence of individuation not evidence for it"
     },
     {
@@ -21205,6 +21324,46 @@
     {
       "from": "Multiplicative amplification is indifferent to what it amplifies",
       "to": "The ascent narrative is the Jensen error as historiography"
+    },
+    {
+      "from": "Musonius's bee dies alone - the Stoic hive argued from the member's ruin",
+      "to": "Absorbing barrier"
+    },
+    {
+      "from": "Musonius's bee dies alone - the Stoic hive argued from the member's ruin",
+      "to": "Antipater sorts communities by the Stoic theory of mixture"
+    },
+    {
+      "from": "Musonius's bee dies alone - the Stoic hive argued from the member's ruin",
+      "to": "Individuation moves the absorbing barrier from the member to the unit"
+    },
+    {
+      "from": "Musonius's bee dies alone - the Stoic hive argued from the member's ruin",
+      "to": "MOC - ERC Synergy Grant"
+    },
+    {
+      "from": "Musonius's bee dies alone - the Stoic hive argued from the member's ruin",
+      "to": "MOC - HistorEE"
+    },
+    {
+      "from": "Musonius's bee dies alone - the Stoic hive argued from the member's ruin",
+      "to": "MOC - Risk-sharing vs risk-pricing"
+    },
+    {
+      "from": "Musonius's bee dies alone - the Stoic hive argued from the member's ruin",
+      "to": "Mandeville's hive is the game-theoretic hive"
+    },
+    {
+      "from": "Musonius's bee dies alone - the Stoic hive argued from the member's ruin",
+      "to": "Stoic loci on cooperation - only two argue from interdependence"
+    },
+    {
+      "from": "Musonius's bee dies alone - the Stoic hive argued from the member's ruin",
+      "to": "The hive models the corporation's emergent layer not the route by which it formed"
+    },
+    {
+      "from": "Musonius's bee dies alone - the Stoic hive argued from the member's ruin",
+      "to": "Under absorption pooling raises the probability of ruin to the power of the pool"
     },
     {
       "from": "NDL transmission service for individuals - the residency wall",
@@ -25944,6 +26103,22 @@
     },
     {
       "from": "Stoic loci on cooperation - only two argue from interdependence",
+      "to": "Antipater sorts communities by the Stoic theory of mixture"
+    },
+    {
+      "from": "Stoic loci on cooperation - only two argue from interdependence",
+      "to": "Extending a pool along kin proximity buys N without buying decorrelation"
+    },
+    {
+      "from": "Stoic loci on cooperation - only two argue from interdependence",
+      "to": "Hierocles values brothers for cooperating at a distance"
+    },
+    {
+      "from": "Stoic loci on cooperation - only two argue from interdependence",
+      "to": "Legal scaffolding gives a pool collective properties it does not yet own"
+    },
+    {
+      "from": "Stoic loci on cooperation - only two argue from interdependence",
       "to": "MOC - ERC Synergy Grant"
     },
     {
@@ -25953,6 +26128,14 @@
     {
       "from": "Stoic loci on cooperation - only two argue from interdependence",
       "to": "MOC - Risk-sharing vs risk-pricing"
+    },
+    {
+      "from": "Stoic loci on cooperation - only two argue from interdependence",
+      "to": "Mandeville's hive is the game-theoretic hive"
+    },
+    {
+      "from": "Stoic loci on cooperation - only two argue from interdependence",
+      "to": "Musonius's bee dies alone - the Stoic hive argued from the member's ruin"
     },
     {
       "from": "Stoic loci on cooperation - only two argue from interdependence",
@@ -29172,6 +29355,10 @@
     },
     {
       "from": "The hive models the corporation's emergent layer not the route by which it formed",
+      "to": "Antipater sorts communities by the Stoic theory of mixture"
+    },
+    {
+      "from": "The hive models the corporation's emergent layer not the route by which it formed",
       "to": "Arthur's lock-in and capital lock-in are different objects"
     },
     {
@@ -29193,6 +29380,10 @@
     {
       "from": "The hive models the corporation's emergent layer not the route by which it formed",
       "to": "Mandeville's hive is the game-theoretic hive"
+    },
+    {
+      "from": "The hive models the corporation's emergent layer not the route by which it formed",
+      "to": "Musonius's bee dies alone - the Stoic hive argued from the member's ruin"
     },
     {
       "from": "The hive models the corporation's emergent layer not the route by which it formed",

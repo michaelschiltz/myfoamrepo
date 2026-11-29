@@ -43,6 +43,7 @@ digraph vault {
   "An absorbing barrier breaks ergodicity by construction" [fillcolor="#e6ab02", fontcolor=white, shape=ellipse];
   "Answering EU's failures with more psychology instantiates the complaint" [fillcolor="#e6ab02", fontcolor=white, shape=ellipse];
   "Antifragility is defined by an ensemble Jensen gap" [fillcolor="#e6ab02", fontcolor=white, shape=ellipse];
+  "Antipater sorts communities by the Stoic theory of mixture" [fillcolor="#e6ab02", fontcolor=white, shape=ellipse];
   "Antiquarian booksellers - the top tier and where economic history sits" [fillcolor="#66a61e", fontcolor=white, shape=ellipse];
   "Antwerp schepenregisters and the regesten" [fillcolor="#66a61e", fontcolor=white, shape=ellipse];
   "Archief Ieper - one charter and five accounts" [fillcolor="#66a61e", fontcolor=white, shape=ellipse];
@@ -232,6 +233,7 @@ digraph vault {
   "Harris 2020 on the late plurality of limited liability" [fillcolor="#7570b3", fontcolor=white, shape=ellipse];
   "Het Scheepvaartmuseum - Amsterdam" [fillcolor="#66a61e", fontcolor=white, shape=ellipse];
   "Het Utrechts Archief" [fillcolor="#66a61e", fontcolor=white, shape=ellipse];
+  "Hierocles values brothers for cooperating at a distance" [fillcolor="#e6ab02", fontcolor=white, shape=ellipse];
   "Hierro Anibarro 2005 on the asiento de averia and the privileged company" [fillcolor="#7570b3", fontcolor=white, shape=ellipse];
   "Historiographical Institute - the Shiryo Hensanjo and the Dai Nihon series" [fillcolor="#66a61e", fontcolor=white, shape=ellipse];
   "Historisches Archiv der Stadt Koln and the 2009 collapse" [fillcolor="#66a61e", fontcolor=white, shape=ellipse];
@@ -310,6 +312,7 @@ digraph vault {
   "More than the sum requires a non-additive aggregation rule" [fillcolor="#e6ab02", fontcolor=white, shape=ellipse];
   "Muhallefat and musadere - confiscation as an archive" [fillcolor="#66a61e", fontcolor=white, shape=ellipse];
   "Multiplicative amplification is indifferent to what it amplifies" [fillcolor="#e6ab02", fontcolor=white, shape=ellipse];
+  "Musonius's bee dies alone - the Stoic hive argued from the member's ruin" [fillcolor="#e6ab02", fontcolor=white, shape=ellipse];
   "NDL transmission service for individuals - the residency wall" [fillcolor="#66a61e", fontcolor=white, shape=ellipse];
   "NIJL Archives - the Shiryokan village and merchant fonds" [fillcolor="#66a61e", fontcolor=white, shape=ellipse];
   "NIJL Kokusho Database - the classical books union layer" [fillcolor="#66a61e", fontcolor=white, shape=ellipse];
@@ -1093,6 +1096,14 @@ digraph vault {
   "Antifragility is defined by an ensemble Jensen gap" -> "Taleb 2012 on antifragility - loci for the time-ensemble distinction";
   "Antifragility is defined by an ensemble Jensen gap" -> "Taleb reads survival as evidence about the survivor and we read it as evidence about the filter";
   "Antifragility is defined by an ensemble Jensen gap" -> "Time-average";
+  "Antipater sorts communities by the Stoic theory of mixture" -> "MOC - Entity-shielding and corporate forms";
+  "Antipater sorts communities by the Stoic theory of mixture" -> "MOC - HistorEE";
+  "Antipater sorts communities by the Stoic theory of mixture" -> "Musonius's bee dies alone - the Stoic hive argued from the member's ruin";
+  "Antipater sorts communities by the Stoic theory of mixture" -> "Perpetual succession redefines the unit of survival from a line to a union of lines";
+  "Antipater sorts communities by the Stoic theory of mixture" -> "Pooling raises the rate and individuation draws the boundary";
+  "Antipater sorts communities by the Stoic theory of mixture" -> "Stoic loci on cooperation - only two argue from interdependence";
+  "Antipater sorts communities by the Stoic theory of mixture" -> "The hive models the corporation's emergent layer not the route by which it formed";
+  "Antipater sorts communities by the Stoic theory of mixture" -> "The ie as entity-shielding";
   "Antiquarian booksellers - the top tier and where economic history sits" -> "Isqa reading list to acquire";
   "Antiquarian booksellers - the top tier and where economic history sits" -> "MOC - Acquisitions and the antiquarian trade";
   "Antiquarian booksellers - the top tier and where economic history sits" -> "MOC - Digitisation and text recognition";
@@ -2171,6 +2182,7 @@ digraph vault {
   "Extending a pool along kin proximity buys N without buying decorrelation" -> "A perfectly correlated peril leaves only the time average";
   "Extending a pool along kin proximity buys N without buying decorrelation" -> "Absorbing barrier";
   "Extending a pool along kin proximity buys N without buying decorrelation" -> "Forms are not independent observations when a village runs a portfolio";
+  "Extending a pool along kin proximity buys N without buying decorrelation" -> "Hierocles values brothers for cooperating at a distance";
   "Extending a pool along kin proximity buys N without buying decorrelation" -> "MOC - HistorEE";
   "Extending a pool along kin proximity buys N without buying decorrelation" -> "MOC - Risk-sharing vs risk-pricing";
   "Extending a pool along kin proximity buys N without buying decorrelation" -> "Perpetual succession redefines the unit of survival from a line to a union of lines";
@@ -2549,6 +2561,12 @@ digraph vault {
   "Het Utrechts Archief" -> "MOC - Dutch archives";
   "Het Utrechts Archief" -> "Noord-Hollands Archief - Haarlem";
   "Het Utrechts Archief" -> "Stadsarchief Amsterdam - the notarial archive";
+  "Hierocles values brothers for cooperating at a distance" -> "Diversification runs across bottoms not across partners";
+  "Hierocles values brothers for cooperating at a distance" -> "Extending a pool along kin proximity buys N without buying decorrelation";
+  "Hierocles values brothers for cooperating at a distance" -> "MOC - HistorEE";
+  "Hierocles values brothers for cooperating at a distance" -> "MOC - Risk-sharing vs risk-pricing";
+  "Hierocles values brothers for cooperating at a distance" -> "Pooling's sign is set by the correlation of its baskets";
+  "Hierocles values brothers for cooperating at a distance" -> "Stoic loci on cooperation - only two argue from interdependence";
   "Hierro Anibarro 2005 on the asiento de averia and the privileged company" -> "Entity-shielding";
   "Hierro Anibarro 2005 on the asiento de averia and the privileged company" -> "Harris 2020 on the late plurality of limited liability";
   "Hierro Anibarro 2005 on the asiento de averia and the privileged company" -> "MOC - ERC Synergy Grant";
@@ -3244,6 +3262,7 @@ digraph vault {
   "MOC - ERC Synergy Grant" -> "MOC - Islamic contract doctrine";
   "MOC - ERC Synergy Grant" -> "Mandeville's hive is the game-theoretic hive";
   "MOC - ERC Synergy Grant" -> "Model-read mathematical manuscripts - Godel had a proof checker, Lighthouse a false-positive protocol";
+  "MOC - ERC Synergy Grant" -> "Musonius's bee dies alone - the Stoic hive argued from the member's ruin";
   "MOC - ERC Synergy Grant" -> "Nothing in the ergodic theorem fails in geometric Brownian motion";
   "MOC - ERC Synergy Grant" -> "Persistence samples are conditioned on non-absorption";
   "MOC - ERC Synergy Grant" -> "Retrodiction fails on non-invertibility not on induction";
@@ -3267,6 +3286,7 @@ digraph vault {
   "MOC - Entity-shielding and corporate forms" -> "A pledge secures an obligation and does not enlarge it";
   "MOC - Entity-shielding and corporate forms" -> "A scheme for extending the entity census";
   "MOC - Entity-shielding and corporate forms" -> "Absorption is a path-dependence mechanism distinct from reinforcement";
+  "MOC - Entity-shielding and corporate forms" -> "Antipater sorts communities by the Stoic theory of mixture";
   "MOC - Entity-shielding and corporate forms" -> "Arthur's lock-in and capital lock-in are different objects";
   "MOC - Entity-shielding and corporate forms" -> "Barcelona law kept the commendatary's creditors off the comanda goods";
   "MOC - Entity-shielding and corporate forms" -> "Comanda coding collated with the editors' study 2026-11-01";
@@ -3618,6 +3638,7 @@ digraph vault {
   "MOC - HistorEE" -> "Among isoelastic transforms only the logarithm has no boundary";
   "MOC - HistorEE" -> "Answering EU's failures with more psychology instantiates the complaint";
   "MOC - HistorEE" -> "Antifragility is defined by an ensemble Jensen gap";
+  "MOC - HistorEE" -> "Antipater sorts communities by the Stoic theory of mixture";
   "MOC - HistorEE" -> "Arrow-Debreu dissolves time rather than neglecting it";
   "MOC - HistorEE" -> "Arthur's lock-in and capital lock-in are different objects";
   "MOC - HistorEE" -> "Attractor selection bounds what a persistence design can resolve";
@@ -3669,6 +3690,7 @@ digraph vault {
   "MOC - HistorEE" -> "Guard against reverse-teleology";
   "MOC - HistorEE" -> "Hales 2001 - the honeycomb theorem and the architecture of its proof";
   "MOC - HistorEE" -> "Harmless irrationality and costly ritual are licensed on opposite grounds";
+  "MOC - HistorEE" -> "Hierocles values brothers for cooperating at a distance";
   "MOC - HistorEE" -> "Hierro Anibarro 2005 on the asiento de averia and the privileged company";
   "MOC - HistorEE" -> "Hold the rater fixed and vary the evidence";
   "MOC - HistorEE" -> "Hudson 2002 on clean slates as protection of the free population";
@@ -3694,6 +3716,7 @@ digraph vault {
   "MOC - HistorEE" -> "Mare Liberum was a corporate legal weapon";
   "MOC - HistorEE" -> "Monte delle doti coding session 2026-10-15";
   "MOC - HistorEE" -> "More than the sum requires a non-additive aggregation rule";
+  "MOC - HistorEE" -> "Musonius's bee dies alone - the Stoic hive argued from the member's ruin";
   "MOC - HistorEE" -> "Natie and kabu-nakama are a convergence pair";
   "MOC - HistorEE" -> "Natie is a false cognate";
   "MOC - HistorEE" -> "Naviganti - Latin Christendom rejected the sea loan too";
@@ -4164,6 +4187,7 @@ digraph vault {
   "MOC - Risk-sharing vs risk-pricing" -> "Genoese notaries drafted the commenda as equity and Catalan notaries as credit";
   "MOC - Risk-sharing vs risk-pricing" -> "Glaeser and Scheinkman 1998 on interest restrictions as social insurance";
   "MOC - Risk-sharing vs risk-pricing" -> "Hancock 2025 on trust in Barcelona and Mallorca contracts";
+  "MOC - Risk-sharing vs risk-pricing" -> "Hierocles values brothers for cooperating at a distance";
   "MOC - Risk-sharing vs risk-pricing" -> "Insurance is a split-off from the sea loan not a coordinate mechanism";
   "MOC - Risk-sharing vs risk-pricing" -> "Labour exchange is the pooling type the census cannot see";
   "MOC - Risk-sharing vs risk-pricing" -> "Latin law lets the agent mix commended capital and Hanafi law does not";
@@ -4173,6 +4197,7 @@ digraph vault {
   "MOC - Risk-sharing vs risk-pricing" -> "MOC - Islamic contract doctrine";
   "MOC - Risk-sharing vs risk-pricing" -> "Martinez Gijon on the comenda in Spanish law";
   "MOC - Risk-sharing vs risk-pricing" -> "Monte delle doti coding session 2026-10-15";
+  "MOC - Risk-sharing vs risk-pricing" -> "Musonius's bee dies alone - the Stoic hive argued from the member's ruin";
   "MOC - Risk-sharing vs risk-pricing" -> "Naviganti - Latin Christendom rejected the sea loan too";
   "MOC - Risk-sharing vs risk-pricing" -> "Naviganti delayed the priced premium it is credited with dating";
   "MOC - Risk-sharing vs risk-pricing" -> "No security secures against the peril";
@@ -4343,6 +4368,7 @@ digraph vault {
   "Mandeville's hive is the game-theoretic hive" -> "Fitness decoupling may be a short-horizon artefact";
   "Mandeville's hive is the game-theoretic hive" -> "MOC - HistorEE";
   "Mandeville's hive is the game-theoretic hive" -> "MOC - Historiography and method";
+  "Mandeville's hive is the game-theoretic hive" -> "Musonius's bee dies alone - the Stoic hive argued from the member's ruin";
   "Mandeville's hive is the game-theoretic hive" -> "Social immunity is a consequence of individuation not evidence for it";
   "Mandeville's hive is the game-theoretic hive" -> "Stoic loci on cooperation - only two argue from interdependence";
   "Mare Liberum was a corporate legal weapon" -> "Entity-shielding";
@@ -4442,6 +4468,16 @@ digraph vault {
   "Multiplicative amplification is indifferent to what it amplifies" -> "Never let the units slide from instruments to populations";
   "Multiplicative amplification is indifferent to what it amplifies" -> "Reinforcement selects an attractor the ensemble average never occupies";
   "Multiplicative amplification is indifferent to what it amplifies" -> "The ascent narrative is the Jensen error as historiography";
+  "Musonius's bee dies alone - the Stoic hive argued from the member's ruin" -> "Absorbing barrier";
+  "Musonius's bee dies alone - the Stoic hive argued from the member's ruin" -> "Antipater sorts communities by the Stoic theory of mixture";
+  "Musonius's bee dies alone - the Stoic hive argued from the member's ruin" -> "Individuation moves the absorbing barrier from the member to the unit";
+  "Musonius's bee dies alone - the Stoic hive argued from the member's ruin" -> "MOC - ERC Synergy Grant";
+  "Musonius's bee dies alone - the Stoic hive argued from the member's ruin" -> "MOC - HistorEE";
+  "Musonius's bee dies alone - the Stoic hive argued from the member's ruin" -> "MOC - Risk-sharing vs risk-pricing";
+  "Musonius's bee dies alone - the Stoic hive argued from the member's ruin" -> "Mandeville's hive is the game-theoretic hive";
+  "Musonius's bee dies alone - the Stoic hive argued from the member's ruin" -> "Stoic loci on cooperation - only two argue from interdependence";
+  "Musonius's bee dies alone - the Stoic hive argued from the member's ruin" -> "The hive models the corporation's emergent layer not the route by which it formed";
+  "Musonius's bee dies alone - the Stoic hive argued from the member's ruin" -> "Under absorption pooling raises the probability of ruin to the power of the pool";
   "NDL transmission service for individuals - the residency wall" -> "Jichitaishi - the municipal histories as Japan's print layer 3";
   "NDL transmission service for individuals - the residency wall" -> "MOC - Japanese archives";
   "NDL transmission service for individuals - the residency wall" -> "National Diet Library - Digital Collections and the kotenseki OCR layer";
@@ -5626,9 +5662,15 @@ digraph vault {
   "Stockholms stadsarkiv and the Swedish town records" -> "Independence of apparatus is not independence of question";
   "Stockholms stadsarkiv and the Swedish town records" -> "Itinera Nova - the Leuven aldermen's registers";
   "Stockholms stadsarkiv and the Swedish town records" -> "MOC - Nordic archives";
+  "Stoic loci on cooperation - only two argue from interdependence" -> "Antipater sorts communities by the Stoic theory of mixture";
+  "Stoic loci on cooperation - only two argue from interdependence" -> "Extending a pool along kin proximity buys N without buying decorrelation";
+  "Stoic loci on cooperation - only two argue from interdependence" -> "Hierocles values brothers for cooperating at a distance";
+  "Stoic loci on cooperation - only two argue from interdependence" -> "Legal scaffolding gives a pool collective properties it does not yet own";
   "Stoic loci on cooperation - only two argue from interdependence" -> "MOC - ERC Synergy Grant";
   "Stoic loci on cooperation - only two argue from interdependence" -> "MOC - HistorEE";
   "Stoic loci on cooperation - only two argue from interdependence" -> "MOC - Risk-sharing vs risk-pricing";
+  "Stoic loci on cooperation - only two argue from interdependence" -> "Mandeville's hive is the game-theoretic hive";
+  "Stoic loci on cooperation - only two argue from interdependence" -> "Musonius's bee dies alone - the Stoic hive argued from the member's ruin";
   "Stoic loci on cooperation - only two argue from interdependence" -> "Skin in the game";
   "Stoic loci on cooperation - only two argue from interdependence" -> "The hexagon is optimal only among neighbours";
   "Stoic loci on cooperation - only two argue from interdependence" -> "The theory predicts recurrence not independent origins";
@@ -6433,12 +6475,14 @@ digraph vault {
   "The hexagon is optimal only among neighbours" -> "Practice answers the problem as posed and the proof says which problem that was";
   "The hexagon is optimal only among neighbours" -> "Stoic loci on cooperation - only two argue from interdependence";
   "The hexagon is optimal only among neighbours" -> "Time-average optimization is a survivorship property not an intention";
+  "The hive models the corporation's emergent layer not the route by which it formed" -> "Antipater sorts communities by the Stoic theory of mixture";
   "The hive models the corporation's emergent layer not the route by which it formed" -> "Arthur's lock-in and capital lock-in are different objects";
   "The hive models the corporation's emergent layer not the route by which it formed" -> "Fitness decoupling may be a short-horizon artefact";
   "The hive models the corporation's emergent layer not the route by which it formed" -> "Legal scaffolding gives a pool collective properties it does not yet own";
   "The hive models the corporation's emergent layer not the route by which it formed" -> "MOC - Entity-shielding and corporate forms";
   "The hive models the corporation's emergent layer not the route by which it formed" -> "MOC - HistorEE";
   "The hive models the corporation's emergent layer not the route by which it formed" -> "Mandeville's hive is the game-theoretic hive";
+  "The hive models the corporation's emergent layer not the route by which it formed" -> "Musonius's bee dies alone - the Stoic hive argued from the member's ruin";
   "The hive models the corporation's emergent layer not the route by which it formed" -> "Pooling approaches the infinite ensemble and perpetual succession the infinite horizon";
   "The hive models the corporation's emergent layer not the route by which it formed" -> "Pooling raises the rate and individuation draws the boundary";
   "The hive models the corporation's emergent layer not the route by which it formed" -> "Social immunity is a consequence of individuation not evidence for it";

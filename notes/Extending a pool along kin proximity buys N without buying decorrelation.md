@@ -12,7 +12,9 @@ status: seed
 
 The moral radius and the risk radius of a cooperating group are ordered by different variables, and the two orderings are anti-aligned. This is not a detail of one tradition's ethics; it is a constraint on where a pooling institution can grow, and it explains a class of forms that the concentric model cannot generate.
 
-**The moral ordering is by proximity.** Hierocles supplies its sharpest ancient statement — Stobaeus IV.27.23 (4.671-673 W.-H.) [verify line numbers against Hense] — as nested circles running self, household, kin, remoter kin, demesmen, tribesmen, citizens, neighbouring towns, *ethnos*, humankind, with the prescription that the outer circles be drawn inward and the technique of drawing them in being the transfer of kin terms to non-kin. Cicero's *gradus societatis* (*De officiis* 1.53-58) grades the same series in Latin. In both, the sequence of enlargement is fixed by nearness.
+**The moral ordering is by proximity.** Hierocles supplies its sharpest ancient statement — Stobaeus IV.27.23 (4.671.3-673.18 Hense, as given in Inwood 2022, VI-41) — as nested circles running self, household, kin, remoter kin, demesmen, tribesmen, citizens, neighbouring towns, *ethnos*, humankind, with the prescription that the outer circles be drawn inward and the technique of drawing them in being the transfer of kin terms to non-kin. Cicero's *gradus societatis* (*De officiis* 1.53-58) grades the same series in Latin. In both, the sequence of enlargement is fixed by nearness.
+
+*Qualification, 2026-11-29.* The ordering is by nearness; the Stoic account of why kin help one another is not. In *On Brotherly Love* Hierocles values brothers above the parts of one body because they serve each other when far apart, and Panaetius ranks relatives partly because our fortune is generally bound up with theirs (*De off.* 1.58). Both halves of the constraint below are therefore stated in the sources themselves, in idiom. See [[Hierocles values brothers for cooperating at a distance]].
 
 **The risk ordering is by correlation.** Under the synchrony-extended variance, pooling raises the time-average growth rate only to the degree that the pooled exposures fail independently; at ρ→1 the operation averages nothing and merely relabels N members as a single unit. See [[Pooling's sign is set by the correlation of its baskets]] and [[A perfectly correlated peril leaves only the time average]].
 
@@ -41,6 +43,7 @@ The Fugger case shows the constraint operating on the other side of the ledger: 
 - [[Forms are not independent observations when a village runs a portfolio]]
 - [[The Fugger diversified activity while concentrating the barrier]]
 - [[Stoic loci on cooperation - only two argue from interdependence]]
+- [[Hierocles values brothers for cooperating at a distance]]
 - [[Skin in the game]]
 - [[Absorbing barrier]]
 - [[MOC - Risk-sharing vs risk-pricing]]

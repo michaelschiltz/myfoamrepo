@@ -162,3 +162,9 @@ Thematic hub for the instrument axis: risk-*sharing* forms that keep every party
 - [[The proverbs of diversification state the rule and omit its conditions]] — Antonio, Ecclesiastes, Bava Metzia 42a, the wily hare's three burrows, the egg basket and Twain's inversion
 - [[Bernoulli split Sempronius's cargo by the logarithm and Roy by the probability of disaster]] — Bernoulli on the variance limb, Roy on the ruin limb
 - [[Polyandry is pooling under an absorbing barrier]] — Tarpy's same mean, lower variance, fewer failures; patrilines as the colony's bottoms
+
+## Added 2026-11-29 — the Inwood Stoic readers
+
+- [[Hierocles values brothers for cooperating at a distance]] — the theorist of the circles prizes brothers for dispersal; Panaetius ranks kin for shared fortune; both halves of the kin-proximity constraint, in idiom
+- [[Musonius's bee dies alone - the Stoic hive argued from the member's ruin]] — the bee that perishes alone against the wolf; the one Stoic hive argued from the member's barrier
+- [[Stoic loci on cooperation - only two argue from interdependence]] — revised: five interdependence loci now, with *Ben.* 4.18.2-4 promoted and the translation check recorded
