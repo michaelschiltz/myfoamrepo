@@ -168,3 +168,8 @@ Thematic hub for the instrument axis: risk-*sharing* forms that keep every party
 - [[Hierocles values brothers for cooperating at a distance]] — the theorist of the circles prizes brothers for dispersal; Panaetius ranks kin for shared fortune; both halves of the kin-proximity constraint, in idiom
 - [[Musonius's bee dies alone - the Stoic hive argued from the member's ruin]] — the bee that perishes alone against the wolf; the one Stoic hive argued from the member's barrier
 - [[Stoic loci on cooperation - few argue from interdependence]] — revised: five interdependence loci now, with *Ben.* 4.18.2-4 promoted and the translation check recorded
+
+## Added 2026-11-30 — Martínez Gijón 1979
+
+- [[Castilian doctrine leaves the lost capital with its owner unless a pact shifts it]] — non-communication as the default, communication where industry equals capital, the pact tying loss to profit share; doc. 9 writes out the default, doc. 8 the pact
+- [[Martinez Gijon 1979 on the Castilian compania]] — source note

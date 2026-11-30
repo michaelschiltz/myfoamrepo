@@ -752,7 +752,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Arthur's lock-in and capital lock-in are different objects",
-      "value": 24,
+      "value": 25,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -1087,6 +1087,33 @@
       "label": "Casa di San Giorgio - the Genoese public debt archive",
       "value": 22,
       "color": "#66a61e",
+      "shape": "dot"
+    },
+    {
+      "id": "Castilian doctrine bars transfer of a share and succession by heirs",
+      "type": "permanent",
+      "group": "seed",
+      "label": "Castilian doctrine bars transfer of a share and succession by heirs",
+      "value": 11,
+      "color": "#e6ab02",
+      "shape": "dot"
+    },
+    {
+      "id": "Castilian doctrine leaves the lost capital with its owner unless a pact shifts it",
+      "type": "permanent",
+      "group": "seed",
+      "label": "Castilian doctrine leaves the lost capital with its owner unless a pact shifts it",
+      "value": 15,
+      "color": "#e6ab02",
+      "shape": "dot"
+    },
+    {
+      "id": "Castilian merchant practice held investors' capital for at least a year",
+      "type": "permanent",
+      "group": "seed",
+      "label": "Castilian merchant practice held investors' capital for at least a year",
+      "value": 11,
+      "color": "#e6ab02",
       "shape": "dot"
     },
     {
@@ -1634,7 +1661,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Entity shielding and owner shielding protect different trajectories",
-      "value": 54,
+      "value": 56,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -2633,7 +2660,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Lock-in and outcome-coupling are distinct bindings",
-      "value": 43,
+      "value": 44,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -2683,11 +2710,20 @@
       "shape": "dot"
     },
     {
+      "id": "Martinez Gijon 1979 on the Castilian compania",
+      "type": "source",
+      "group": "source",
+      "label": "Martinez Gijon 1979 on the Castilian compania",
+      "value": 22,
+      "color": "#7570b3",
+      "shape": "dot"
+    },
+    {
       "id": "Martinez Gijon on the comenda in Spanish law",
       "type": "source",
       "group": "source",
       "label": "Martinez Gijon on the comenda in Spanish law",
-      "value": 13,
+      "value": 15,
       "color": "#7570b3",
       "shape": "dot"
     },
@@ -2698,6 +2734,15 @@
       "label": "Medici Archive Project - the BIA platform",
       "value": 10,
       "color": "#66a61e",
+      "shape": "dot"
+    },
+    {
+      "id": "Mercado's Seville-Indies partner answered for no more than his account",
+      "type": "permanent",
+      "group": "seed",
+      "label": "Mercado's Seville-Indies partner answered for no more than his account",
+      "value": 15,
+      "color": "#e6ab02",
       "shape": "dot"
     },
     {
@@ -3218,7 +3263,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Perpetual succession redefines the unit of survival from a line to a union of lines",
-      "value": 25,
+      "value": 26,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -3709,6 +3754,15 @@
       "shape": "dot"
     },
     {
+      "id": "Salgado de Somoza separates the company's creditors from the partner's",
+      "type": "permanent",
+      "group": "seed",
+      "label": "Salgado de Somoza separates the company's creditors from the partner's",
+      "value": 10,
+      "color": "#e6ab02",
+      "shape": "dot"
+    },
+    {
       "id": "Sarajevo - the Oriental Institute loss and the Gazi Husrev-beg Library",
       "type": "reference",
       "group": "reference",
@@ -3785,7 +3839,7 @@
       "type": "reference",
       "group": "reference",
       "label": "Seville compania y factoria coding and application 2026-11-19",
-      "value": 21,
+      "value": 28,
       "color": "#66a61e",
       "shape": "dot"
     },
@@ -4478,7 +4532,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "The Catalan maritime comanda puts the whole capital loss on the investor",
-      "value": 18,
+      "value": 19,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -4541,7 +4595,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "The Hanafi investor answers beyond his capital for the agent's purchases and the Maliki does not",
-      "value": 11,
+      "value": 12,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -4838,7 +4892,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "The comanda ad societatem shares losses in the proportion of profits",
-      "value": 19,
+      "value": 20,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -5630,7 +5684,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Transferable claims reconcile lock-in with member exit",
-      "value": 33,
+      "value": 34,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -5720,7 +5774,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Unilateral and bilateral commenda collapse on profit and separate on loss",
-      "value": 25,
+      "value": 26,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -6017,7 +6071,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - Entity-shielding and corporate forms",
-      "value": 177,
+      "value": 188,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -6071,7 +6125,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - HistorEE",
-      "value": 633,
+      "value": 645,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -6143,7 +6197,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - Risk-sharing vs risk-pricing",
-      "value": 236,
+      "value": 240,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -6197,7 +6251,7 @@
       "type": "database",
       "group": "database",
       "label": "organizational_forms",
-      "value": 42,
+      "value": 44,
       "color": "#a6761d",
       "shape": "database"
     },
@@ -9940,6 +9994,86 @@
     {
       "from": "Casa di San Giorgio - the Genoese public debt archive",
       "to": "Whiggish history of finance names the ascent narrative"
+    },
+    {
+      "from": "Castilian doctrine bars transfer of a share and succession by heirs",
+      "to": "Castilian merchant practice held investors' capital for at least a year"
+    },
+    {
+      "from": "Castilian doctrine bars transfer of a share and succession by heirs",
+      "to": "MOC - Entity-shielding and corporate forms"
+    },
+    {
+      "from": "Castilian doctrine bars transfer of a share and succession by heirs",
+      "to": "MOC - HistorEE"
+    },
+    {
+      "from": "Castilian doctrine bars transfer of a share and succession by heirs",
+      "to": "Martinez Gijon 1979 on the Castilian compania"
+    },
+    {
+      "from": "Castilian doctrine bars transfer of a share and succession by heirs",
+      "to": "Perpetual succession redefines the unit of survival from a line to a union of lines"
+    },
+    {
+      "from": "Castilian doctrine bars transfer of a share and succession by heirs",
+      "to": "Transferable claims reconcile lock-in with member exit"
+    },
+    {
+      "from": "Castilian doctrine leaves the lost capital with its owner unless a pact shifts it",
+      "to": "MOC - HistorEE"
+    },
+    {
+      "from": "Castilian doctrine leaves the lost capital with its owner unless a pact shifts it",
+      "to": "MOC - Risk-sharing vs risk-pricing"
+    },
+    {
+      "from": "Castilian doctrine leaves the lost capital with its owner unless a pact shifts it",
+      "to": "Martinez Gijon 1979 on the Castilian compania"
+    },
+    {
+      "from": "Castilian doctrine leaves the lost capital with its owner unless a pact shifts it",
+      "to": "Seville compania y factoria coding and application 2026-11-19"
+    },
+    {
+      "from": "Castilian doctrine leaves the lost capital with its owner unless a pact shifts it",
+      "to": "The Catalan maritime comanda puts the whole capital loss on the investor"
+    },
+    {
+      "from": "Castilian doctrine leaves the lost capital with its owner unless a pact shifts it",
+      "to": "The comanda ad societatem shares losses in the proportion of profits"
+    },
+    {
+      "from": "Castilian doctrine leaves the lost capital with its owner unless a pact shifts it",
+      "to": "Unilateral and bilateral commenda collapse on profit and separate on loss"
+    },
+    {
+      "from": "Castilian doctrine leaves the lost capital with its owner unless a pact shifts it",
+      "to": "organizational_forms"
+    },
+    {
+      "from": "Castilian merchant practice held investors' capital for at least a year",
+      "to": "Arthur's lock-in and capital lock-in are different objects"
+    },
+    {
+      "from": "Castilian merchant practice held investors' capital for at least a year",
+      "to": "Castilian doctrine bars transfer of a share and succession by heirs"
+    },
+    {
+      "from": "Castilian merchant practice held investors' capital for at least a year",
+      "to": "Lock-in and outcome-coupling are distinct bindings"
+    },
+    {
+      "from": "Castilian merchant practice held investors' capital for at least a year",
+      "to": "MOC - Entity-shielding and corporate forms"
+    },
+    {
+      "from": "Castilian merchant practice held investors' capital for at least a year",
+      "to": "MOC - HistorEE"
+    },
+    {
+      "from": "Castilian merchant practice held investors' capital for at least a year",
+      "to": "Martinez Gijon 1979 on the Castilian compania"
     },
     {
       "from": "Causal inference removes time as an interval where equilibrium removed it as iteration",
@@ -16611,6 +16745,18 @@
     },
     {
       "from": "MOC - Entity-shielding and corporate forms",
+      "to": "Castilian doctrine bars transfer of a share and succession by heirs"
+    },
+    {
+      "from": "MOC - Entity-shielding and corporate forms",
+      "to": "Castilian doctrine leaves the lost capital with its owner unless a pact shifts it"
+    },
+    {
+      "from": "MOC - Entity-shielding and corporate forms",
+      "to": "Castilian merchant practice held investors' capital for at least a year"
+    },
+    {
+      "from": "MOC - Entity-shielding and corporate forms",
       "to": "Comanda coding collated with the editors' study 2026-11-01"
     },
     {
@@ -16699,6 +16845,14 @@
     },
     {
       "from": "MOC - Entity-shielding and corporate forms",
+      "to": "Martinez Gijon 1979 on the Castilian compania"
+    },
+    {
+      "from": "MOC - Entity-shielding and corporate forms",
+      "to": "Mercado's Seville-Indies partner answered for no more than his account"
+    },
+    {
+      "from": "MOC - Entity-shielding and corporate forms",
       "to": "Natie and kabu-nakama are a convergence pair"
     },
     {
@@ -16736,6 +16890,10 @@
     {
       "from": "MOC - Entity-shielding and corporate forms",
       "to": "Retained surplus gives a form a multiplicative trajectory of its own"
+    },
+    {
+      "from": "MOC - Entity-shielding and corporate forms",
+      "to": "Salgado de Somoza separates the company's creditors from the partner's"
     },
     {
       "from": "MOC - Entity-shielding and corporate forms",
@@ -18039,6 +18197,18 @@
     },
     {
       "from": "MOC - HistorEE",
+      "to": "Castilian doctrine bars transfer of a share and succession by heirs"
+    },
+    {
+      "from": "MOC - HistorEE",
+      "to": "Castilian doctrine leaves the lost capital with its owner unless a pact shifts it"
+    },
+    {
+      "from": "MOC - HistorEE",
+      "to": "Castilian merchant practice held investors' capital for at least a year"
+    },
+    {
+      "from": "MOC - HistorEE",
       "to": "Causal inference removes time as an interval where equilibrium removed it as iteration"
     },
     {
@@ -18311,6 +18481,14 @@
     },
     {
       "from": "MOC - HistorEE",
+      "to": "Martinez Gijon 1979 on the Castilian compania"
+    },
+    {
+      "from": "MOC - HistorEE",
+      "to": "Mercado's Seville-Indies partner answered for no more than his account"
+    },
+    {
+      "from": "MOC - HistorEE",
       "to": "Monte delle doti coding session 2026-10-15"
     },
     {
@@ -18472,6 +18650,10 @@
     {
       "from": "MOC - HistorEE",
       "to": "Rubin 2009 on the interest ban as a curb on overborrowing under Church insurance"
+    },
+    {
+      "from": "MOC - HistorEE",
+      "to": "Salgado de Somoza separates the company's creditors from the partner's"
     },
     {
       "from": "MOC - HistorEE",
@@ -20135,6 +20317,10 @@
     },
     {
       "from": "MOC - Risk-sharing vs risk-pricing",
+      "to": "Castilian doctrine leaves the lost capital with its owner unless a pact shifts it"
+    },
+    {
+      "from": "MOC - Risk-sharing vs risk-pricing",
       "to": "Comanda capital was mixed with the agent's own unless the contract said otherwise"
     },
     {
@@ -20232,6 +20418,10 @@
     {
       "from": "MOC - Risk-sharing vs risk-pricing",
       "to": "MOC - Islamic contract doctrine"
+    },
+    {
+      "from": "MOC - Risk-sharing vs risk-pricing",
+      "to": "Martinez Gijon 1979 on the Castilian compania"
     },
     {
       "from": "MOC - Risk-sharing vs risk-pricing",
@@ -20958,6 +21148,46 @@
       "to": "The four-step decoupling from participation to the veil"
     },
     {
+      "from": "Martinez Gijon 1979 on the Castilian compania",
+      "to": "Castilian doctrine bars transfer of a share and succession by heirs"
+    },
+    {
+      "from": "Martinez Gijon 1979 on the Castilian compania",
+      "to": "Castilian doctrine leaves the lost capital with its owner unless a pact shifts it"
+    },
+    {
+      "from": "Martinez Gijon 1979 on the Castilian compania",
+      "to": "Castilian merchant practice held investors' capital for at least a year"
+    },
+    {
+      "from": "Martinez Gijon 1979 on the Castilian compania",
+      "to": "MOC - Entity-shielding and corporate forms"
+    },
+    {
+      "from": "Martinez Gijon 1979 on the Castilian compania",
+      "to": "MOC - HistorEE"
+    },
+    {
+      "from": "Martinez Gijon 1979 on the Castilian compania",
+      "to": "MOC - Risk-sharing vs risk-pricing"
+    },
+    {
+      "from": "Martinez Gijon 1979 on the Castilian compania",
+      "to": "Martinez Gijon on the comenda in Spanish law"
+    },
+    {
+      "from": "Martinez Gijon 1979 on the Castilian compania",
+      "to": "Mercado's Seville-Indies partner answered for no more than his account"
+    },
+    {
+      "from": "Martinez Gijon 1979 on the Castilian compania",
+      "to": "Salgado de Somoza separates the company's creditors from the partner's"
+    },
+    {
+      "from": "Martinez Gijon 1979 on the Castilian compania",
+      "to": "Seville compania y factoria coding and application 2026-11-19"
+    },
+    {
       "from": "Martinez Gijon on the comenda in Spanish law",
       "to": "Comanda names several contracts in the Catalan sources"
     },
@@ -20968,6 +21198,10 @@
     {
       "from": "Martinez Gijon on the comenda in Spanish law",
       "to": "MOC - Risk-sharing vs risk-pricing"
+    },
+    {
+      "from": "Martinez Gijon on the comenda in Spanish law",
+      "to": "Martinez Gijon 1979 on the Castilian compania"
     },
     {
       "from": "Martinez Gijon on the comenda in Spanish law",
@@ -21000,6 +21234,42 @@
     {
       "from": "Medici Archive Project - the BIA platform",
       "to": "The QDL corpus is conditioned on its funder's geography"
+    },
+    {
+      "from": "Mercado's Seville-Indies partner answered for no more than his account",
+      "to": "Castilian doctrine leaves the lost capital with its owner unless a pact shifts it"
+    },
+    {
+      "from": "Mercado's Seville-Indies partner answered for no more than his account",
+      "to": "Entity shielding and owner shielding protect different trajectories"
+    },
+    {
+      "from": "Mercado's Seville-Indies partner answered for no more than his account",
+      "to": "MOC - Entity-shielding and corporate forms"
+    },
+    {
+      "from": "Mercado's Seville-Indies partner answered for no more than his account",
+      "to": "MOC - HistorEE"
+    },
+    {
+      "from": "Mercado's Seville-Indies partner answered for no more than his account",
+      "to": "Martinez Gijon 1979 on the Castilian compania"
+    },
+    {
+      "from": "Mercado's Seville-Indies partner answered for no more than his account",
+      "to": "Salgado de Somoza separates the company's creditors from the partner's"
+    },
+    {
+      "from": "Mercado's Seville-Indies partner answered for no more than his account",
+      "to": "Seville compania y factoria coding and application 2026-11-19"
+    },
+    {
+      "from": "Mercado's Seville-Indies partner answered for no more than his account",
+      "to": "The Hanafi investor answers beyond his capital for the agent's purchases and the Maliki does not"
+    },
+    {
+      "from": "Mercado's Seville-Indies partner answered for no more than his account",
+      "to": "organizational_forms"
     },
     {
       "from": "MiDRASH - the machine transcription of the Geniza",
@@ -24546,6 +24816,26 @@
       "to": "PARES - the access layer for the Spanish state archives"
     },
     {
+      "from": "Salgado de Somoza separates the company's creditors from the partner's",
+      "to": "Entity shielding and owner shielding protect different trajectories"
+    },
+    {
+      "from": "Salgado de Somoza separates the company's creditors from the partner's",
+      "to": "MOC - Entity-shielding and corporate forms"
+    },
+    {
+      "from": "Salgado de Somoza separates the company's creditors from the partner's",
+      "to": "MOC - HistorEE"
+    },
+    {
+      "from": "Salgado de Somoza separates the company's creditors from the partner's",
+      "to": "Martinez Gijon 1979 on the Castilian compania"
+    },
+    {
+      "from": "Salgado de Somoza separates the company's creditors from the partner's",
+      "to": "Mercado's Seville-Indies partner answered for no more than his account"
+    },
+    {
       "from": "Sarajevo - the Oriental Institute loss and the Gazi Husrev-beg Library",
       "to": "Handoff - the non-European archive survey"
     },
@@ -24791,6 +25081,10 @@
     },
     {
       "from": "Seville compania y factoria coding and application 2026-11-19",
+      "to": "Castilian doctrine leaves the lost capital with its owner unless a pact shifts it"
+    },
+    {
+      "from": "Seville compania y factoria coding and application 2026-11-19",
       "to": "Comanda primary pass coding and adjudication 2026-10-27"
     },
     {
@@ -24807,7 +25101,15 @@
     },
     {
       "from": "Seville compania y factoria coding and application 2026-11-19",
+      "to": "Martinez Gijon 1979 on the Castilian compania"
+    },
+    {
+      "from": "Seville compania y factoria coding and application 2026-11-19",
       "to": "Martinez Gijon on the comenda in Spanish law"
+    },
+    {
+      "from": "Seville compania y factoria coding and application 2026-11-19",
+      "to": "Mercado's Seville-Indies partner answered for no more than his account"
     },
     {
       "from": "Seville compania y factoria coding and application 2026-11-19",

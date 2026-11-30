@@ -410,3 +410,12 @@ Project hub for the book. Atomic notes hang off both this project MOC and a them
 - [[Musonius's bee dies alone - the Stoic hive argued from the member's ruin]]
 - [[Antipater sorts communities by the Stoic theory of mixture]]
 - [[Hierocles values brothers for cooperating at a distance]]
+
+## Notes — Martínez Gijón 1979
+
+- [[Martinez Gijon 1979 on the Castilian compania]]
+- [[Castilian doctrine leaves the lost capital with its owner unless a pact shifts it]]
+- [[Salgado de Somoza separates the company's creditors from the partner's]]
+- [[Mercado's Seville-Indies partner answered for no more than his account]]
+- [[Castilian doctrine bars transfer of a share and succession by heirs]]
+- [[Castilian merchant practice held investors' capital for at least a year]]

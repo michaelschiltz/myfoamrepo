@@ -37,5 +37,6 @@ The 1964 and 1966 PDFs (BOE) are image-only and were OCR'd on 2026-10-07. For 19
 - [[The Catalan maritime comanda puts the whole capital loss on the investor]]
 - [[The comanda ad societatem shares losses in the proportion of profits]]
 - [[The Consolat de Mar comanda chapters]]
+- [[Martinez Gijon 1979 on the Castilian compania]]
 - [[MOC - Risk-sharing vs risk-pricing]]
 - [[MOC - HistorEE]]

@@ -128,3 +128,12 @@ Thematic hub for the corporate-form apparatus: asset-partitioning, identity-wrap
 ## Added 2026-11-29 — the Inwood Stoic readers
 
 - [[Antipater sorts communities by the Stoic theory of mixture]] — juxtaposition, total blending, fusion: pool, unit whose members persist, absorption of the member; vocabulary for prose, not a coding category
+
+## Added 2026-11-30 — Martínez Gijón 1979, the Castilian compañía in doctrine
+
+- [[Martinez Gijon 1979 on the Castilian compania]] — source note: OCR, page offset, sections read, leads (Bermeo fishermen's companies, the *accomandita* register, liquidation order)
+- [[Salgado de Somoza separates the company's creditors from the partner's]] — separate concursos and no set-off: weak entity shielding stated by a jurist, with *corpus societatis* and unlimited liability coexisting in Ubaldis
+- [[Mercado's Seville-Indies partner answered for no more than his account]] — only the Sevillians bind their persons for the purchases; the *indiano* answers only for his account; partners free beyond the principal unless bound by express clause or power
+- [[Castilian doctrine bars transfer of a share and succession by heirs]] — *intuitus personae*: no transfer without consent, death dissolves, a pact for heirs is void; Felicio's *nomine collectivo* exception
+- [[Castilian merchant practice held investors' capital for at least a year]] — renunciation restricted; Hevia Bolaños's one-year minimum for capital placed with merchants and bankers
+- [[Castilian doctrine leaves the lost capital with its owner unless a pact shifts it]] — the labour partner bears no capital loss by default; the pact ties his loss to his profit share (Seville docs. 9 and 8)
