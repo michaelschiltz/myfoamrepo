@@ -190,3 +190,4 @@ Hubbed at [[MOC - Defending the ergodicity claim]]; listed here because the sour
 - [[The persistence coefficient fails even where the dynamics are ergodic]] — the licence restated for the cross-unit ensemble
 - [[Common shocks leave the cross-section a single realisation]] — the law of large numbers across the wrong index
 - [[A common shock defeats the pool through its mean loading and the cross-section through its dispersion]] — stub; the Objective 1–3 link as a contrast, not a shared mechanism
+- [[Naming a partner pledges his wealth trajectory to the company's credit]] — the name rule as an allocation of ruin exposure, deal by deal; a stake cap facing creditors and a subsistence floor facing partners

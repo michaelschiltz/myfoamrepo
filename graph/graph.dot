@@ -328,6 +328,7 @@ digraph vault {
   "NIJL Archives - the Shiryokan village and merchant fonds" [fillcolor="#66a61e", fontcolor=white, shape=ellipse];
   "NIJL Kokusho Database - the classical books union layer" [fillcolor="#66a61e", fontcolor=white, shape=ellipse];
   "NIYA TOCHARIAN - an FP7 fellowship testing Burrow's Tocharian substrate in Niya Prakrit" [fillcolor="#66a61e", fontcolor=white, shape=ellipse];
+  "Naming a partner pledges his wealth trajectory to the company's credit" [fillcolor="#e6ab02", fontcolor=white, shape=ellipse];
   "Natie and kabu-nakama are a convergence pair" [fillcolor="#e6ab02", fontcolor=white, shape=ellipse];
   "Natie archives - where the Antwerp nations records are" [fillcolor="#66a61e", fontcolor=white, shape=ellipse];
   "Natie is a false cognate" [fillcolor="#e6ab02", fontcolor=white, shape=ellipse];
@@ -3394,6 +3395,7 @@ digraph vault {
   "MOC - Entity-shielding and corporate forms" -> "Martinez Gijon 1979 on the Castilian compania";
   "MOC - Entity-shielding and corporate forms" -> "Mercado's Seville-Indies partner answered for no more than his account";
   "MOC - Entity-shielding and corporate forms" -> "Morquecho 1607 on partners' liability to creditors";
+  "MOC - Entity-shielding and corporate forms" -> "Naming a partner pledges his wealth trajectory to the company's credit";
   "MOC - Entity-shielding and corporate forms" -> "Natie and kabu-nakama are a convergence pair";
   "MOC - Entity-shielding and corporate forms" -> "Natie is a false cognate";
   "MOC - Entity-shielding and corporate forms" -> "Permanent capital pools across voyages as well as across partners";
@@ -3494,6 +3496,7 @@ digraph vault {
   "MOC - Ergodicity and the time-ensemble distinction" -> "MOC - Risk-sharing vs risk-pricing";
   "MOC - Ergodicity and the time-ensemble distinction" -> "More than the sum requires a non-additive aggregation rule";
   "MOC - Ergodicity and the time-ensemble distinction" -> "Multiplicative amplification is indifferent to what it amplifies";
+  "MOC - Ergodicity and the time-ensemble distinction" -> "Naming a partner pledges his wealth trajectory to the company's credit";
   "MOC - Ergodicity and the time-ensemble distinction" -> "Non-ergodicity collapses the likelihood ratio on outcomes";
   "MOC - Ergodicity and the time-ensemble distinction" -> "Nothing in the ergodic theorem fails in geometric Brownian motion";
   "MOC - Ergodicity and the time-ensemble distinction" -> "Perpetual succession redefines the unit of survival from a line to a union of lines";
@@ -3813,6 +3816,7 @@ digraph vault {
   "MOC - HistorEE" -> "More than the sum requires a non-additive aggregation rule";
   "MOC - HistorEE" -> "Morquecho 1607 on partners' liability to creditors";
   "MOC - HistorEE" -> "Musonius's bee dies alone - the Stoic hive argued from the member's ruin";
+  "MOC - HistorEE" -> "Naming a partner pledges his wealth trajectory to the company's credit";
   "MOC - HistorEE" -> "Natie and kabu-nakama are a convergence pair";
   "MOC - HistorEE" -> "Natie is a false cognate";
   "MOC - HistorEE" -> "Naviganti - Latin Christendom rejected the sea loan too";
@@ -4631,6 +4635,19 @@ digraph vault {
   "NIYA TOCHARIAN - an FP7 fellowship testing Burrow's Tocharian substrate in Niya Prakrit" -> "IDP - the digital reunification of a dispersed archive";
   "NIYA TOCHARIAN - an FP7 fellowship testing Burrow's Tocharian substrate in Niya Prakrit" -> "MOC - Silk Road archives";
   "NIYA TOCHARIAN - an FP7 fellowship testing Burrow's Tocharian substrate in Niya Prakrit" -> "SilkRoadLanguageWeb - Leiden ERC dating the Indo-European entries into the Tarim Basin";
+  "Naming a partner pledges his wealth trajectory to the company's credit" -> "Ancarano's consilium 332 caps the passive partner's liability to a creditor at the company's body";
+  "Naming a partner pledges his wealth trajectory to the company's credit" -> "Castilian doctrine bars transfer of a share and succession by heirs";
+  "Naming a partner pledges his wealth trajectory to the company's credit" -> "Decio's consilium 510 is an agency opinion that Hevia turns into company liability";
+  "Naming a partner pledges his wealth trajectory to the company's credit" -> "Entity shielding and owner shielding protect different trajectories";
+  "Naming a partner pledges his wealth trajectory to the company's credit" -> "Hevia's Curia Filipica bars a partner's imprisonment for a debt to his co-partners";
+  "Naming a partner pledges his wealth trajectory to the company's credit" -> "Institutions substitute state-verification for outcome-inference as ruin exposure rises";
+  "Naming a partner pledges his wealth trajectory to the company's credit" -> "MOC - Entity-shielding and corporate forms";
+  "Naming a partner pledges his wealth trajectory to the company's credit" -> "MOC - Ergodicity and the time-ensemble distinction";
+  "Naming a partner pledges his wealth trajectory to the company's credit" -> "MOC - HistorEE";
+  "Naming a partner pledges his wealth trajectory to the company's credit" -> "Martinez Gijon 1979 on the Castilian compania";
+  "Naming a partner pledges his wealth trajectory to the company's credit" -> "Mercado's Seville-Indies partner answered for no more than his account";
+  "Naming a partner pledges his wealth trajectory to the company's credit" -> "Outcome-coupling is the condition of legibility";
+  "Naming a partner pledges his wealth trajectory to the company's credit" -> "The Genoese Rota binds to creditors only the partners whose names are expressed";
   "Natie and kabu-nakama are a convergence pair" -> "MOC - Entity-shielding and corporate forms";
   "Natie and kabu-nakama are a convergence pair" -> "MOC - HistorEE";
   "Natie and kabu-nakama are a convergence pair" -> "The alleenrecht is monopoly held as tradable property";

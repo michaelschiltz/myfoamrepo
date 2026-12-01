@@ -365,7 +365,7 @@
       "type": "source",
       "group": "source",
       "label": "Ancarano's consilium 332 caps the passive partner's liability to a creditor at the company's body",
-      "value": 21,
+      "value": 22,
       "color": "#7570b3",
       "shape": "dot"
     },
@@ -1112,7 +1112,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Castilian doctrine bars transfer of a share and succession by heirs",
-      "value": 12,
+      "value": 13,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -1373,7 +1373,7 @@
       "type": "source",
       "group": "source",
       "label": "Decio's consilium 510 is an agency opinion that Hevia turns into company liability",
-      "value": 18,
+      "value": 19,
       "color": "#7570b3",
       "shape": "dot"
     },
@@ -1688,7 +1688,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Entity shielding and owner shielding protect different trajectories",
-      "value": 58,
+      "value": 59,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -2147,7 +2147,7 @@
       "type": "source",
       "group": "source",
       "label": "Hevia's Curia Filipica bars a partner's imprisonment for a debt to his co-partners",
-      "value": 18,
+      "value": 19,
       "color": "#7570b3",
       "shape": "dot"
     },
@@ -2354,7 +2354,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Institutions substitute state-verification for outcome-inference as ruin exposure rises",
-      "value": 34,
+      "value": 36,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -2759,7 +2759,7 @@
       "type": "source",
       "group": "source",
       "label": "Martinez Gijon 1979 on the Castilian compania",
-      "value": 24,
+      "value": 25,
       "color": "#7570b3",
       "shape": "dot"
     },
@@ -2786,7 +2786,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Mercado's Seville-Indies partner answered for no more than his account",
-      "value": 19,
+      "value": 20,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -2941,6 +2941,15 @@
       "label": "NIYA TOCHARIAN - an FP7 fellowship testing Burrow's Tocharian substrate in Niya Prakrit",
       "value": 9,
       "color": "#66a61e",
+      "shape": "dot"
+    },
+    {
+      "id": "Naming a partner pledges his wealth trajectory to the company's credit",
+      "type": "permanent",
+      "group": "seed",
+      "label": "Naming a partner pledges his wealth trajectory to the company's credit",
+      "value": 19,
+      "color": "#e6ab02",
       "shape": "dot"
     },
     {
@@ -3254,7 +3263,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Outcome-coupling is the condition of legibility",
-      "value": 24,
+      "value": 25,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -4640,7 +4649,7 @@
       "type": "source",
       "group": "source",
       "label": "The Genoese Rota binds to creditors only the partners whose names are expressed",
-      "value": 18,
+      "value": 20,
       "color": "#7570b3",
       "shape": "dot"
     },
@@ -6134,7 +6143,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - Entity-shielding and corporate forms",
-      "value": 202,
+      "value": 204,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -6143,7 +6152,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - Ergodicity and the time-ensemble distinction",
-      "value": 255,
+      "value": 257,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -6188,7 +6197,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - HistorEE",
-      "value": 659,
+      "value": 661,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -17096,6 +17105,10 @@
     },
     {
       "from": "MOC - Entity-shielding and corporate forms",
+      "to": "Naming a partner pledges his wealth trajectory to the company's credit"
+    },
+    {
+      "from": "MOC - Entity-shielding and corporate forms",
       "to": "Natie and kabu-nakama are a convergence pair"
     },
     {
@@ -17493,6 +17506,10 @@
     {
       "from": "MOC - Ergodicity and the time-ensemble distinction",
       "to": "Multiplicative amplification is indifferent to what it amplifies"
+    },
+    {
+      "from": "MOC - Ergodicity and the time-ensemble distinction",
+      "to": "Naming a partner pledges his wealth trajectory to the company's credit"
     },
     {
       "from": "MOC - Ergodicity and the time-ensemble distinction",
@@ -18769,6 +18786,10 @@
     {
       "from": "MOC - HistorEE",
       "to": "Musonius's bee dies alone - the Stoic hive argued from the member's ruin"
+    },
+    {
+      "from": "MOC - HistorEE",
+      "to": "Naming a partner pledges his wealth trajectory to the company's credit"
     },
     {
       "from": "MOC - HistorEE",
@@ -22041,6 +22062,58 @@
     {
       "from": "NIYA TOCHARIAN - an FP7 fellowship testing Burrow's Tocharian substrate in Niya Prakrit",
       "to": "SilkRoadLanguageWeb - Leiden ERC dating the Indo-European entries into the Tarim Basin"
+    },
+    {
+      "from": "Naming a partner pledges his wealth trajectory to the company's credit",
+      "to": "Ancarano's consilium 332 caps the passive partner's liability to a creditor at the company's body"
+    },
+    {
+      "from": "Naming a partner pledges his wealth trajectory to the company's credit",
+      "to": "Castilian doctrine bars transfer of a share and succession by heirs"
+    },
+    {
+      "from": "Naming a partner pledges his wealth trajectory to the company's credit",
+      "to": "Decio's consilium 510 is an agency opinion that Hevia turns into company liability"
+    },
+    {
+      "from": "Naming a partner pledges his wealth trajectory to the company's credit",
+      "to": "Entity shielding and owner shielding protect different trajectories"
+    },
+    {
+      "from": "Naming a partner pledges his wealth trajectory to the company's credit",
+      "to": "Hevia's Curia Filipica bars a partner's imprisonment for a debt to his co-partners"
+    },
+    {
+      "from": "Naming a partner pledges his wealth trajectory to the company's credit",
+      "to": "Institutions substitute state-verification for outcome-inference as ruin exposure rises"
+    },
+    {
+      "from": "Naming a partner pledges his wealth trajectory to the company's credit",
+      "to": "MOC - Entity-shielding and corporate forms"
+    },
+    {
+      "from": "Naming a partner pledges his wealth trajectory to the company's credit",
+      "to": "MOC - Ergodicity and the time-ensemble distinction"
+    },
+    {
+      "from": "Naming a partner pledges his wealth trajectory to the company's credit",
+      "to": "MOC - HistorEE"
+    },
+    {
+      "from": "Naming a partner pledges his wealth trajectory to the company's credit",
+      "to": "Martinez Gijon 1979 on the Castilian compania"
+    },
+    {
+      "from": "Naming a partner pledges his wealth trajectory to the company's credit",
+      "to": "Mercado's Seville-Indies partner answered for no more than his account"
+    },
+    {
+      "from": "Naming a partner pledges his wealth trajectory to the company's credit",
+      "to": "Outcome-coupling is the condition of legibility"
+    },
+    {
+      "from": "Naming a partner pledges his wealth trajectory to the company's credit",
+      "to": "The Genoese Rota binds to creditors only the partners whose names are expressed"
     },
     {
       "from": "Natie and kabu-nakama are a convergence pair",
