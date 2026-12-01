@@ -122,6 +122,7 @@ digraph vault {
   "Cairo Geniza - the deposit and its survival rule" [fillcolor="#66a61e", fontcolor=white, shape=ellipse];
   "Cambridge University Library - the Taylor-Schechter Genizah Collection" [fillcolor="#66a61e", fontcolor=white, shape=ellipse];
   "Casa di San Giorgio - the Genoese public debt archive" [fillcolor="#66a61e", fontcolor=white, shape=ellipse];
+  "Castilian compania coding and application 2026-12-01" [fillcolor="#66a61e", fontcolor=white, shape=ellipse];
   "Castilian doctrine bars transfer of a share and succession by heirs" [fillcolor="#e6ab02", fontcolor=white, shape=ellipse];
   "Castilian doctrine leaves the lost capital with its owner unless a pact shifts it" [fillcolor="#e6ab02", fontcolor=white, shape=ellipse];
   "Castilian merchant practice held investors' capital for at least a year" [fillcolor="#e6ab02", fontcolor=white, shape=ellipse];
@@ -1628,6 +1629,18 @@ digraph vault {
   "Casa di San Giorgio - the Genoese public debt archive" -> "The Roman universitas makes the JSC case parallelism not convergence";
   "Casa di San Giorgio - the Genoese public debt archive" -> "Transferable claims reconcile lock-in with member exit";
   "Casa di San Giorgio - the Genoese public debt archive" -> "Whiggish history of finance names the ascent narrative";
+  "Castilian compania coding and application 2026-12-01" -> "Blind re-coding workflow - operator, coder, application";
+  "Castilian compania coding and application 2026-12-01" -> "Castilian doctrine bars transfer of a share and succession by heirs";
+  "Castilian compania coding and application 2026-12-01" -> "Castilian doctrine leaves the lost capital with its owner unless a pact shifts it";
+  "Castilian compania coding and application 2026-12-01" -> "Castilian merchant practice held investors' capital for at least a year";
+  "Castilian compania coding and application 2026-12-01" -> "Entity shielding and owner shielding protect different trajectories";
+  "Castilian compania coding and application 2026-12-01" -> "MOC - Entity-shielding and corporate forms";
+  "Castilian compania coding and application 2026-12-01" -> "MOC - HistorEE";
+  "Castilian compania coding and application 2026-12-01" -> "Martinez Gijon 1979 on the Castilian compania";
+  "Castilian compania coding and application 2026-12-01" -> "Mercado's Seville-Indies partner answered for no more than his account";
+  "Castilian compania coding and application 2026-12-01" -> "Salgado de Somoza separates the company's creditors from the partner's";
+  "Castilian compania coding and application 2026-12-01" -> "Seville compania y factoria coding and application 2026-11-19";
+  "Castilian compania coding and application 2026-12-01" -> "organizational_forms";
   "Castilian doctrine bars transfer of a share and succession by heirs" -> "Castilian merchant practice held investors' capital for at least a year";
   "Castilian doctrine bars transfer of a share and succession by heirs" -> "MOC - Entity-shielding and corporate forms";
   "Castilian doctrine bars transfer of a share and succession by heirs" -> "MOC - HistorEE";
@@ -3315,6 +3328,7 @@ digraph vault {
   "MOC - Entity-shielding and corporate forms" -> "Antipater sorts communities by the Stoic theory of mixture";
   "MOC - Entity-shielding and corporate forms" -> "Arthur's lock-in and capital lock-in are different objects";
   "MOC - Entity-shielding and corporate forms" -> "Barcelona law kept the commendatary's creditors off the comanda goods";
+  "MOC - Entity-shielding and corporate forms" -> "Castilian compania coding and application 2026-12-01";
   "MOC - Entity-shielding and corporate forms" -> "Castilian doctrine bars transfer of a share and succession by heirs";
   "MOC - Entity-shielding and corporate forms" -> "Castilian doctrine leaves the lost capital with its owner unless a pact shifts it";
   "MOC - Entity-shielding and corporate forms" -> "Castilian merchant practice held investors' capital for at least a year";
@@ -3678,6 +3692,7 @@ digraph vault {
   "MOC - HistorEE" -> "Bernoulli split Sempronius's cargo by the logarithm and Roy by the probability of disaster";
   "MOC - HistorEE" -> "Bilateral names two different loss rules in Genoa and Catalonia";
   "MOC - HistorEE" -> "Blind re-coding workflow - operator, coder, application";
+  "MOC - HistorEE" -> "Castilian compania coding and application 2026-12-01";
   "MOC - HistorEE" -> "Castilian doctrine bars transfer of a share and succession by heirs";
   "MOC - HistorEE" -> "Castilian doctrine leaves the lost capital with its owner unless a pact shifts it";
   "MOC - HistorEE" -> "Castilian merchant practice held investors' capital for at least a year";

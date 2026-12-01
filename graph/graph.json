@@ -932,7 +932,7 @@
       "type": "reference",
       "group": "reference",
       "label": "Blind re-coding workflow - operator, coder, application",
-      "value": 28,
+      "value": 29,
       "color": "#66a61e",
       "shape": "dot"
     },
@@ -1090,11 +1090,20 @@
       "shape": "dot"
     },
     {
+      "id": "Castilian compania coding and application 2026-12-01",
+      "type": "reference",
+      "group": "reference",
+      "label": "Castilian compania coding and application 2026-12-01",
+      "value": 15,
+      "color": "#66a61e",
+      "shape": "dot"
+    },
+    {
       "id": "Castilian doctrine bars transfer of a share and succession by heirs",
       "type": "permanent",
       "group": "seed",
       "label": "Castilian doctrine bars transfer of a share and succession by heirs",
-      "value": 11,
+      "value": 12,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -1103,7 +1112,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Castilian doctrine leaves the lost capital with its owner unless a pact shifts it",
-      "value": 15,
+      "value": 16,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -1112,7 +1121,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Castilian merchant practice held investors' capital for at least a year",
-      "value": 11,
+      "value": 12,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -1661,7 +1670,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Entity shielding and owner shielding protect different trajectories",
-      "value": 56,
+      "value": 57,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -2714,7 +2723,7 @@
       "type": "source",
       "group": "source",
       "label": "Martinez Gijon 1979 on the Castilian compania",
-      "value": 22,
+      "value": 23,
       "color": "#7570b3",
       "shape": "dot"
     },
@@ -2741,7 +2750,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Mercado's Seville-Indies partner answered for no more than his account",
-      "value": 15,
+      "value": 16,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -3758,7 +3767,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Salgado de Somoza separates the company's creditors from the partner's",
-      "value": 10,
+      "value": 11,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -3839,7 +3848,7 @@
       "type": "reference",
       "group": "reference",
       "label": "Seville compania y factoria coding and application 2026-11-19",
-      "value": 28,
+      "value": 29,
       "color": "#66a61e",
       "shape": "dot"
     },
@@ -6071,7 +6080,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - Entity-shielding and corporate forms",
-      "value": 188,
+      "value": 190,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -6125,7 +6134,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - HistorEE",
-      "value": 645,
+      "value": 647,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -6251,7 +6260,7 @@
       "type": "database",
       "group": "database",
       "label": "organizational_forms",
-      "value": 44,
+      "value": 45,
       "color": "#a6761d",
       "shape": "database"
     },
@@ -9994,6 +10003,54 @@
     {
       "from": "Casa di San Giorgio - the Genoese public debt archive",
       "to": "Whiggish history of finance names the ascent narrative"
+    },
+    {
+      "from": "Castilian compania coding and application 2026-12-01",
+      "to": "Blind re-coding workflow - operator, coder, application"
+    },
+    {
+      "from": "Castilian compania coding and application 2026-12-01",
+      "to": "Castilian doctrine bars transfer of a share and succession by heirs"
+    },
+    {
+      "from": "Castilian compania coding and application 2026-12-01",
+      "to": "Castilian doctrine leaves the lost capital with its owner unless a pact shifts it"
+    },
+    {
+      "from": "Castilian compania coding and application 2026-12-01",
+      "to": "Castilian merchant practice held investors' capital for at least a year"
+    },
+    {
+      "from": "Castilian compania coding and application 2026-12-01",
+      "to": "Entity shielding and owner shielding protect different trajectories"
+    },
+    {
+      "from": "Castilian compania coding and application 2026-12-01",
+      "to": "MOC - Entity-shielding and corporate forms"
+    },
+    {
+      "from": "Castilian compania coding and application 2026-12-01",
+      "to": "MOC - HistorEE"
+    },
+    {
+      "from": "Castilian compania coding and application 2026-12-01",
+      "to": "Martinez Gijon 1979 on the Castilian compania"
+    },
+    {
+      "from": "Castilian compania coding and application 2026-12-01",
+      "to": "Mercado's Seville-Indies partner answered for no more than his account"
+    },
+    {
+      "from": "Castilian compania coding and application 2026-12-01",
+      "to": "Salgado de Somoza separates the company's creditors from the partner's"
+    },
+    {
+      "from": "Castilian compania coding and application 2026-12-01",
+      "to": "Seville compania y factoria coding and application 2026-11-19"
+    },
+    {
+      "from": "Castilian compania coding and application 2026-12-01",
+      "to": "organizational_forms"
     },
     {
       "from": "Castilian doctrine bars transfer of a share and succession by heirs",
@@ -16745,6 +16802,10 @@
     },
     {
       "from": "MOC - Entity-shielding and corporate forms",
+      "to": "Castilian compania coding and application 2026-12-01"
+    },
+    {
+      "from": "MOC - Entity-shielding and corporate forms",
       "to": "Castilian doctrine bars transfer of a share and succession by heirs"
     },
     {
@@ -18194,6 +18255,10 @@
     {
       "from": "MOC - HistorEE",
       "to": "Blind re-coding workflow - operator, coder, application"
+    },
+    {
+      "from": "MOC - HistorEE",
+      "to": "Castilian compania coding and application 2026-12-01"
     },
     {
       "from": "MOC - HistorEE",

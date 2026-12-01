@@ -137,3 +137,7 @@ Thematic hub for the corporate-form apparatus: asset-partitioning, identity-wrap
 - [[Castilian doctrine bars transfer of a share and succession by heirs]] — *intuitus personae*: no transfer without consent, death dissolves, a pact for heirs is void; Felicio's *nomine collectivo* exception
 - [[Castilian merchant practice held investors' capital for at least a year]] — renunciation restricted; Hevia Bolaños's one-year minimum for capital placed with merchants and bankers
 - [[Castilian doctrine leaves the lost capital with its owner unless a pact shifts it]] — the labour partner bears no capital loss by default; the pact ties his loss to his profit share (Seville docs. 9 and 8)
+
+## Added 2026-12-01
+
+- [[Castilian compania coding and application 2026-12-01]] — `compania_castilla` coded blind from Hevia Bolaños (1617/1629): `CF2` = 0 on §13 as law's default; the Seville deeds sit inside the space the law leaves to pact; §30's limited liability for non-administering partners falls outside the `AP3`/`LR1` locator, opened as a family question; a custom layer between pact and law adopted as convention
