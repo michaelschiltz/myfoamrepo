@@ -420,3 +420,4 @@ Project hub for the book. Atomic notes hang off both this project MOC and a them
 - [[Castilian doctrine bars transfer of a share and succession by heirs]]
 - [[Castilian merchant practice held investors' capital for at least a year]]
 - [[Castilian compania coding and application 2026-12-01]]
+- [[Morquecho 1607 on partners' liability to creditors]]

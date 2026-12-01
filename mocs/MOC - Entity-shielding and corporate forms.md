@@ -141,3 +141,4 @@ Thematic hub for the corporate-form apparatus: asset-partitioning, identity-wrap
 ## Added 2026-12-01
 
 - [[Castilian compania coding and application 2026-12-01]] — `compania_castilla` coded blind from Hevia Bolaños (1617/1629): `CF2` = 0 on §13 as law's default; the Seville deeds sit inside the space the law leaves to pact; §30's limited liability for non-administering partners falls outside the `AP3`/`LR1` locator, opened as a family question; a custom layer between pact and law adopted as convention
+- [[Morquecho 1607 on partners' liability to creditors]] — the passive partner's limited liability (lib. II, c. IV, n. 25) holds among partners only; to creditors partners are bound *in solidum* by merchant custom (n. 26); a Seville–Canaries company before the Audiencia of the Canaries; Hevia §30 compresses it

@@ -1094,7 +1094,7 @@
       "type": "reference",
       "group": "reference",
       "label": "Castilian compania coding and application 2026-12-01",
-      "value": 15,
+      "value": 17,
       "color": "#66a61e",
       "shape": "dot"
     },
@@ -1670,7 +1670,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Entity shielding and owner shielding protect different trajectories",
-      "value": 57,
+      "value": 58,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -2723,7 +2723,7 @@
       "type": "source",
       "group": "source",
       "label": "Martinez Gijon 1979 on the Castilian compania",
-      "value": 23,
+      "value": 24,
       "color": "#7570b3",
       "shape": "dot"
     },
@@ -2750,7 +2750,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Mercado's Seville-Indies partner answered for no more than his account",
-      "value": 16,
+      "value": 17,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -2833,6 +2833,15 @@
       "label": "More than the sum requires a non-additive aggregation rule",
       "value": 19,
       "color": "#e6ab02",
+      "shape": "dot"
+    },
+    {
+      "id": "Morquecho 1607 on partners' liability to creditors",
+      "type": "source",
+      "group": "source",
+      "label": "Morquecho 1607 on partners' liability to creditors",
+      "value": 11,
+      "color": "#7570b3",
       "shape": "dot"
     },
     {
@@ -3767,7 +3776,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Salgado de Somoza separates the company's creditors from the partner's",
-      "value": 11,
+      "value": 12,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -6080,7 +6089,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - Entity-shielding and corporate forms",
-      "value": 190,
+      "value": 192,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -6134,7 +6143,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - HistorEE",
-      "value": 647,
+      "value": 649,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -16914,6 +16923,10 @@
     },
     {
       "from": "MOC - Entity-shielding and corporate forms",
+      "to": "Morquecho 1607 on partners' liability to creditors"
+    },
+    {
+      "from": "MOC - Entity-shielding and corporate forms",
       "to": "Natie and kabu-nakama are a convergence pair"
     },
     {
@@ -18559,6 +18572,10 @@
     {
       "from": "MOC - HistorEE",
       "to": "More than the sum requires a non-additive aggregation rule"
+    },
+    {
+      "from": "MOC - HistorEE",
+      "to": "Morquecho 1607 on partners' liability to creditors"
     },
     {
       "from": "MOC - HistorEE",
@@ -21599,6 +21616,34 @@
     {
       "from": "More than the sum requires a non-additive aggregation rule",
       "to": "Under absorption pooling raises the probability of ruin to the power of the pool"
+    },
+    {
+      "from": "Morquecho 1607 on partners' liability to creditors",
+      "to": "Castilian compania coding and application 2026-12-01"
+    },
+    {
+      "from": "Morquecho 1607 on partners' liability to creditors",
+      "to": "Entity shielding and owner shielding protect different trajectories"
+    },
+    {
+      "from": "Morquecho 1607 on partners' liability to creditors",
+      "to": "MOC - Entity-shielding and corporate forms"
+    },
+    {
+      "from": "Morquecho 1607 on partners' liability to creditors",
+      "to": "MOC - HistorEE"
+    },
+    {
+      "from": "Morquecho 1607 on partners' liability to creditors",
+      "to": "Martinez Gijon 1979 on the Castilian compania"
+    },
+    {
+      "from": "Morquecho 1607 on partners' liability to creditors",
+      "to": "Mercado's Seville-Indies partner answered for no more than his account"
+    },
+    {
+      "from": "Morquecho 1607 on partners' liability to creditors",
+      "to": "Salgado de Somoza separates the company's creditors from the partner's"
     },
     {
       "from": "Muhallefat and musadere - confiscation as an archive",

@@ -316,6 +316,7 @@ digraph vault {
   "Modi script and the forty million documents" [fillcolor="#66a61e", fontcolor=white, shape=ellipse];
   "Monte delle doti coding session 2026-10-15" [fillcolor="#66a61e", fontcolor=white, shape=ellipse];
   "More than the sum requires a non-additive aggregation rule" [fillcolor="#e6ab02", fontcolor=white, shape=ellipse];
+  "Morquecho 1607 on partners' liability to creditors" [fillcolor="#7570b3", fontcolor=white, shape=ellipse];
   "Muhallefat and musadere - confiscation as an archive" [fillcolor="#66a61e", fontcolor=white, shape=ellipse];
   "Multiplicative amplification is indifferent to what it amplifies" [fillcolor="#e6ab02", fontcolor=white, shape=ellipse];
   "Musonius's bee dies alone - the Stoic hive argued from the member's ruin" [fillcolor="#e6ab02", fontcolor=white, shape=ellipse];
@@ -3356,6 +3357,7 @@ digraph vault {
   "MOC - Entity-shielding and corporate forms" -> "Mare Liberum was a corporate legal weapon";
   "MOC - Entity-shielding and corporate forms" -> "Martinez Gijon 1979 on the Castilian compania";
   "MOC - Entity-shielding and corporate forms" -> "Mercado's Seville-Indies partner answered for no more than his account";
+  "MOC - Entity-shielding and corporate forms" -> "Morquecho 1607 on partners' liability to creditors";
   "MOC - Entity-shielding and corporate forms" -> "Natie and kabu-nakama are a convergence pair";
   "MOC - Entity-shielding and corporate forms" -> "Natie is a false cognate";
   "MOC - Entity-shielding and corporate forms" -> "Permanent capital pools across voyages as well as across partners";
@@ -3768,6 +3770,7 @@ digraph vault {
   "MOC - HistorEE" -> "Mercado's Seville-Indies partner answered for no more than his account";
   "MOC - HistorEE" -> "Monte delle doti coding session 2026-10-15";
   "MOC - HistorEE" -> "More than the sum requires a non-additive aggregation rule";
+  "MOC - HistorEE" -> "Morquecho 1607 on partners' liability to creditors";
   "MOC - HistorEE" -> "Musonius's bee dies alone - the Stoic hive argued from the member's ruin";
   "MOC - HistorEE" -> "Natie and kabu-nakama are a convergence pair";
   "MOC - HistorEE" -> "Natie is a false cognate";
@@ -4528,6 +4531,13 @@ digraph vault {
   "More than the sum requires a non-additive aggregation rule" -> "The absorbing barrier is a second route to the hypothesis not a sharpening of the first";
   "More than the sum requires a non-additive aggregation rule" -> "The expectation value describes a pool that re-shares not a population";
   "More than the sum requires a non-additive aggregation rule" -> "Under absorption pooling raises the probability of ruin to the power of the pool";
+  "Morquecho 1607 on partners' liability to creditors" -> "Castilian compania coding and application 2026-12-01";
+  "Morquecho 1607 on partners' liability to creditors" -> "Entity shielding and owner shielding protect different trajectories";
+  "Morquecho 1607 on partners' liability to creditors" -> "MOC - Entity-shielding and corporate forms";
+  "Morquecho 1607 on partners' liability to creditors" -> "MOC - HistorEE";
+  "Morquecho 1607 on partners' liability to creditors" -> "Martinez Gijon 1979 on the Castilian compania";
+  "Morquecho 1607 on partners' liability to creditors" -> "Mercado's Seville-Indies partner answered for no more than his account";
+  "Morquecho 1607 on partners' liability to creditors" -> "Salgado de Somoza separates the company's creditors from the partner's";
   "Muhallefat and musadere - confiscation as an archive" -> "Gurema - the insolvent estate distributed among creditors";
   "Muhallefat and musadere - confiscation as an archive" -> "MOC - Ottoman archives";
   "Muhallefat and musadere - confiscation as an archive" -> "Orta sandigi records - the guild and Janissary chests";
