@@ -1094,7 +1094,7 @@
       "type": "reference",
       "group": "reference",
       "label": "Castilian compania coding and application 2026-12-01",
-      "value": 17,
+      "value": 20,
       "color": "#66a61e",
       "shape": "dot"
     },
@@ -1112,7 +1112,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Castilian doctrine leaves the lost capital with its owner unless a pact shifts it",
-      "value": 16,
+      "value": 17,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -2125,6 +2125,15 @@
       "shape": "dot"
     },
     {
+      "id": "Hevia's Curia Filipica bars a partner's imprisonment for a debt to his co-partners",
+      "type": "source",
+      "group": "source",
+      "label": "Hevia's Curia Filipica bars a partner's imprisonment for a debt to his co-partners",
+      "value": 15,
+      "color": "#7570b3",
+      "shape": "dot"
+    },
+    {
       "id": "Hierocles values brothers for cooperating at a distance",
       "type": "permanent",
       "group": "seed",
@@ -2247,6 +2256,15 @@
       "group": "seed",
       "label": "Identity-wrapper and perpetual-monopoly are distinct shielding facets",
       "value": 30,
+      "color": "#e6ab02",
+      "shape": "dot"
+    },
+    {
+      "id": "In solidum carries three senses that code differently",
+      "type": "permanent",
+      "group": "seed",
+      "label": "In solidum carries three senses that code differently",
+      "value": 14,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -2840,7 +2858,7 @@
       "type": "source",
       "group": "source",
       "label": "Morquecho 1607 on partners' liability to creditors",
-      "value": 11,
+      "value": 18,
       "color": "#7570b3",
       "shape": "dot"
     },
@@ -6089,7 +6107,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - Entity-shielding and corporate forms",
-      "value": 192,
+      "value": 196,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -6143,7 +6161,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - HistorEE",
-      "value": 649,
+      "value": 653,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -6152,7 +6170,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - Historiography and method",
-      "value": 287,
+      "value": 289,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -13898,6 +13916,30 @@
       "to": "Stadsarchief Amsterdam - the notarial archive"
     },
     {
+      "from": "Hevia's Curia Filipica bars a partner's imprisonment for a debt to his co-partners",
+      "to": "Castilian compania coding and application 2026-12-01"
+    },
+    {
+      "from": "Hevia's Curia Filipica bars a partner's imprisonment for a debt to his co-partners",
+      "to": "Castilian doctrine leaves the lost capital with its owner unless a pact shifts it"
+    },
+    {
+      "from": "Hevia's Curia Filipica bars a partner's imprisonment for a debt to his co-partners",
+      "to": "In solidum carries three senses that code differently"
+    },
+    {
+      "from": "Hevia's Curia Filipica bars a partner's imprisonment for a debt to his co-partners",
+      "to": "MOC - Entity-shielding and corporate forms"
+    },
+    {
+      "from": "Hevia's Curia Filipica bars a partner's imprisonment for a debt to his co-partners",
+      "to": "MOC - HistorEE"
+    },
+    {
+      "from": "Hevia's Curia Filipica bars a partner's imprisonment for a debt to his co-partners",
+      "to": "Morquecho 1607 on partners' liability to creditors"
+    },
+    {
       "from": "Hierocles values brothers for cooperating at a distance",
       "to": "Diversification runs across bottoms not across partners"
     },
@@ -14348,6 +14390,30 @@
     {
       "from": "Identity-wrapper and perpetual-monopoly are distinct shielding facets",
       "to": "The alleenrecht is monopoly held as tradable property"
+    },
+    {
+      "from": "In solidum carries three senses that code differently",
+      "to": "Castilian compania coding and application 2026-12-01"
+    },
+    {
+      "from": "In solidum carries three senses that code differently",
+      "to": "Hevia's Curia Filipica bars a partner's imprisonment for a debt to his co-partners"
+    },
+    {
+      "from": "In solidum carries three senses that code differently",
+      "to": "MOC - Entity-shielding and corporate forms"
+    },
+    {
+      "from": "In solidum carries three senses that code differently",
+      "to": "MOC - HistorEE"
+    },
+    {
+      "from": "In solidum carries three senses that code differently",
+      "to": "MOC - Historiography and method"
+    },
+    {
+      "from": "In solidum carries three senses that code differently",
+      "to": "Morquecho 1607 on partners' liability to creditors"
     },
     {
       "from": "Independence of apparatus is not independence of question",
@@ -16863,7 +16929,15 @@
     },
     {
       "from": "MOC - Entity-shielding and corporate forms",
+      "to": "Hevia's Curia Filipica bars a partner's imprisonment for a debt to his co-partners"
+    },
+    {
+      "from": "MOC - Entity-shielding and corporate forms",
       "to": "Identity-wrapper and perpetual-monopoly are distinct shielding facets"
+    },
+    {
+      "from": "MOC - Entity-shielding and corporate forms",
+      "to": "In solidum carries three senses that code differently"
     },
     {
       "from": "MOC - Entity-shielding and corporate forms",
@@ -18463,6 +18537,10 @@
     },
     {
       "from": "MOC - HistorEE",
+      "to": "Hevia's Curia Filipica bars a partner's imprisonment for a debt to his co-partners"
+    },
+    {
+      "from": "MOC - HistorEE",
       "to": "Hierocles values brothers for cooperating at a distance"
     },
     {
@@ -18480,6 +18558,10 @@
     {
       "from": "MOC - HistorEE",
       "to": "Identity-wrapper and perpetual-monopoly are distinct shielding facets"
+    },
+    {
+      "from": "MOC - HistorEE",
+      "to": "In solidum carries three senses that code differently"
     },
     {
       "from": "MOC - HistorEE",
@@ -19372,6 +19454,10 @@
     {
       "from": "MOC - Historiography and method",
       "to": "Homoplasy is the finding not the noise"
+    },
+    {
+      "from": "MOC - Historiography and method",
+      "to": "In solidum carries three senses that code differently"
     },
     {
       "from": "MOC - Historiography and method",
@@ -21624,6 +21710,14 @@
     {
       "from": "Morquecho 1607 on partners' liability to creditors",
       "to": "Entity shielding and owner shielding protect different trajectories"
+    },
+    {
+      "from": "Morquecho 1607 on partners' liability to creditors",
+      "to": "Hevia's Curia Filipica bars a partner's imprisonment for a debt to his co-partners"
+    },
+    {
+      "from": "Morquecho 1607 on partners' liability to creditors",
+      "to": "In solidum carries three senses that code differently"
     },
     {
       "from": "Morquecho 1607 on partners' liability to creditors",

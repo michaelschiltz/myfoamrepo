@@ -421,3 +421,5 @@ Project hub for the book. Atomic notes hang off both this project MOC and a them
 - [[Castilian merchant practice held investors' capital for at least a year]]
 - [[Castilian compania coding and application 2026-12-01]]
 - [[Morquecho 1607 on partners' liability to creditors]]
+- [[Hevia's Curia Filipica bars a partner's imprisonment for a debt to his co-partners]]
+- [[In solidum carries three senses that code differently]]

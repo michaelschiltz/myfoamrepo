@@ -211,3 +211,4 @@ Where the sources for the European companies are and are not machine-readable is
 - [[The persistence coefficient fails even where the dynamics are ergodic]] — dynamical ergodicity is necessary, not sufficient; add homogeneous steady states and no interference
 - [[A long-horizon persistence coefficient bounds no relaxation time]] — qualifies the squeeze inequality; fixed heterogeneity as the third reading
 - [[Common shocks leave the cross-section a single realisation]] — §3.1 as Birkhoff's failure case; where spatial and temporal failures meet
+- [[In solidum carries three senses that code differently]] — a coding hazard for `LR1`: joint-and-several, stake cap and *beneficium competentiae* share one phrase
