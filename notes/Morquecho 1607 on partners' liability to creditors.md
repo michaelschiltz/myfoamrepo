@@ -54,7 +54,7 @@ Semi-diplomatic: long *s* as *s*; abbreviations of the allegations kept as print
 
 ## Next
 
-- **Decio, *cons.* 510, col. 2.** Morquecho n. 22 cites it for the rule that a partner binds his partners only by contracting in the company's name, and Hevia cites it for §30. If §30's stake cap rests on the name rule, it is a rule about outside creditors after all. The standard edition is Venice 1575 (2 tomi); Frankfurt 1588 also exists. No open digital copy found yet.
+- **Decio, *cons.* 510**: read. It is an agency opinion; Hevia uses it for the administrator being sued in the company's name, and it does not carry the stake cap ([[Decio's consilium 510 is an agency opinion that Hevia turns into company liability]]). **Ancarano, *cons.* 332**, is now the cap's authority to read.
 - **Decis. Gen. 46, nn. 3–4** (the Genoese Rota): the custom's own authority.
 - **Bartolus on l. *eandem*, D. de duobus reis.**
 - **A consulado ordinance**, Burgos, Seville or Bilbao before 1737, stating the custom in Castilian law itself.

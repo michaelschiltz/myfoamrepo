@@ -423,3 +423,4 @@ Project hub for the book. Atomic notes hang off both this project MOC and a them
 - [[Morquecho 1607 on partners' liability to creditors]]
 - [[Hevia's Curia Filipica bars a partner's imprisonment for a debt to his co-partners]]
 - [[In solidum carries three senses that code differently]]
+- [[Decio's consilium 510 is an agency opinion that Hevia turns into company liability]]

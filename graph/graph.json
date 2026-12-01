@@ -1094,7 +1094,7 @@
       "type": "reference",
       "group": "reference",
       "label": "Castilian compania coding and application 2026-12-01",
-      "value": 20,
+      "value": 22,
       "color": "#66a61e",
       "shape": "dot"
     },
@@ -1357,6 +1357,15 @@
       "label": "Darwin's bee series is a space-for-time substitution that licenses possibility not pathway",
       "value": 27,
       "color": "#e6ab02",
+      "shape": "dot"
+    },
+    {
+      "id": "Decio's consilium 510 is an agency opinion that Hevia turns into company liability",
+      "type": "source",
+      "group": "source",
+      "label": "Decio's consilium 510 is an agency opinion that Hevia turns into company liability",
+      "value": 13,
+      "color": "#7570b3",
       "shape": "dot"
     },
     {
@@ -2129,7 +2138,7 @@
       "type": "source",
       "group": "source",
       "label": "Hevia's Curia Filipica bars a partner's imprisonment for a debt to his co-partners",
-      "value": 15,
+      "value": 17,
       "color": "#7570b3",
       "shape": "dot"
     },
@@ -2264,7 +2273,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "In solidum carries three senses that code differently",
-      "value": 14,
+      "value": 15,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -2858,7 +2867,7 @@
       "type": "source",
       "group": "source",
       "label": "Morquecho 1607 on partners' liability to creditors",
-      "value": 18,
+      "value": 21,
       "color": "#7570b3",
       "shape": "dot"
     },
@@ -6107,7 +6116,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - Entity-shielding and corporate forms",
-      "value": 196,
+      "value": 198,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -6161,7 +6170,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - HistorEE",
-      "value": 653,
+      "value": 655,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -10970,6 +10979,30 @@
     {
       "from": "Darwin's bee series is a space-for-time substitution that licenses possibility not pathway",
       "to": "Whiggish history of finance names the ascent narrative"
+    },
+    {
+      "from": "Decio's consilium 510 is an agency opinion that Hevia turns into company liability",
+      "to": "Castilian compania coding and application 2026-12-01"
+    },
+    {
+      "from": "Decio's consilium 510 is an agency opinion that Hevia turns into company liability",
+      "to": "Hevia's Curia Filipica bars a partner's imprisonment for a debt to his co-partners"
+    },
+    {
+      "from": "Decio's consilium 510 is an agency opinion that Hevia turns into company liability",
+      "to": "In solidum carries three senses that code differently"
+    },
+    {
+      "from": "Decio's consilium 510 is an agency opinion that Hevia turns into company liability",
+      "to": "MOC - Entity-shielding and corporate forms"
+    },
+    {
+      "from": "Decio's consilium 510 is an agency opinion that Hevia turns into company liability",
+      "to": "MOC - HistorEE"
+    },
+    {
+      "from": "Decio's consilium 510 is an agency opinion that Hevia turns into company liability",
+      "to": "Morquecho 1607 on partners' liability to creditors"
     },
     {
       "from": "Decoupling substitutes proxy legibility for outcome legibility",
@@ -16901,6 +16934,10 @@
     },
     {
       "from": "MOC - Entity-shielding and corporate forms",
+      "to": "Decio's consilium 510 is an agency opinion that Hevia turns into company liability"
+    },
+    {
+      "from": "MOC - Entity-shielding and corporate forms",
       "to": "Decoupling substitutes proxy legibility for outcome legibility"
     },
     {
@@ -18398,6 +18435,10 @@
     {
       "from": "MOC - HistorEE",
       "to": "Darwin's bee series is a space-for-time substitution that licenses possibility not pathway"
+    },
+    {
+      "from": "MOC - HistorEE",
+      "to": "Decio's consilium 510 is an agency opinion that Hevia turns into company liability"
     },
     {
       "from": "MOC - HistorEE",
@@ -21706,6 +21747,10 @@
     {
       "from": "Morquecho 1607 on partners' liability to creditors",
       "to": "Castilian compania coding and application 2026-12-01"
+    },
+    {
+      "from": "Morquecho 1607 on partners' liability to creditors",
+      "to": "Decio's consilium 510 is an agency opinion that Hevia turns into company liability"
     },
     {
       "from": "Morquecho 1607 on partners' liability to creditors",

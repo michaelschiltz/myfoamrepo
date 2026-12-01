@@ -152,6 +152,7 @@ digraph vault {
   "DHARMA - an ERC Synergy project that produced a TEI corpus of inscriptions" [fillcolor="#66a61e", fontcolor=white, shape=ellipse];
   "Danxin archives - National Taiwan University" [fillcolor="#66a61e", fontcolor=white, shape=ellipse];
   "Darwin's bee series is a space-for-time substitution that licenses possibility not pathway" [fillcolor="#e6ab02", fontcolor=white, shape=ellipse];
+  "Decio's consilium 510 is an agency opinion that Hevia turns into company liability" [fillcolor="#7570b3", fontcolor=white, shape=ellipse];
   "Decoupling substitutes proxy legibility for outcome legibility" [fillcolor="#e6ab02", fontcolor=white, shape=ellipse];
   "Deep-roots variables are symplesiomorphies" [fillcolor="#e6ab02", fontcolor=white, shape=ellipse];
   "Defending expected utility by axiomatics forfeits its normative claim" [fillcolor="#e6ab02", fontcolor=white, shape=ellipse];
@@ -1867,6 +1868,12 @@ digraph vault {
   "Darwin's bee series is a space-for-time substitution that licenses possibility not pathway" -> "The hexagon is optimal only among neighbours";
   "Darwin's bee series is a space-for-time substitution that licenses possibility not pathway" -> "The optimum does not identify the route that reached it";
   "Darwin's bee series is a space-for-time substitution that licenses possibility not pathway" -> "Whiggish history of finance names the ascent narrative";
+  "Decio's consilium 510 is an agency opinion that Hevia turns into company liability" -> "Castilian compania coding and application 2026-12-01";
+  "Decio's consilium 510 is an agency opinion that Hevia turns into company liability" -> "Hevia's Curia Filipica bars a partner's imprisonment for a debt to his co-partners";
+  "Decio's consilium 510 is an agency opinion that Hevia turns into company liability" -> "In solidum carries three senses that code differently";
+  "Decio's consilium 510 is an agency opinion that Hevia turns into company liability" -> "MOC - Entity-shielding and corporate forms";
+  "Decio's consilium 510 is an agency opinion that Hevia turns into company liability" -> "MOC - HistorEE";
+  "Decio's consilium 510 is an agency opinion that Hevia turns into company liability" -> "Morquecho 1607 on partners' liability to creditors";
   "Decoupling substitutes proxy legibility for outcome legibility" -> "MOC - Entity-shielding and corporate forms";
   "Decoupling substitutes proxy legibility for outcome legibility" -> "MOC - HistorEE";
   "Decoupling substitutes proxy legibility for outcome legibility" -> "MOC - Risk-sharing vs risk-pricing";
@@ -3349,6 +3356,7 @@ digraph vault {
   "MOC - Entity-shielding and corporate forms" -> "Castilian merchant practice held investors' capital for at least a year";
   "MOC - Entity-shielding and corporate forms" -> "Comanda coding collated with the editors' study 2026-11-01";
   "MOC - Entity-shielding and corporate forms" -> "Comanda primary pass coding and adjudication 2026-10-27";
+  "MOC - Entity-shielding and corporate forms" -> "Decio's consilium 510 is an agency opinion that Hevia turns into company liability";
   "MOC - Entity-shielding and corporate forms" -> "Decoupling substitutes proxy legibility for outcome legibility";
   "MOC - Entity-shielding and corporate forms" -> "Entitlement by liability versus entitlement by membership";
   "MOC - Entity-shielding and corporate forms" -> "Entity shielding and owner shielding protect different trajectories";
@@ -3724,6 +3732,7 @@ digraph vault {
   "MOC - HistorEE" -> "Cooperation is an averaging puzzle and sovereign repayment is a barrier puzzle";
   "MOC - HistorEE" -> "Count degrees of freedom not cells";
   "MOC - HistorEE" -> "Darwin's bee series is a space-for-time substitution that licenses possibility not pathway";
+  "MOC - HistorEE" -> "Decio's consilium 510 is an agency opinion that Hevia turns into company liability";
   "MOC - HistorEE" -> "Defending expected utility by axiomatics forfeits its normative claim";
   "MOC - HistorEE" -> "Discipline the Whig epithet by pinning it to teleology and survivorship";
   "MOC - HistorEE" -> "Divergent arbitrary particulars are the independence diagnostic";
@@ -4551,6 +4560,7 @@ digraph vault {
   "More than the sum requires a non-additive aggregation rule" -> "The expectation value describes a pool that re-shares not a population";
   "More than the sum requires a non-additive aggregation rule" -> "Under absorption pooling raises the probability of ruin to the power of the pool";
   "Morquecho 1607 on partners' liability to creditors" -> "Castilian compania coding and application 2026-12-01";
+  "Morquecho 1607 on partners' liability to creditors" -> "Decio's consilium 510 is an agency opinion that Hevia turns into company liability";
   "Morquecho 1607 on partners' liability to creditors" -> "Entity shielding and owner shielding protect different trajectories";
   "Morquecho 1607 on partners' liability to creditors" -> "Hevia's Curia Filipica bars a partner's imprisonment for a debt to his co-partners";
   "Morquecho 1607 on partners' liability to creditors" -> "In solidum carries three senses that code differently";
