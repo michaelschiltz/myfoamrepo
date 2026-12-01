@@ -47,8 +47,14 @@ Semi-diplomatic: long *s* as *s*; abbreviations of the allegations kept as print
 4. **A Carrera case, decided.** A Seville–Canaries company trading to the Indies, adjudicated by the Audiencia of the Canaries in Morquecho's own practice. The partner who did not give the mandate had no action against the mandatary. The company did not sue as one: the contracting partner alone held the action, and his partner could not compel its cession. That is evidence for `LP3` (no suit by the company as such) in judicial practice, reported by a jurist who argued the case. It is not a deed. Class: a jurist's report of a decision, secondary for the decision.
 5. **Non-independence.** Morquecho and Hevia share authorities (Bartolus, Alexander, Decio, Socinus, the Genoese *decisiones*), and Hevia cites Morquecho. They are one witness on what they share. Body 26 adds what Hevia's §30 leaves out; it is not a second voice for §30.
 
+6. **The Partidas is silent on outside creditors, not contrary.** None of the seventeen laws of Partidas 5.10 (Salamanca 1555, Quinta Partida fols. 55–60; Zotero `MLJGW7HC`) says whether one partner's contract binds the others toward a third party.
+   - L. 16 treats a loan a partner raises «por pro de la compañia» as his own debt with recourse inside the company. If payable at once, he takes it from the common fund. If at a term, he divides the common goods and «deue tomar recabdo de cada vno dellos, que pague su parte de aquella debda, al plazo que puso de la pagar» (fol. 60v).
+   - López's gloss *Comun* (d) cites Baldus and Angelus: where one of several merchant partners «exercuit fundicum» and «mansit obligatus in mille», he may not keep that much back at the division, «sed bene potest sibi caueri de indemnitate». The manager is the obligor and his partners indemnify him.
+   - So the custom of n. 26, that partners are bound to outside creditors, fills a gap in the statute and does not override a rule. That makes Hevia §14's ordering of custom before statute easier to apply, not a conflict.
+
 ## Next
 
+- **Decio, *cons.* 510, col. 2.** Morquecho n. 22 cites it for the rule that a partner binds his partners only by contracting in the company's name, and Hevia cites it for §30. If §30's stake cap rests on the name rule, it is a rule about outside creditors after all. The standard edition is Venice 1575 (2 tomi); Frankfurt 1588 also exists. No open digital copy found yet.
 - **Decis. Gen. 46, nn. 3–4** (the Genoese Rota): the custom's own authority.
 - **Bartolus on l. *eandem*, D. de duobus reis.**
 - **A consulado ordinance**, Burgos, Seville or Bilbao before 1737, stating the custom in Castilian law itself.
