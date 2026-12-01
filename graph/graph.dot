@@ -41,6 +41,7 @@ digraph vault {
   "Among isoelastic transforms only the logarithm has no boundary" [fillcolor="#e6ab02", fontcolor=white, shape=ellipse];
   "Amsterdam notaries drafted ship-pledged and goods-pledged bodemerij as one instrument" [fillcolor="#e6ab02", fontcolor=white, shape=ellipse];
   "An absorbing barrier breaks ergodicity by construction" [fillcolor="#e6ab02", fontcolor=white, shape=ellipse];
+  "Ancarano's consilium 332 caps the passive partner's liability to a creditor at the company's body" [fillcolor="#7570b3", fontcolor=white, shape=ellipse];
   "Answering EU's failures with more psychology instantiates the complaint" [fillcolor="#e6ab02", fontcolor=white, shape=ellipse];
   "Antifragility is defined by an ensemble Jensen gap" [fillcolor="#e6ab02", fontcolor=white, shape=ellipse];
   "Antipater sorts communities by the Stoic theory of mixture" [fillcolor="#e6ab02", fontcolor=white, shape=ellipse];
@@ -1085,6 +1086,13 @@ digraph vault {
   "An absorbing barrier breaks ergodicity by construction" -> "Nothing in the ergodic theorem fails in geometric Brownian motion";
   "An absorbing barrier breaks ergodicity by construction" -> "The ensemble average is the local descriptor of a barrier-shielded agent";
   "An absorbing barrier breaks ergodicity by construction" -> "The real cut is shielded-and-pooled versus unshielded";
+  "Ancarano's consilium 332 caps the passive partner's liability to a creditor at the company's body" -> "Castilian compania coding and application 2026-12-01";
+  "Ancarano's consilium 332 caps the passive partner's liability to a creditor at the company's body" -> "Decio's consilium 510 is an agency opinion that Hevia turns into company liability";
+  "Ancarano's consilium 332 caps the passive partner's liability to a creditor at the company's body" -> "Hevia's Curia Filipica bars a partner's imprisonment for a debt to his co-partners";
+  "Ancarano's consilium 332 caps the passive partner's liability to a creditor at the company's body" -> "In solidum carries three senses that code differently";
+  "Ancarano's consilium 332 caps the passive partner's liability to a creditor at the company's body" -> "MOC - Entity-shielding and corporate forms";
+  "Ancarano's consilium 332 caps the passive partner's liability to a creditor at the company's body" -> "MOC - HistorEE";
+  "Ancarano's consilium 332 caps the passive partner's liability to a creditor at the company's body" -> "Morquecho 1607 on partners' liability to creditors";
   "Answering EU's failures with more psychology instantiates the complaint" -> "Defending expected utility by axiomatics forfeits its normative claim";
   "Answering EU's failures with more psychology instantiates the complaint" -> "Do not claim history-dependence as the novelty";
   "Answering EU's failures with more psychology instantiates the complaint" -> "Doctor Wakker and Wang 2020 on the ergodicity problem";
@@ -1868,6 +1876,7 @@ digraph vault {
   "Darwin's bee series is a space-for-time substitution that licenses possibility not pathway" -> "The hexagon is optimal only among neighbours";
   "Darwin's bee series is a space-for-time substitution that licenses possibility not pathway" -> "The optimum does not identify the route that reached it";
   "Darwin's bee series is a space-for-time substitution that licenses possibility not pathway" -> "Whiggish history of finance names the ascent narrative";
+  "Decio's consilium 510 is an agency opinion that Hevia turns into company liability" -> "Ancarano's consilium 332 caps the passive partner's liability to a creditor at the company's body";
   "Decio's consilium 510 is an agency opinion that Hevia turns into company liability" -> "Castilian compania coding and application 2026-12-01";
   "Decio's consilium 510 is an agency opinion that Hevia turns into company liability" -> "Hevia's Curia Filipica bars a partner's imprisonment for a debt to his co-partners";
   "Decio's consilium 510 is an agency opinion that Hevia turns into company liability" -> "In solidum carries three senses that code differently";
@@ -3347,6 +3356,7 @@ digraph vault {
   "MOC - Entity-shielding and corporate forms" -> "A pledge secures an obligation and does not enlarge it";
   "MOC - Entity-shielding and corporate forms" -> "A scheme for extending the entity census";
   "MOC - Entity-shielding and corporate forms" -> "Absorption is a path-dependence mechanism distinct from reinforcement";
+  "MOC - Entity-shielding and corporate forms" -> "Ancarano's consilium 332 caps the passive partner's liability to a creditor at the company's body";
   "MOC - Entity-shielding and corporate forms" -> "Antipater sorts communities by the Stoic theory of mixture";
   "MOC - Entity-shielding and corporate forms" -> "Arthur's lock-in and capital lock-in are different objects";
   "MOC - Entity-shielding and corporate forms" -> "Barcelona law kept the commendatary's creditors off the comanda goods";
@@ -3708,6 +3718,7 @@ digraph vault {
   "MOC - HistorEE" -> "Agentic research set-ups - the public landscape against the HistorEE protocol";
   "MOC - HistorEE" -> "Aktipis and Cronk on need-based transfers and herd survival";
   "MOC - HistorEE" -> "Among isoelastic transforms only the logarithm has no boundary";
+  "MOC - HistorEE" -> "Ancarano's consilium 332 caps the passive partner's liability to a creditor at the company's body";
   "MOC - HistorEE" -> "Answering EU's failures with more psychology instantiates the complaint";
   "MOC - HistorEE" -> "Antifragility is defined by an ensemble Jensen gap";
   "MOC - HistorEE" -> "Antipater sorts communities by the Stoic theory of mixture";
@@ -4559,6 +4570,7 @@ digraph vault {
   "More than the sum requires a non-additive aggregation rule" -> "The absorbing barrier is a second route to the hypothesis not a sharpening of the first";
   "More than the sum requires a non-additive aggregation rule" -> "The expectation value describes a pool that re-shares not a population";
   "More than the sum requires a non-additive aggregation rule" -> "Under absorption pooling raises the probability of ruin to the power of the pool";
+  "Morquecho 1607 on partners' liability to creditors" -> "Ancarano's consilium 332 caps the passive partner's liability to a creditor at the company's body";
   "Morquecho 1607 on partners' liability to creditors" -> "Castilian compania coding and application 2026-12-01";
   "Morquecho 1607 on partners' liability to creditors" -> "Decio's consilium 510 is an agency opinion that Hevia turns into company liability";
   "Morquecho 1607 on partners' liability to creditors" -> "Entity shielding and owner shielding protect different trajectories";

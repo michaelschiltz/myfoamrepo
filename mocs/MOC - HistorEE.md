@@ -424,3 +424,4 @@ Project hub for the book. Atomic notes hang off both this project MOC and a them
 - [[Hevia's Curia Filipica bars a partner's imprisonment for a debt to his co-partners]]
 - [[In solidum carries three senses that code differently]]
 - [[Decio's consilium 510 is an agency opinion that Hevia turns into company liability]]
+- [[Ancarano's consilium 332 caps the passive partner's liability to a creditor at the company's body]]
