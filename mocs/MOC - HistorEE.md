@@ -425,3 +425,4 @@ Project hub for the book. Atomic notes hang off both this project MOC and a them
 - [[In solidum carries three senses that code differently]]
 - [[Decio's consilium 510 is an agency opinion that Hevia turns into company liability]]
 - [[Ancarano's consilium 332 caps the passive partner's liability to a creditor at the company's body]]
+- [[The Genoese Rota binds to creditors only the partners whose names are expressed]]

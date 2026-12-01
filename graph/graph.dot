@@ -516,6 +516,7 @@ digraph vault {
   "The Dubrovnik Ottoman documents in three scripts" [fillcolor="#66a61e", fontcolor=white, shape=ellipse];
   "The Dubrovnik quarantine of 1377" [fillcolor="#66a61e", fontcolor=white, shape=ellipse];
   "The Fugger diversified activity while concentrating the barrier" [fillcolor="#e6ab02", fontcolor=white, shape=ellipse];
+  "The Genoese Rota binds to creditors only the partners whose names are expressed" [fillcolor="#7570b3", fontcolor=white, shape=ellipse];
   "The German Wirtschaftsarchive - a distributed business archive" [fillcolor="#66a61e", fontcolor=white, shape=ellipse];
   "The Hanafi investor answers beyond his capital for the agent's purchases and the Maliki does not" [fillcolor="#e6ab02", fontcolor=white, shape=ellipse];
   "The Khalili Bactrian documents - a private collection as the archive" [fillcolor="#66a61e", fontcolor=white, shape=ellipse];
@@ -1093,6 +1094,7 @@ digraph vault {
   "Ancarano's consilium 332 caps the passive partner's liability to a creditor at the company's body" -> "MOC - Entity-shielding and corporate forms";
   "Ancarano's consilium 332 caps the passive partner's liability to a creditor at the company's body" -> "MOC - HistorEE";
   "Ancarano's consilium 332 caps the passive partner's liability to a creditor at the company's body" -> "Morquecho 1607 on partners' liability to creditors";
+  "Ancarano's consilium 332 caps the passive partner's liability to a creditor at the company's body" -> "The Genoese Rota binds to creditors only the partners whose names are expressed";
   "Answering EU's failures with more psychology instantiates the complaint" -> "Defending expected utility by axiomatics forfeits its normative claim";
   "Answering EU's failures with more psychology instantiates the complaint" -> "Do not claim history-dependence as the novelty";
   "Answering EU's failures with more psychology instantiates the complaint" -> "Doctor Wakker and Wang 2020 on the ergodicity problem";
@@ -3409,6 +3411,7 @@ digraph vault {
   "MOC - Entity-shielding and corporate forms" -> "Taleb specifies the firewall in chapter 4 and condemns it in chapter 23";
   "MOC - Entity-shielding and corporate forms" -> "The Antwerp phases separate on two cells and the boundary is textual";
   "MOC - Entity-shielding and corporate forms" -> "The Bodmerei shield was a default rule and Amsterdam contracted out of it";
+  "MOC - Entity-shielding and corporate forms" -> "The Genoese Rota binds to creditors only the partners whose names are expressed";
   "MOC - Entity-shielding and corporate forms" -> "The Hanafi investor answers beyond his capital for the agent's purchases and the Maliki does not";
   "MOC - Entity-shielding and corporate forms" -> "The Roman universitas makes the JSC case parallelism not convergence";
   "MOC - Entity-shielding and corporate forms" -> "The Sarta company held no common fund";
@@ -3879,6 +3882,7 @@ digraph vault {
   "MOC - HistorEE" -> "The Bamiyan granary wrote the liability rule into the grain transfer";
   "MOC - HistorEE" -> "The Brussels experiment - Vanhoyweghen et al 2022 and its sequels";
   "MOC - HistorEE" -> "The Copenhagen experiment - Meder et al 2021 and its pre-registered successor";
+  "MOC - HistorEE" -> "The Genoese Rota binds to creditors only the partners whose names are expressed";
   "MOC - HistorEE" -> "The Kux carries transferability with unlimited liability";
   "MOC - HistorEE" -> "The Roman universitas makes the JSC case parallelism not convergence";
   "MOC - HistorEE" -> "The Wakker counterexample refutes expected log utility too";
@@ -4581,6 +4585,7 @@ digraph vault {
   "Morquecho 1607 on partners' liability to creditors" -> "Martinez Gijon 1979 on the Castilian compania";
   "Morquecho 1607 on partners' liability to creditors" -> "Mercado's Seville-Indies partner answered for no more than his account";
   "Morquecho 1607 on partners' liability to creditors" -> "Salgado de Somoza separates the company's creditors from the partner's";
+  "Morquecho 1607 on partners' liability to creditors" -> "The Genoese Rota binds to creditors only the partners whose names are expressed";
   "Muhallefat and musadere - confiscation as an archive" -> "Gurema - the insolvent estate distributed among creditors";
   "Muhallefat and musadere - confiscation as an archive" -> "MOC - Ottoman archives";
   "Muhallefat and musadere - confiscation as an archive" -> "Orta sandigi records - the guild and Janissary chests";
@@ -6110,6 +6115,14 @@ digraph vault {
   "The Fugger diversified activity while concentrating the barrier" -> "MOC - Risk-sharing vs risk-pricing";
   "The Fugger diversified activity while concentrating the barrier" -> "Pooling's sign is set by the correlation of its baskets";
   "The Fugger diversified activity while concentrating the barrier" -> "The real cut is shielded-and-pooled versus unshielded";
+  "The Genoese Rota binds to creditors only the partners whose names are expressed" -> "Ancarano's consilium 332 caps the passive partner's liability to a creditor at the company's body";
+  "The Genoese Rota binds to creditors only the partners whose names are expressed" -> "Castilian compania coding and application 2026-12-01";
+  "The Genoese Rota binds to creditors only the partners whose names are expressed" -> "Decio's consilium 510 is an agency opinion that Hevia turns into company liability";
+  "The Genoese Rota binds to creditors only the partners whose names are expressed" -> "In solidum carries three senses that code differently";
+  "The Genoese Rota binds to creditors only the partners whose names are expressed" -> "MOC - Entity-shielding and corporate forms";
+  "The Genoese Rota binds to creditors only the partners whose names are expressed" -> "MOC - HistorEE";
+  "The Genoese Rota binds to creditors only the partners whose names are expressed" -> "Mercado's Seville-Indies partner answered for no more than his account";
+  "The Genoese Rota binds to creditors only the partners whose names are expressed" -> "Morquecho 1607 on partners' liability to creditors";
   "The German Wirtschaftsarchive - a distributed business archive" -> "Archives nationales du monde du travail - Roubaix";
   "The German Wirtschaftsarchive - a distributed business archive" -> "Fuggerarchiv - Dillingen";
   "The German Wirtschaftsarchive - a distributed business archive" -> "IISG and NEHA - Amsterdam";

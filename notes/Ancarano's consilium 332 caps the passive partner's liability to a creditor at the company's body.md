@@ -33,12 +33,13 @@ The facts as they emerge from fol. 144r:
 ## Reading
 
 1. **The cap faces a creditor.** The plaintiff is a depositor, not a partner. Ancarano caps the passive partner's liability to an outside creditor at the company's body and bars recourse to his other goods. The ground is that the obligation is represented only in that body. **This corrects [[Morquecho 1607 on partners' liability to creditors]], point 1:** Hevia §30's stake cap has a creditor-facing authority, and Hevia follows it.
-2. **Two learned lines, not one.** Morquecho nn. 25–26 (Alexander on *l. si vnus*; Bartolus on *l. eandem*; *decis. Gen.* 46) confine the cap to relations among partners and bind partners to outside creditors by merchant custom. Ancarano holds the cap against a creditor where the company has a defined body and form, and puts the burden of inquiry on whoever deals with its agents. Hevia's §30 sides with Ancarano, while his §14 puts custom ahead of statute. The tension is now in Hevia's own text.
+2. **Not a second line after all.** Morquecho n. 26 seemed to bind partners to outside creditors by custom. Its source, the Genoese Rota's *decisio* 46, binds only partners «quorum nomen expressum est». Iacopo traded under the administrators' names «& sociorum», so his name was not expressed, and the two authorities agree ([[The Genoese Rota binds to creditors only the partners whose names are expressed]]).
 3. **Conditional, not general.** The cap rests on the company's form being fixed and knowable: a stated capital, a place, books, a sign, deputed administrators. That is closer to `asset-partitioning` by publicity than to a general rule for every *societas*.
 4. **For the cells.** This is evidence for `LR1` in sense 2 of [[In solidum carries three senses that code differently]], toward third parties, but with the passive partner as locator. It bears on the open `AP3`/`LR1` locator question (HistorEE_codebooks logbook 1, 2026-12-01), not on the cells as they stand. «Quoddam intellectuale in quo reputantur debita & credita» is also evidence for the entity-shielding cells. Nothing is coded.
 
 ## Links
 
+- [[The Genoese Rota binds to creditors only the partners whose names are expressed]]
 - [[Decio's consilium 510 is an agency opinion that Hevia turns into company liability]]
 - [[Morquecho 1607 on partners' liability to creditors]]
 - [[Hevia's Curia Filipica bars a partner's imprisonment for a debt to his co-partners]]
