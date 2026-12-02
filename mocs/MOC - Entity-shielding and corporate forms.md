@@ -147,7 +147,7 @@ Thematic hub for the corporate-form apparatus: asset-partitioning, identity-wrap
 - [[Decio's consilium 510 is an agency opinion that Hevia turns into company liability]] — the agent who contracts in the principal's name binds only the principal; Hevia §30 makes the company the principal and the administrator its agent toward creditors; the stake cap is not in Decio
 - [[Ancarano's consilium 332 caps the passive partner's liability to a creditor at the company's body]] — Rome/Venice exchange company; a depositor cannot reach the non-administering partner beyond the *corpus societatis*, «quia ibi obligatio representatur solum in corpore societatis»; the authority for Hevia §30's cap; against Morquecho n. 26
 - [[The Genoese Rota binds to creditors only the partners whose names are expressed]] — *decis. Gen.* 46: the merchant custom binds *in solidum* only partners «quorum nomen expressum est»; unnamed partners answer to their stake; reconciles Morquecho n. 26 with Ancarano 332 and Hevia §30
-- [[Naming a partner pledges his wealth trajectory to the company's credit]] — interpretation: limited liability arises from agency, the creditor's duty to inquire and the *corpus societatis*, not from privilege; named partners buy the firm's credit with ruin exposure, unnamed partners buy safety; legible bounds rather than marketability drew passive capital
+- [[Naming a partner pledges his wealth trajectory to the company's credit]] — interpretation: capped exposure (not limited liability) arises from agency, the creditor's duty to inquire and the *corpus societatis*, not from privilege; named partners buy the firm's credit with ruin exposure, unnamed partners buy safety; legible bounds rather than marketability drew passive capital
 
 ## Added 2026-12-02
 

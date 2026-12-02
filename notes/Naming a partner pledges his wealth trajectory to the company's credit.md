@@ -12,15 +12,15 @@ status: seed
 
 **Interpretation, built on [[The Genoese Rota binds to creditors only the partners whose names are expressed]]. The sources establish the rule; the reading below is ours.**
 
-## Limited liability from below
+## Capped exposure from below, not limited liability
 
-The usual story has limited liability granted from above, as a privilege of chartered or joint-stock companies, with entity shielding first and owner shielding much later. In the sixteenth-century learned law of the *societas* it arises from below, as a by-product of three doctrines the jurists already held:
+The usual story has limited liability granted from above, as a privilege of chartered or joint-stock companies, with entity shielding first and owner shielding much later. In the sixteenth-century learned law of the *societas*, something with the same effect arises from below, but it is not limited liability. No partner is liable up to a limit. The rule decides who is a debtor at all, so named partners are bound *in solidum* and unnamed partners lose only their stake ([[The name rule sorts debtors and is not an early form of limited liability]]). It is a by-product of three doctrines the jurists already held:
 
 - **Agency.** Whoever contracts in a principal's name binds the principal, not himself (Decio, *cons.* 510).
 - **The counterparty's duty to know.** A creditor dealing with a company's agents must inquire into their mandate and the company's form (Ancarano, *cons.* 332). *D.* 50.17.19: whoever contracts with another should not be ignorant of his condition.
 - **The company's capital as a body that carries debts.** «Quoddam intellectuale in quo reputantur debita & credita» (Ancarano).
 
-No one decides that the passive partner deserves protection. He never became anyone's debtor, because his name was never offered. **The cap is the edge of what the creditor relied on.** It is also why the limit, wherever it hardened, came with publicity. The Florentine *accomandita* register let third parties see each partner's stake and its terms (Felicio XXX, 69, in [[Martinez Gijon 1979 on the Castilian compania]]; **[verify]**: not found in the 1677 edition). A limit nobody could see would have been a fraud on creditors.
+No one decides that the passive partner deserves protection. He never became anyone's debtor, because his name was never offered. **The cap is the edge of what the creditor relied on.** It follows how each instrument was drafted, not the investor's status. The same participant is bound *in solidum* once he expressly appoints the agent, or once the agent signs «Petrus, & socij» (Rota Genuae *decis.* 14 nn. 100, 126–127; [[The Genoese Rota absolved the unnamed participants of the papal alum appalto]]). It is also why the limit, wherever it hardened, came with publicity. The Florentine *accomandita* register let third parties see each partner's stake and its terms (Felicio XXX, 69, in [[Martinez Gijon 1979 on the Castilian compania]]; **[verify]**: not found in the 1677 edition). A limit nobody could see would have been a fraud on creditors.
 
 ## The ergodic reading
 
@@ -51,7 +51,7 @@ So the name rule lets the company draw passive capital, through bounded exposure
 - [[Ancarano's consilium 332 caps the passive partner's liability to a creditor at the company's body]]
 - [[Decio's consilium 510 is an agency opinion that Hevia turns into company liability]]
 - [[Mercado's Seville-Indies partner answered for no more than his account]]
-- [[The name rule sorts debtors and is not an early form of limited liability]] — how to read "limited liability from below"
+- [[The name rule sorts debtors and is not an early form of limited liability]] — why the cap is not limited liability
 - [[The Genoese statute of 1588-89 makes the nomen both the liability rule and the asset partition]]
 - [[The Genoese Rota absolved the unnamed participants of the papal alum appalto]] — a case from the exchange market
 - [[Entity shielding and owner shielding protect different trajectories]]

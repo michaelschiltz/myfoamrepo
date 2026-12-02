@@ -35,7 +35,7 @@ It decides which result applies according to how each instrument was drafted.
 
 ## Consequences
 
-- **Do not read the rule teleologically.** "Limited liability from below" in [[Naming a partner pledges his wealth trajectory to the company's credit]] is an accurate description of the effect if read with this note. It must not be read as a stage on the road to the corporation ([[Whiggish history of finance names the ascent narrative]]).
+- **Do not read the rule teleologically.** The capped exposure described in [[Naming a partner pledges his wealth trajectory to the company's credit]] is an effect of attribution, not a stage on the road to the corporation ([[Whiggish history of finance names the ascent narrative]]).
 - **What the name allocates.** Expressing a name ties that partner's whole wealth trajectory to the firm's credit. Leaving it out bounds his exposure. The rule allocates ruin exposure deal by deal; it does not grant a status.
 - **For coding.** `LR1` for a form governed by this rule is not one value. It is decided per instrument. The `.NR` values for the Castilian rows stand.
 

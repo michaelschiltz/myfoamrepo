@@ -2975,7 +2975,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Naming a partner pledges his wealth trajectory to the company's credit",
-      "value": 27,
+      "value": 29,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -4676,7 +4676,7 @@
       "type": "source",
       "group": "source",
       "label": "The Genoese Rota absolved the unnamed participants of the papal alum appalto",
-      "value": 20,
+      "value": 21,
       "color": "#7570b3",
       "shape": "dot"
     },
@@ -5396,7 +5396,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "The name rule sorts debtors and is not an early form of limited liability",
-      "value": 18,
+      "value": 19,
       "color": "#e6ab02",
       "shape": "dot"
     },
