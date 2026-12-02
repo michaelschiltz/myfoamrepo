@@ -38,6 +38,10 @@ Rubric: «Socius non habet omnes socios insolidum obligatos, sed duntaxat socium
 ## Links
 
 - Weber 1889 / Kaelber 2003 (Zotero `USWJE9UX`), ch. 6
+- [[The Genoese Rota absolved the unnamed participants of the papal alum appalto]] — *decis.* 14 read
+- [[The Genoese Rota held that a firm signature binds the partners as a body of names]] — *decis.* 7
+- [[The Genoese statute of 1588-89 makes the nomen both the liability rule and the asset partition]] — lib. IV cap. XII confirmed
+- [[Hevia and Morquecho cite the plaintiffs' side of Genoese decisio 14]]
 - [[Ancarano's consilium 332 caps the passive partner's liability to a creditor at the company's body]]
 - [[Decio's consilium 510 is an agency opinion that Hevia turns into company liability]]
 - [[Morquecho 1607 on partners' liability to creditors]]

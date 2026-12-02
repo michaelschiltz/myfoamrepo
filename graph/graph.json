@@ -118,6 +118,15 @@
       "shape": "dot"
     },
     {
+      "id": "A numbered paragraph of a Rota decision may state the losing argument",
+      "type": "permanent",
+      "group": "seed",
+      "label": "A numbered paragraph of a Rota decision may state the losing argument",
+      "value": 9,
+      "color": "#e6ab02",
+      "shape": "dot"
+    },
+    {
       "id": "A perfectly correlated peril leaves only the time average",
       "type": "permanent",
       "group": "superseded",
@@ -365,7 +374,7 @@
       "type": "source",
       "group": "source",
       "label": "Ancarano's consilium 332 caps the passive partner's liability to a creditor at the company's body",
-      "value": 22,
+      "value": 25,
       "color": "#7570b3",
       "shape": "dot"
     },
@@ -1103,7 +1112,7 @@
       "type": "reference",
       "group": "reference",
       "label": "Castilian compania coding and application 2026-12-01",
-      "value": 24,
+      "value": 25,
       "color": "#66a61e",
       "shape": "dot"
     },
@@ -1688,7 +1697,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Entity shielding and owner shielding protect different trajectories",
-      "value": 59,
+      "value": 61,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -1753,6 +1762,15 @@
       "label": "Fat tails do not require fat-tailed inputs",
       "value": 29,
       "color": "#e6ab02",
+      "shape": "dot"
+    },
+    {
+      "id": "Felicius builds partners' liability on the name and rejects the Genoese cap on the institor",
+      "type": "source",
+      "group": "source",
+      "label": "Felicius builds partners' liability on the name and rejects the Genoese cap on the institor",
+      "value": 18,
+      "color": "#7570b3",
       "shape": "dot"
     },
     {
@@ -2143,6 +2161,15 @@
       "shape": "dot"
     },
     {
+      "id": "Hevia and Morquecho cite the plaintiffs' side of Genoese decisio 14",
+      "type": "permanent",
+      "group": "seed",
+      "label": "Hevia and Morquecho cite the plaintiffs' side of Genoese decisio 14",
+      "value": 17,
+      "color": "#e6ab02",
+      "shape": "dot"
+    },
+    {
       "id": "Hevia's Curia Filipica bars a partner's imprisonment for a debt to his co-partners",
       "type": "source",
       "group": "source",
@@ -2282,7 +2309,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "In solidum carries three senses that code differently",
-      "value": 18,
+      "value": 21,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -2759,7 +2786,7 @@
       "type": "source",
       "group": "source",
       "label": "Martinez Gijon 1979 on the Castilian compania",
-      "value": 25,
+      "value": 27,
       "color": "#7570b3",
       "shape": "dot"
     },
@@ -2876,7 +2903,7 @@
       "type": "source",
       "group": "source",
       "label": "Morquecho 1607 on partners' liability to creditors",
-      "value": 31,
+      "value": 34,
       "color": "#7570b3",
       "shape": "dot"
     },
@@ -2948,7 +2975,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Naming a partner pledges his wealth trajectory to the company's credit",
-      "value": 19,
+      "value": 27,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -3821,7 +3848,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Salgado de Somoza separates the company's creditors from the partner's",
-      "value": 12,
+      "value": 14,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -4645,11 +4672,38 @@
       "shape": "dot"
     },
     {
+      "id": "The Genoese Rota absolved the unnamed participants of the papal alum appalto",
+      "type": "source",
+      "group": "source",
+      "label": "The Genoese Rota absolved the unnamed participants of the papal alum appalto",
+      "value": 20,
+      "color": "#7570b3",
+      "shape": "dot"
+    },
+    {
       "id": "The Genoese Rota binds to creditors only the partners whose names are expressed",
       "type": "source",
       "group": "source",
       "label": "The Genoese Rota binds to creditors only the partners whose names are expressed",
-      "value": 20,
+      "value": 31,
+      "color": "#7570b3",
+      "shape": "dot"
+    },
+    {
+      "id": "The Genoese Rota held that a firm signature binds the partners as a body of names",
+      "type": "source",
+      "group": "source",
+      "label": "The Genoese Rota held that a firm signature binds the partners as a body of names",
+      "value": 17,
+      "color": "#7570b3",
+      "shape": "dot"
+    },
+    {
+      "id": "The Genoese statute of 1588-89 makes the nomen both the liability rule and the asset partition",
+      "type": "source",
+      "group": "source",
+      "label": "The Genoese statute of 1588-89 makes the nomen both the liability rule and the asset partition",
+      "value": 18,
       "color": "#7570b3",
       "shape": "dot"
     },
@@ -5338,6 +5392,15 @@
       "shape": "dot"
     },
     {
+      "id": "The name rule sorts debtors and is not an early form of limited liability",
+      "type": "permanent",
+      "group": "seed",
+      "label": "The name rule sorts debtors and is not an early form of limited liability",
+      "value": 18,
+      "color": "#e6ab02",
+      "shape": "dot"
+    },
+    {
       "id": "The naties are a six-century Lindy institution",
       "type": "permanent",
       "group": "seed",
@@ -5972,7 +6035,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Whiggish history of finance names the ascent narrative",
-      "value": 28,
+      "value": 29,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -6143,7 +6206,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - Entity-shielding and corporate forms",
-      "value": 204,
+      "value": 216,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -6152,7 +6215,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - Ergodicity and the time-ensemble distinction",
-      "value": 257,
+      "value": 259,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -6197,7 +6260,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - HistorEE",
-      "value": 661,
+      "value": 675,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -6846,6 +6909,22 @@
     {
       "from": "A migrated institution collects local names not local forms",
       "to": "organizational_forms"
+    },
+    {
+      "from": "A numbered paragraph of a Rota decision may state the losing argument",
+      "to": "Hevia and Morquecho cite the plaintiffs' side of Genoese decisio 14"
+    },
+    {
+      "from": "A numbered paragraph of a Rota decision may state the losing argument",
+      "to": "MOC - HistorEE"
+    },
+    {
+      "from": "A numbered paragraph of a Rota decision may state the losing argument",
+      "to": "The Genoese Rota absolved the unnamed participants of the papal alum appalto"
+    },
+    {
+      "from": "A numbered paragraph of a Rota decision may state the losing argument",
+      "to": "The Genoese Rota held that a firm signature binds the partners as a body of names"
     },
     {
       "from": "A perfectly correlated peril leaves only the time average",
@@ -12600,6 +12679,50 @@
       "to": "Terminal wealth is permutation-invariant but survival is not"
     },
     {
+      "from": "Felicius builds partners' liability on the name and rejects the Genoese cap on the institor",
+      "to": "Ancarano's consilium 332 caps the passive partner's liability to a creditor at the company's body"
+    },
+    {
+      "from": "Felicius builds partners' liability on the name and rejects the Genoese cap on the institor",
+      "to": "Hevia and Morquecho cite the plaintiffs' side of Genoese decisio 14"
+    },
+    {
+      "from": "Felicius builds partners' liability on the name and rejects the Genoese cap on the institor",
+      "to": "In solidum carries three senses that code differently"
+    },
+    {
+      "from": "Felicius builds partners' liability on the name and rejects the Genoese cap on the institor",
+      "to": "MOC - Entity-shielding and corporate forms"
+    },
+    {
+      "from": "Felicius builds partners' liability on the name and rejects the Genoese cap on the institor",
+      "to": "MOC - HistorEE"
+    },
+    {
+      "from": "Felicius builds partners' liability on the name and rejects the Genoese cap on the institor",
+      "to": "Martinez Gijon 1979 on the Castilian compania"
+    },
+    {
+      "from": "Felicius builds partners' liability on the name and rejects the Genoese cap on the institor",
+      "to": "Naming a partner pledges his wealth trajectory to the company's credit"
+    },
+    {
+      "from": "Felicius builds partners' liability on the name and rejects the Genoese cap on the institor",
+      "to": "Salgado de Somoza separates the company's creditors from the partner's"
+    },
+    {
+      "from": "Felicius builds partners' liability on the name and rejects the Genoese cap on the institor",
+      "to": "The Genoese Rota absolved the unnamed participants of the papal alum appalto"
+    },
+    {
+      "from": "Felicius builds partners' liability on the name and rejects the Genoese cap on the institor",
+      "to": "The Genoese Rota binds to creditors only the partners whose names are expressed"
+    },
+    {
+      "from": "Felicius builds partners' liability on the name and rejects the Genoese cap on the institor",
+      "to": "The Genoese Rota held that a firm signature binds the partners as a body of names"
+    },
+    {
       "from": "FelixArchief - Antwerp city archive",
       "to": "Independence of apparatus is not independence of question"
     },
@@ -14010,6 +14133,42 @@
     {
       "from": "Het Utrechts Archief",
       "to": "Stadsarchief Amsterdam - the notarial archive"
+    },
+    {
+      "from": "Hevia and Morquecho cite the plaintiffs' side of Genoese decisio 14",
+      "to": "A numbered paragraph of a Rota decision may state the losing argument"
+    },
+    {
+      "from": "Hevia and Morquecho cite the plaintiffs' side of Genoese decisio 14",
+      "to": "Castilian compania coding and application 2026-12-01"
+    },
+    {
+      "from": "Hevia and Morquecho cite the plaintiffs' side of Genoese decisio 14",
+      "to": "Felicius builds partners' liability on the name and rejects the Genoese cap on the institor"
+    },
+    {
+      "from": "Hevia and Morquecho cite the plaintiffs' side of Genoese decisio 14",
+      "to": "In solidum carries three senses that code differently"
+    },
+    {
+      "from": "Hevia and Morquecho cite the plaintiffs' side of Genoese decisio 14",
+      "to": "MOC - Entity-shielding and corporate forms"
+    },
+    {
+      "from": "Hevia and Morquecho cite the plaintiffs' side of Genoese decisio 14",
+      "to": "MOC - HistorEE"
+    },
+    {
+      "from": "Hevia and Morquecho cite the plaintiffs' side of Genoese decisio 14",
+      "to": "Morquecho 1607 on partners' liability to creditors"
+    },
+    {
+      "from": "Hevia and Morquecho cite the plaintiffs' side of Genoese decisio 14",
+      "to": "The Genoese Rota absolved the unnamed participants of the papal alum appalto"
+    },
+    {
+      "from": "Hevia and Morquecho cite the plaintiffs' side of Genoese decisio 14",
+      "to": "The Genoese Rota binds to creditors only the partners whose names are expressed"
     },
     {
       "from": "Hevia's Curia Filipica bars a partner's imprisonment for a debt to his co-partners",
@@ -17021,6 +17180,10 @@
     },
     {
       "from": "MOC - Entity-shielding and corporate forms",
+      "to": "Felicius builds partners' liability on the name and rejects the Genoese cap on the institor"
+    },
+    {
+      "from": "MOC - Entity-shielding and corporate forms",
       "to": "Greif Mokyr and Tabellini 2025 on the clan and the corporation - loci for strand 3"
     },
     {
@@ -17030,6 +17193,10 @@
     {
       "from": "MOC - Entity-shielding and corporate forms",
       "to": "Harris 2020 on the late plurality of limited liability"
+    },
+    {
+      "from": "MOC - Entity-shielding and corporate forms",
+      "to": "Hevia and Morquecho cite the plaintiffs' side of Genoese decisio 14"
     },
     {
       "from": "MOC - Entity-shielding and corporate forms",
@@ -17177,7 +17344,19 @@
     },
     {
       "from": "MOC - Entity-shielding and corporate forms",
+      "to": "The Genoese Rota absolved the unnamed participants of the papal alum appalto"
+    },
+    {
+      "from": "MOC - Entity-shielding and corporate forms",
       "to": "The Genoese Rota binds to creditors only the partners whose names are expressed"
+    },
+    {
+      "from": "MOC - Entity-shielding and corporate forms",
+      "to": "The Genoese Rota held that a firm signature binds the partners as a body of names"
+    },
+    {
+      "from": "MOC - Entity-shielding and corporate forms",
+      "to": "The Genoese statute of 1588-89 makes the nomen both the liability rule and the asset partition"
     },
     {
       "from": "MOC - Entity-shielding and corporate forms",
@@ -17242,6 +17421,10 @@
     {
       "from": "MOC - Entity-shielding and corporate forms",
       "to": "The mutual pole entered the library through the wrong census"
+    },
+    {
+      "from": "MOC - Entity-shielding and corporate forms",
+      "to": "The name rule sorts debtors and is not an early form of limited liability"
     },
     {
       "from": "MOC - Entity-shielding and corporate forms",
@@ -17662,6 +17845,10 @@
     {
       "from": "MOC - Ergodicity and the time-ensemble distinction",
       "to": "The market selection literature is the project's nearest formal neighbour"
+    },
+    {
+      "from": "MOC - Ergodicity and the time-ensemble distinction",
+      "to": "The name rule sorts debtors and is not an early form of limited liability"
     },
     {
       "from": "MOC - Ergodicity and the time-ensemble distinction",
@@ -18353,6 +18540,10 @@
     },
     {
       "from": "MOC - HistorEE",
+      "to": "A numbered paragraph of a Rota decision may state the losing argument"
+    },
+    {
+      "from": "MOC - HistorEE",
       "to": "A pledge secures an obligation and does not enlarge it"
     },
     {
@@ -18601,6 +18792,10 @@
     },
     {
       "from": "MOC - HistorEE",
+      "to": "Felicius builds partners' liability on the name and rejects the Genoese cap on the institor"
+    },
+    {
+      "from": "MOC - HistorEE",
       "to": "Fitness decoupling may be a short-horizon artefact"
     },
     {
@@ -18658,6 +18853,10 @@
     {
       "from": "MOC - HistorEE",
       "to": "Harmless irrationality and costly ritual are licensed on opposite grounds"
+    },
+    {
+      "from": "MOC - HistorEE",
+      "to": "Hevia and Morquecho cite the plaintiffs' side of Genoese decisio 14"
     },
     {
       "from": "MOC - HistorEE",
@@ -19069,7 +19268,19 @@
     },
     {
       "from": "MOC - HistorEE",
+      "to": "The Genoese Rota absolved the unnamed participants of the papal alum appalto"
+    },
+    {
+      "from": "MOC - HistorEE",
       "to": "The Genoese Rota binds to creditors only the partners whose names are expressed"
+    },
+    {
+      "from": "MOC - HistorEE",
+      "to": "The Genoese Rota held that a firm signature binds the partners as a body of names"
+    },
+    {
+      "from": "MOC - HistorEE",
+      "to": "The Genoese statute of 1588-89 makes the nomen both the liability rule and the asset partition"
     },
     {
       "from": "MOC - HistorEE",
@@ -19214,6 +19425,10 @@
     {
       "from": "MOC - HistorEE",
       "to": "The moratorium held because leaving the pool is not a one-period cost"
+    },
+    {
+      "from": "MOC - HistorEE",
+      "to": "The name rule sorts debtors and is not an early form of limited liability"
     },
     {
       "from": "MOC - HistorEE",
@@ -21461,6 +21676,10 @@
     },
     {
       "from": "Martinez Gijon 1979 on the Castilian compania",
+      "to": "Felicius builds partners' liability on the name and rejects the Genoese cap on the institor"
+    },
+    {
+      "from": "Martinez Gijon 1979 on the Castilian compania",
       "to": "MOC - Entity-shielding and corporate forms"
     },
     {
@@ -21853,6 +22072,10 @@
     },
     {
       "from": "Morquecho 1607 on partners' liability to creditors",
+      "to": "Hevia and Morquecho cite the plaintiffs' side of Genoese decisio 14"
+    },
+    {
+      "from": "Morquecho 1607 on partners' liability to creditors",
       "to": "Hevia's Curia Filipica bars a partner's imprisonment for a debt to his co-partners"
     },
     {
@@ -22113,7 +22336,19 @@
     },
     {
       "from": "Naming a partner pledges his wealth trajectory to the company's credit",
+      "to": "The Genoese Rota absolved the unnamed participants of the papal alum appalto"
+    },
+    {
+      "from": "Naming a partner pledges his wealth trajectory to the company's credit",
       "to": "The Genoese Rota binds to creditors only the partners whose names are expressed"
+    },
+    {
+      "from": "Naming a partner pledges his wealth trajectory to the company's credit",
+      "to": "The Genoese statute of 1588-89 makes the nomen both the liability rule and the asset partition"
+    },
+    {
+      "from": "Naming a partner pledges his wealth trajectory to the company's credit",
+      "to": "The name rule sorts debtors and is not an early form of limited liability"
     },
     {
       "from": "Natie and kabu-nakama are a convergence pair",
@@ -28052,6 +28287,42 @@
       "to": "The real cut is shielded-and-pooled versus unshielded"
     },
     {
+      "from": "The Genoese Rota absolved the unnamed participants of the papal alum appalto",
+      "to": "A numbered paragraph of a Rota decision may state the losing argument"
+    },
+    {
+      "from": "The Genoese Rota absolved the unnamed participants of the papal alum appalto",
+      "to": "Ancarano's consilium 332 caps the passive partner's liability to a creditor at the company's body"
+    },
+    {
+      "from": "The Genoese Rota absolved the unnamed participants of the papal alum appalto",
+      "to": "Felicius builds partners' liability on the name and rejects the Genoese cap on the institor"
+    },
+    {
+      "from": "The Genoese Rota absolved the unnamed participants of the papal alum appalto",
+      "to": "Hevia and Morquecho cite the plaintiffs' side of Genoese decisio 14"
+    },
+    {
+      "from": "The Genoese Rota absolved the unnamed participants of the papal alum appalto",
+      "to": "MOC - Entity-shielding and corporate forms"
+    },
+    {
+      "from": "The Genoese Rota absolved the unnamed participants of the papal alum appalto",
+      "to": "MOC - HistorEE"
+    },
+    {
+      "from": "The Genoese Rota absolved the unnamed participants of the papal alum appalto",
+      "to": "Naming a partner pledges his wealth trajectory to the company's credit"
+    },
+    {
+      "from": "The Genoese Rota absolved the unnamed participants of the papal alum appalto",
+      "to": "The Genoese Rota binds to creditors only the partners whose names are expressed"
+    },
+    {
+      "from": "The Genoese Rota absolved the unnamed participants of the papal alum appalto",
+      "to": "The Genoese Rota held that a firm signature binds the partners as a body of names"
+    },
+    {
       "from": "The Genoese Rota binds to creditors only the partners whose names are expressed",
       "to": "Ancarano's consilium 332 caps the passive partner's liability to a creditor at the company's body"
     },
@@ -28062,6 +28333,10 @@
     {
       "from": "The Genoese Rota binds to creditors only the partners whose names are expressed",
       "to": "Decio's consilium 510 is an agency opinion that Hevia turns into company liability"
+    },
+    {
+      "from": "The Genoese Rota binds to creditors only the partners whose names are expressed",
+      "to": "Hevia and Morquecho cite the plaintiffs' side of Genoese decisio 14"
     },
     {
       "from": "The Genoese Rota binds to creditors only the partners whose names are expressed",
@@ -28082,6 +28357,90 @@
     {
       "from": "The Genoese Rota binds to creditors only the partners whose names are expressed",
       "to": "Morquecho 1607 on partners' liability to creditors"
+    },
+    {
+      "from": "The Genoese Rota binds to creditors only the partners whose names are expressed",
+      "to": "The Genoese Rota absolved the unnamed participants of the papal alum appalto"
+    },
+    {
+      "from": "The Genoese Rota binds to creditors only the partners whose names are expressed",
+      "to": "The Genoese Rota held that a firm signature binds the partners as a body of names"
+    },
+    {
+      "from": "The Genoese Rota binds to creditors only the partners whose names are expressed",
+      "to": "The Genoese statute of 1588-89 makes the nomen both the liability rule and the asset partition"
+    },
+    {
+      "from": "The Genoese Rota held that a firm signature binds the partners as a body of names",
+      "to": "A numbered paragraph of a Rota decision may state the losing argument"
+    },
+    {
+      "from": "The Genoese Rota held that a firm signature binds the partners as a body of names",
+      "to": "Ancarano's consilium 332 caps the passive partner's liability to a creditor at the company's body"
+    },
+    {
+      "from": "The Genoese Rota held that a firm signature binds the partners as a body of names",
+      "to": "Felicius builds partners' liability on the name and rejects the Genoese cap on the institor"
+    },
+    {
+      "from": "The Genoese Rota held that a firm signature binds the partners as a body of names",
+      "to": "MOC - Entity-shielding and corporate forms"
+    },
+    {
+      "from": "The Genoese Rota held that a firm signature binds the partners as a body of names",
+      "to": "MOC - HistorEE"
+    },
+    {
+      "from": "The Genoese Rota held that a firm signature binds the partners as a body of names",
+      "to": "The Genoese Rota absolved the unnamed participants of the papal alum appalto"
+    },
+    {
+      "from": "The Genoese Rota held that a firm signature binds the partners as a body of names",
+      "to": "The Genoese Rota binds to creditors only the partners whose names are expressed"
+    },
+    {
+      "from": "The Genoese Rota held that a firm signature binds the partners as a body of names",
+      "to": "The Genoese statute of 1588-89 makes the nomen both the liability rule and the asset partition"
+    },
+    {
+      "from": "The Genoese statute of 1588-89 makes the nomen both the liability rule and the asset partition",
+      "to": "Entity shielding and owner shielding protect different trajectories"
+    },
+    {
+      "from": "The Genoese statute of 1588-89 makes the nomen both the liability rule and the asset partition",
+      "to": "MOC - Entity-shielding and corporate forms"
+    },
+    {
+      "from": "The Genoese statute of 1588-89 makes the nomen both the liability rule and the asset partition",
+      "to": "MOC - HistorEE"
+    },
+    {
+      "from": "The Genoese statute of 1588-89 makes the nomen both the liability rule and the asset partition",
+      "to": "Morquecho 1607 on partners' liability to creditors"
+    },
+    {
+      "from": "The Genoese statute of 1588-89 makes the nomen both the liability rule and the asset partition",
+      "to": "Naming a partner pledges his wealth trajectory to the company's credit"
+    },
+    {
+      "from": "The Genoese statute of 1588-89 makes the nomen both the liability rule and the asset partition",
+      "to": "Salgado de Somoza separates the company's creditors from the partner's"
+    },
+    {
+      "from": "The Genoese statute of 1588-89 makes the nomen both the liability rule and the asset partition",
+      "to": "The Genoese Rota absolved the unnamed participants of the papal alum appalto"
+    },
+    {
+      "from": "The Genoese statute of 1588-89 makes the nomen both the liability rule and the asset partition",
+      "to": "The Genoese Rota binds to creditors only the partners whose names are expressed"
+    },
+    {
+      "from": "The Genoese statute of 1588-89 makes the nomen both the liability rule and the asset partition",
+      "to": "The Genoese Rota held that a firm signature binds the partners as a body of names"
+    },
+    {
+      "from": "The Genoese statute of 1588-89 makes the nomen both the liability rule and the asset partition",
+      "to": "The name rule sorts debtors and is not an early form of limited liability"
     },
     {
       "from": "The German Wirtschaftsarchive - a distributed business archive",
@@ -30814,6 +31173,50 @@
     {
       "from": "The mutual pole entered the library through the wrong census",
       "to": "organizational_forms"
+    },
+    {
+      "from": "The name rule sorts debtors and is not an early form of limited liability",
+      "to": "Entity shielding and owner shielding protect different trajectories"
+    },
+    {
+      "from": "The name rule sorts debtors and is not an early form of limited liability",
+      "to": "In solidum carries three senses that code differently"
+    },
+    {
+      "from": "The name rule sorts debtors and is not an early form of limited liability",
+      "to": "MOC - Entity-shielding and corporate forms"
+    },
+    {
+      "from": "The name rule sorts debtors and is not an early form of limited liability",
+      "to": "MOC - Ergodicity and the time-ensemble distinction"
+    },
+    {
+      "from": "The name rule sorts debtors and is not an early form of limited liability",
+      "to": "MOC - HistorEE"
+    },
+    {
+      "from": "The name rule sorts debtors and is not an early form of limited liability",
+      "to": "Naming a partner pledges his wealth trajectory to the company's credit"
+    },
+    {
+      "from": "The name rule sorts debtors and is not an early form of limited liability",
+      "to": "The Genoese Rota absolved the unnamed participants of the papal alum appalto"
+    },
+    {
+      "from": "The name rule sorts debtors and is not an early form of limited liability",
+      "to": "The Genoese Rota binds to creditors only the partners whose names are expressed"
+    },
+    {
+      "from": "The name rule sorts debtors and is not an early form of limited liability",
+      "to": "The Genoese Rota held that a firm signature binds the partners as a body of names"
+    },
+    {
+      "from": "The name rule sorts debtors and is not an early form of limited liability",
+      "to": "The Genoese statute of 1588-89 makes the nomen both the liability rule and the asset partition"
+    },
+    {
+      "from": "The name rule sorts debtors and is not an early form of limited liability",
+      "to": "Whiggish history of finance names the ascent narrative"
     },
     {
       "from": "The naties are a six-century Lindy institution",

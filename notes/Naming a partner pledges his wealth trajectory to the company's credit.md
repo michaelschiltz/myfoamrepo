@@ -20,7 +20,7 @@ The usual story has limited liability granted from above, as a privilege of char
 - **The counterparty's duty to know.** A creditor dealing with a company's agents must inquire into their mandate and the company's form (Ancarano, *cons.* 332). *D.* 50.17.19: whoever contracts with another should not be ignorant of his condition.
 - **The company's capital as a body that carries debts.** «Quoddam intellectuale in quo reputantur debita & credita» (Ancarano).
 
-No one decides that the passive partner deserves protection. He never became anyone's debtor, because his name was never offered. **The cap is the edge of what the creditor relied on.** It is also why the limit, wherever it hardened, came with publicity. The Florentine *accomandita* register let third parties see each partner's stake and its terms (Felicio XXX, 69, in [[Martinez Gijon 1979 on the Castilian compania]]). A limit nobody could see would have been a fraud on creditors.
+No one decides that the passive partner deserves protection. He never became anyone's debtor, because his name was never offered. **The cap is the edge of what the creditor relied on.** It is also why the limit, wherever it hardened, came with publicity. The Florentine *accomandita* register let third parties see each partner's stake and its terms (Felicio XXX, 69, in [[Martinez Gijon 1979 on the Castilian compania]]; **[verify]**: not found in the 1677 edition). A limit nobody could see would have been a fraud on creditors.
 
 ## The ergodic reading
 
@@ -51,6 +51,9 @@ So the name rule lets the company draw passive capital, through bounded exposure
 - [[Ancarano's consilium 332 caps the passive partner's liability to a creditor at the company's body]]
 - [[Decio's consilium 510 is an agency opinion that Hevia turns into company liability]]
 - [[Mercado's Seville-Indies partner answered for no more than his account]]
+- [[The name rule sorts debtors and is not an early form of limited liability]] — how to read "limited liability from below"
+- [[The Genoese statute of 1588-89 makes the nomen both the liability rule and the asset partition]]
+- [[The Genoese Rota absolved the unnamed participants of the papal alum appalto]] — a case from the exchange market
 - [[Entity shielding and owner shielding protect different trajectories]]
 - [[Institutions substitute state-verification for outcome-inference as ruin exposure rises]]
 - [[MOC - Entity-shielding and corporate forms]]

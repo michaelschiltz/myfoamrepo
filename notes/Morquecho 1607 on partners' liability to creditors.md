@@ -55,6 +55,7 @@ Semi-diplomatic: long *s* as *s*; abbreviations of the allegations kept as print
 
 - **Decio, *cons.* 510**: read. It is an agency opinion; Hevia uses it for the administrator being sued in the company's name, and it does not carry the stake cap ([[Decio's consilium 510 is an agency opinion that Hevia turns into company liability]]). **Ancarano, *cons.* 332**: read. It caps the passive partner's liability to a creditor at the company's body ([[Ancarano's consilium 332 caps the passive partner's liability to a creditor at the company's body]]).
 - **Decis. Gen. 46, nn. 3–4**: read. It is a name rule ([[The Genoese Rota binds to creditors only the partners whose names are expressed]]).
+- **Decis. Gen. 14, nn. 20 and 130**: read 2026-12-02. N. 20 is the plaintiffs' argument, which the Rota rejected at nn. 126–127; n. 130 is the court's limit on nomination ([[Hevia and Morquecho cite the plaintiffs' side of Genoese decisio 14]]). Still to check: how n. 23 uses n. 130.
 - **Bartolus on l. *eandem*, D. de duobus reis.**
 - **A consulado ordinance before 1737**: Martínez Gijón 1979 cites none on partners' liability to creditors and concludes that only practice (contracts and lawsuits) can settle it (p. 209).
 

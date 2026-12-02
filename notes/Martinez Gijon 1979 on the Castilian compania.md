@@ -29,7 +29,7 @@ This is the Castilian control case named in the comanda sweep of 2026-10-06. It 
 ## Leads not yet followed
 
 - **Cofradía de San Pedro, Bermeo.** Fishermen, *sardineros* and *regatones*; ordinances of 4 May 1358, approved 12 Mar 1512. Two-man sardine-fishing companies «a medias», with rules on what happens when a partner dies (71 ff.). This is a candidate for `loss_mitigation_forms` or `organizational_forms`; the edition is to be traced.
-- **Felicio XXX, 69 (202).** The Florentine *accomandita* register: capital and pacts entered in a book open to all, as a guarantee to third parties.
+- **Felicio XXX, 69 (202).** The Florentine *accomandita* register: capital and pacts entered in a book open to all, as a guarantee to third parties. **[verify: not in the 1677 Geneva edition, whose cap. XXX ends at n. 55; Martínez Gijón used another edition. See [[Felicius builds partners' liability on the name and rejects the Genoese cap on the institor]].]**
 - **The liquidation order** (261–262): debts, then capital, then profit, «consuetudinem … iuris communis» (Felicio XXXIX, 111; Partidas 5.10.16).
 - **Insolvency of a partner** dissolves the company (Felicio XXXIV, 21–24; 254). Exception: confiscation of the industrial's goods does not dissolve a capital–labour company.
 - **Recopilación de Indias 9.46.59** (217–219): accounts of «factores o compañeros» are to be rendered where the contract was made.
