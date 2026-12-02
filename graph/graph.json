@@ -743,7 +743,7 @@
       "type": "reference",
       "group": "reference",
       "label": "Archivo Historico Provincial de Sevilla - notarial protocols",
-      "value": 19,
+      "value": 24,
       "color": "#66a61e",
       "shape": "dot"
     },
@@ -2813,7 +2813,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Mercado's Seville-Indies partner answered for no more than his account",
-      "value": 20,
+      "value": 21,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -2975,7 +2975,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Naming a partner pledges his wealth trajectory to the company's credit",
-      "value": 29,
+      "value": 30,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -3929,7 +3929,7 @@
       "type": "reference",
       "group": "reference",
       "label": "Seville compania y factoria coding and application 2026-11-19",
-      "value": 29,
+      "value": 30,
       "color": "#66a61e",
       "shape": "dot"
     },
@@ -4685,7 +4685,7 @@
       "type": "source",
       "group": "source",
       "label": "The Genoese Rota binds to creditors only the partners whose names are expressed",
-      "value": 31,
+      "value": 32,
       "color": "#7570b3",
       "shape": "dot"
     },
@@ -5396,7 +5396,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "The name rule sorts debtors and is not an early form of limited liability",
-      "value": 19,
+      "value": 20,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -9004,7 +9004,27 @@
     },
     {
       "from": "Archivo Historico Provincial de Sevilla - notarial protocols",
+      "to": "Mercado's Seville-Indies partner answered for no more than his account"
+    },
+    {
+      "from": "Archivo Historico Provincial de Sevilla - notarial protocols",
+      "to": "Naming a partner pledges his wealth trajectory to the company's credit"
+    },
+    {
+      "from": "Archivo Historico Provincial de Sevilla - notarial protocols",
       "to": "PARES - the access layer for the Spanish state archives"
+    },
+    {
+      "from": "Archivo Historico Provincial de Sevilla - notarial protocols",
+      "to": "Seville compania y factoria coding and application 2026-11-19"
+    },
+    {
+      "from": "Archivo Historico Provincial de Sevilla - notarial protocols",
+      "to": "The Genoese Rota binds to creditors only the partners whose names are expressed"
+    },
+    {
+      "from": "Archivo Historico Provincial de Sevilla - notarial protocols",
+      "to": "The name rule sorts debtors and is not an early form of limited liability"
     },
     {
       "from": "Archivo Historico Provincial de Sevilla - notarial protocols",

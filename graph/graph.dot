@@ -1361,7 +1361,12 @@ digraph vault {
   "Archivo Historico Provincial de Sevilla - notarial protocols" -> "Arxiu Historic de Protocols de Barcelona";
   "Archivo Historico Provincial de Sevilla - notarial protocols" -> "MOC - Acquisitions and the antiquarian trade";
   "Archivo Historico Provincial de Sevilla - notarial protocols" -> "MOC - European archives and digital collections";
+  "Archivo Historico Provincial de Sevilla - notarial protocols" -> "Mercado's Seville-Indies partner answered for no more than his account";
+  "Archivo Historico Provincial de Sevilla - notarial protocols" -> "Naming a partner pledges his wealth trajectory to the company's credit";
   "Archivo Historico Provincial de Sevilla - notarial protocols" -> "PARES - the access layer for the Spanish state archives";
+  "Archivo Historico Provincial de Sevilla - notarial protocols" -> "Seville compania y factoria coding and application 2026-11-19";
+  "Archivo Historico Provincial de Sevilla - notarial protocols" -> "The Genoese Rota binds to creditors only the partners whose names are expressed";
+  "Archivo Historico Provincial de Sevilla - notarial protocols" -> "The name rule sorts debtors and is not an early form of limited liability";
   "Archivo Historico Provincial de Sevilla - notarial protocols" -> "Which peril gets a clause is set by the tradition's doctrinal problem";
   "Archivo de la Corona de Aragon - Barcelona" -> "A migrated institution collects local names not local forms";
   "Archivo de la Corona de Aragon - Barcelona" -> "Arxiu Historic de Protocols de Barcelona";
