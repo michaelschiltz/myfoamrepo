@@ -6,6 +6,8 @@ Outputs (into ./graph/):
   - graph.json  : node-link data (nodes typed by frontmatter, edges from [[wikilinks]])
   - graph.dot   : Graphviz DOT (open in Gephi/Graphviz/Cytoscape, or `dot -Tsvg`)
   - graph.html  : self-contained interactive graph (vis-network from CDN) — GitHub-Pages ready
+  - stats.md    : the vault's counts (notes by type and status, MOCs, database links),
+                  so that no other document has to restate them by hand
 
 Pure standard library. No pip install required.
 Run from the repo root:  python3 scripts/export_graph.py
@@ -167,8 +169,67 @@ new vis.Network(document.getElementById("net"), {nodes, edges}, {
 html = html.replace("__DATA__", json.dumps(data, ensure_ascii=False))
 open(os.path.join(OUT, "graph.html"), "w", encoding="utf-8").write(html)
 
+# ---- stats.md
+# Counts that other documents (HistorEE_codebooks ONBOARDING.md, partner briefings)
+# used to restate by hand, and which went stale within weeks: ONBOARDING said "some
+# 540" notes on 2026-12-02, when there were 680. They are generated here, with the
+# graph, so the pre-commit hook and CI keep them current and make_blind_bundle.py
+# regenerates them from a scrubbed note set exactly as it does graph.html. Totals
+# only, never per-session counts: a bundle must not say how much was withheld.
+def _rows_table(headers, rows):
+    widths = [max(len(str(r[i])) for r in [headers] + rows) for i in range(len(headers))]
+    line = lambda r: "| " + " | ".join(str(c).ljust(w) if i == 0 else str(c).rjust(w)
+                                       for i, (c, w) in enumerate(zip(r, widths))) + " |"
+    sep = "|" + "|".join("-" * (w + 2) if i == 0 else "-" * (w + 1) + ":"
+                         for i, w in enumerate(widths)) + "|"
+    return [line(headers), sep] + [line(r) for r in rows]
+
+TYPE_GLOSS = {"permanent": "arguments", "reference": "archives, editions, tooling",
+              "source": "literature", "moc": "hub"}
+by_type, by_status, by_db, n_db = {}, {}, {}, 0
+note_paths = sorted(glob.glob(os.path.join(ROOT, "notes", "*.md")))
+for path in note_paths:
+    text = open(path, encoding="utf-8").read()
+    m = FM_TYPE.search(text)
+    t = m.group(1) if m else "permanent"
+    by_type[t] = by_type.get(t, 0) + 1
+    if t == "permanent":
+        st = (FM_STATUS.search(text) or [None, "none"])[1] if FM_STATUS.search(text) else "none"
+        by_status[st] = by_status.get(st, 0) + 1
+for path in note_paths + sorted(glob.glob(os.path.join(ROOT, "mocs", "*.md"))):
+    dss = parse_db(open(path, encoding="utf-8").read())
+    if dss:
+        n_db += 1
+    for ds in dss:
+        by_db[ds] = by_db.get(ds, 0) + 1
+n_mocs = len(glob.glob(os.path.join(ROOT, "mocs", "*.md")))
+
+order = ["permanent", "reference", "source"]
+types_sorted = [t for t in order if t in by_type] + sorted(t for t in by_type if t not in order)
+st_order = ["developed", "seed", "stub"]
+status_sorted = [x for x in st_order if x in by_status] + sorted(x for x in by_status if x not in st_order)
+
+md = ["# Vault statistics", "",
+      "> **Generated file.** Written by `scripts/export_graph.py` together with the graph, "
+      "on every commit (pre-commit hook) and every push (CI). Do not edit by hand. Other "
+      "documents point here rather than restating these figures.", "",
+      "## Notes", ""]
+md += _rows_table(["", "count"],
+                  [["Notes in `notes/`", len(note_paths)]]
+                  + [[f"of which `{t}` ({TYPE_GLOSS[t]})" if t in TYPE_GLOSS else f"of which `{t}`", by_type[t]]
+                     for t in types_sorted]
+                  + [["Maps of Content in `mocs/`", n_mocs]])
+md += ["", "## `permanent` notes by status", ""]
+md += _rows_table(["status", "count"], [[f"`{x}`", by_status[x]] for x in status_sorted])
+md += ["", "## Links to the codebooks (`database:`)", ""]
+md += _rows_table(["dataset", "notes"],
+                  [[f"`{d}`", by_db[d]] for d in sorted(by_db)]
+                  + [["Notes and MOCs with a `database:` field", n_db]])
+md.append("")
+open(os.path.join(OUT, "stats.md"), "w", encoding="utf-8", newline="\n").write("\n".join(md))
+
 db_links = [(a, b) for a, b in set(edges) if nodes.get(b, {}).get("group") == "database"]
 print(f"nodes: {len(nodes)}  edges: {len(set(edges))}  database-links: {len(db_links)}")
-print("wrote graph/graph.json, graph/graph.dot, graph/graph.html")
+print("wrote graph/graph.json, graph/graph.dot, graph/graph.html, graph/stats.md")
 top = sorted(deg.items(), key=lambda x: -x[1])[:6]
 print("most-connected:", ", ".join(f"{k} ({d})" for k, d in top))

@@ -33,7 +33,7 @@ No wikilinks below: plain backticks are used for note and file names so that not
 
 - `notes/` — atomic notes, one claim each.
 - `mocs/` — hub notes.
-- `graph/` — generated output; do not hand-edit.
+- `graph/` — generated output; do not hand-edit. `graph/stats.md` holds the vault's counts (notes by type and status, MOCs, `database:` links): point to it rather than restating figures elsewhere.
 - `scripts/` — `validate_vault.py` (run by the pre-commit hook and by CI), `export_graph.py`, `new_note.py`, `normalize_headings.py`.
 - `briefings/` — partner-facing reading paths and briefings; prose documents, not atomic notes, and outside the validator's scope.
 

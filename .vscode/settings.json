@@ -24,8 +24,12 @@
   "julia.packageServer": "https://juliahub.com/",
   "foam.files.exclude": [
     "**/_site/**/*",
-    "glossary.md"
+    "glossary.md",
+    "graph/**"
   ],
+  "files.readonlyInclude": {
+    "graph/**": true
+  },
   "foam.graph.style": {
     "lineColor": "#5c5c5c",
     "node": {

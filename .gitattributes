@@ -13,7 +13,7 @@
 
 # The graph is generated, so never merge it textually.
 #
-# graph.json/.dot/.html are emitted by scripts/export_graph.py from the whole
+# graph.json/.dot/.html and stats.md are emitted by scripts/export_graph.py from the whole
 # note set, and every node carries a degree count. Two clones that each add a
 # note therefore produce different numbers on the same lines, and git reports a
 # conflict on values that are both correct outputs of different inputs. Picking
