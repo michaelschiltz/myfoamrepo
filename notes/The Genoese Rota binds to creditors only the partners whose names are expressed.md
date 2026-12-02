@@ -22,6 +22,10 @@ Rubric: «Socius non habet omnes socios insolidum obligatos, sed duntaxat socium
 - **n. 4.** Alexander's rule that no partner regularly has an action *in solidum* «indubitanter procedit inter ipsosmet socios, secus verò quò ad extraneos creditores cum dicta societate contrahẽtes: qui proculdubio habent quemlibet socium, *quorum nomen expressum est*, obligatum; & hoc procedit potius ex consuetudine mercatoria, quàm de iure».
 - **n. 5.** «vsu enim in ciuitate Genuæ, & quidem notoriè receptum est, quòd socij *expendentes nomen insimul* tenentur contrahentibus secum insolidum». The custom makes law and, being notorious, need not be proved (Baldus; Alexander *cons.* 140 vol. 5 and 102 vol. 6; Parisius *cons.* 93 vol. 1; Socinus *cons.* 24; Decio *cons.* 447, 449, 555).
 
+## Prior scholarship
+
+**This is Max Weber's conclusion of 1889**, reached from the Italian statutes and this Rota (*The History of Commercial Partnerships in the Middle Ages*, trans. Kaelber 2003, ch. 6, pp. 176–178; Zotero `USWJE9UX`). The partner «cujus nomen expenditur» is solidarily liable. Partners whose names are not held out are liable only to their contribution. The leading case is the Rota's *decis.* 14, Pallavicini c. Grimaldi. The rule entered the Genoese civil statutes of 1588/89, lib. IV, cap. 12, which also preferred the company's creditors to the partners' personal creditors on the company's assets. What these notes add is the chain into Castilian doctrine: Morquecho and Hevia cite the Genoese *decisiones* and compress them, and Ancarano and Decio carry the same rule in older form.
+
 ## Reading
 
 1. **The custom is a name rule.** It does not bind every partner to outside creditors. It binds those «quorum nomen expressum est», partners who trade in a common name. A partner whose name is not used answers only with what he put in.
@@ -33,6 +37,7 @@ Rubric: «Socius non habet omnes socios insolidum obligatos, sed duntaxat socium
 
 ## Links
 
+- Weber 1889 / Kaelber 2003 (Zotero `USWJE9UX`), ch. 6
 - [[Ancarano's consilium 332 caps the passive partner's liability to a creditor at the company's body]]
 - [[Decio's consilium 510 is an agency opinion that Hevia turns into company liability]]
 - [[Morquecho 1607 on partners' liability to creditors]]
