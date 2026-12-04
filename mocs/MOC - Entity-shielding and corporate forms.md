@@ -157,3 +157,8 @@ Thematic hub for the corporate-form apparatus: asset-partitioning, identity-wrap
 - [[The Genoese statute of 1588-89 makes the nomen both the liability rule and the asset partition]] — lib. IV cap. XII and XIV: named partners *in solidum*, unnamed to their stake; company creditors prior on company goods whatever the name style; set-off barred «in praeiudicium illius nominis»; Weber omits the time limit for named non-managers
 - [[Felicius builds partners' liability on the name and rejects the Genoese cap on the institor]] — 1677: three cases sorted by whose name is used; tacit appointment of an *institor* binds all *in solidum*, «decipitur Rota Genuens.»; Castrensis *cons.* 345: a partner's capital ranks ahead of lenders who dealt with the manager outside the company's bounds; Martínez Gijón's XXX 61–69 not in this edition
 - [[The name rule sorts debtors and is not an early form of limited liability]] — interpretation: no liability up to the stake, only attribution; the cap depends on how the instrument was drafted; the common root of the general partnership's liability and the limited partner's protection
+
+## Added 2026-12-04
+
+- [[Suretyship alone separates the mufawada from the inan partnership]] — owner shielding produced by withholding a term: the *ʿinān* partner is no surety, so the creditor takes only the partner who contracted
+- [[Al-Sarakhsi's like one person is a unity of the partners not a legal person]] — the phrase is no evidence for juristic personality and none against it; the text does not reach entity shielding (`AP1` `.NR`)

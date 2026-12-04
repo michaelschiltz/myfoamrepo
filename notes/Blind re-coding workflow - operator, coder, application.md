@@ -43,7 +43,7 @@ The work runs in **three chats that must never be merged**. Git belongs to MS th
 
 - Open Chat B fresh, with only the bundle folder granted, and (proposed) outside the claude.ai Project.
 - When B reports that its priors are written, **copy the bundle's filled `records/PRIORS-…md` over the live template and commit it**. Only then does B open a source.
-- Before that release, check that the committed blob is the filled file, not the template: B prints the file's sha256, and the commit must hold that hash. (Proposed after 2026-09-26; not yet tried.)
+- Before that release, check that the committed blob is the filled file, not the template: B prints the file's sha256, and the commit must hold that hash. **Adopted 2026-12-04 (CONTRIBUTING §3): B confirms the commit itself, by its hash, before it opens a source.** It sees either the `git log` line of the priors commit, pasted by MS, with the sha256 of the committed file matching the one B printed, or, where it can read the live tree, the blob in `.git/index`. A report that the priors were pushed is not evidence. Without one of the two, B waits.
 
 **3. Coder, Chat B.** It works inside the bundle only.
 
@@ -101,8 +101,15 @@ The bundle is a scrubbed copy, so it *should* differ from the live tree. Every d
 - **The coding chat saw the Project's document titles.** It was attached to the claude.ai Project, which is a channel the bundle cannot scrub. The coder disclosed this and left the call to MS; the proposal is to open Chat B outside the Project.
 - **The comparability gap biases toward disagreement.** The original coder had the whole Zotero collection, the sibling rows and the scope decision; the re-coder had five PDFs and a fixed scope. State this beside every agreement figure.
 
+## What the 2026-12-04 pass got wrong
+
+- **The priors were committed after the sources were opened.** In pass `shirka-shutafut-2026-12-04` the import of the filled priors failed unnoticed, because the command handed over said `python` and the maintainer's machine has only `python3`. The coder opened its sources on the report «Everything was pushed», with nothing committed. The ordering rests on the coding chat's transcript only (`records/CORRECTIONS-shirka-shutafut-priors-ordering-2026-12-04.md`). The repair is the hash confirmation at step 2, ruled as ruling 4 of `records/RULINGS-shirka-shutafut-adjudication-2026-12-04.md`.
+- **The instance files of a multi-form pass do not fit `check_counts.py` C4.** C4 expects one instance row per unit and characteristic, but one page or *halakha* often bears on the same characteristic for several forms. The files were registered in `STANDALONE` (ruling 3), and the record says that C4 should key on `type_id`. The coder also wrote one row per quotation, against the README's one row per unit.
+- **The operator's standing row had not been filed.** Chat C transcribed it verbatim from the operator's brief and said whose words they were.
+
 ## Tooling facts that cost time
 
+- **`python`.** The maintainer's machine has `python3` only. Write every command handed over as `python3 …`: a `python …` line fails with `command not found`, and inside a sequence of steps the failure can pass unnoticed.
 - **`frictionless`.** It is not installed in the device VM. Run `pip install --user frictionless`, then call it as `python3 -m frictionless`.
 - **`check_dependence.py`.** It needs the dataset **directory**. It reads `data.csv` only, so it says nothing about `recodings.csv`.
 - **`build_codebook.py`.** It counts `resources[0]` only, so appending to `recodings.csv` leaves the codebooks `current`. Regenerating them is neither needed nor licensed.
@@ -128,5 +135,6 @@ The bundle is a scrubbed copy, so it *should* differ from the live tree. Every d
 - [[Split provenance into priority and independence]]
 - [[Count degrees of freedom not cells]]
 - [[Primary against secondary coding workflow - three arms, reveal, application]]
+- [[Shirka and shutafut coding and application 2026-12-04]]
 - [[MOC - Historiography and method]]
 - [[MOC - HistorEE]]

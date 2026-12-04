@@ -93,3 +93,10 @@ The *ribbit* material is filed here rather than in a separate hub, because its v
 
 - [[Formalism refuses evidence of results and of reasons because neither discriminates]] — the *amāna* refusal of outcome-inference joined to Taleb's refusal of stated reasons; the claimant's oath, general average, and the bill of exchange's abstraction (flagged); the *ḥiyal* as the cost
 - [[Ritual carries its function in its form and its circularity not in its content]] — the *heter ʿisqa* and the *ḥiyal* as the price of a self-grounding form
+
+## Added 2026-12-04 — the Ḥanafī partnerships and Maimonides' *shutafut*
+
+- [[Suretyship alone separates the mufawada from the inan partnership]] — *wakāla* in both, *kafāla* in the *mufāwaḍa* only; `AP3` and `LR1` the only cells apart; the *ʿinān* partner's exposure ends at his partner's mandate
+- [[Maimonides divides partnership loss by head and al-Sarakhsi by capital]] — 4:3 by head where all dealt, a contrary pact stands; al-Sarakhsī by capital, a contrary pact void; no column carries it
+- [[Al-Sarakhsi's like one person is a unity of the partners not a legal person]] — *ka-shakhṣ wāḥid* (pp. 174, 190, 214) rests on suretyship and agency, is confined to trade and lasts while the partnership stands; `LP1` stays `.NR`
+- [[Shirka and shutafut coding and application 2026-12-04]] — the pass report

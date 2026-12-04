@@ -343,6 +343,15 @@
       "shape": "dot"
     },
     {
+      "id": "Al-Sarakhsi's like one person is a unity of the partners not a legal person",
+      "type": "permanent",
+      "group": "seed",
+      "label": "Al-Sarakhsi's like one person is a unity of the partners not a legal person",
+      "value": 17,
+      "color": "#e6ab02",
+      "shape": "dot"
+    },
+    {
       "id": "Among isoelastic transforms only the logarithm has no boundary",
       "type": "permanent",
       "group": "seed",
@@ -950,7 +959,7 @@
       "type": "reference",
       "group": "reference",
       "label": "Blind re-coding workflow - operator, coder, application",
-      "value": 30,
+      "value": 31,
       "color": "#66a61e",
       "shape": "dot"
     },
@@ -1544,7 +1553,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Doctrine, deed and conduct are three layers and the time-average test needs all three",
-      "value": 25,
+      "value": 27,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -1697,7 +1706,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Entity shielding and owner shielding protect different trajectories",
-      "value": 62,
+      "value": 63,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -1976,7 +1985,7 @@
       "type": "reference",
       "group": "reference",
       "label": "Geniza partnership documents - where the census's isqa and qirad evidence sits",
-      "value": 23,
+      "value": 24,
       "color": "#66a61e",
       "shape": "dot"
     },
@@ -2309,7 +2318,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "In solidum carries three senses that code differently",
-      "value": 22,
+      "value": 23,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -2579,7 +2588,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Kuran's brake is a refusal of immortal entities",
-      "value": 22,
+      "value": 23,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -2761,6 +2770,15 @@
       "label": "Maharashtra State Archives - the Peshwa Daftar",
       "value": 12,
       "color": "#66a61e",
+      "shape": "dot"
+    },
+    {
+      "id": "Maimonides divides partnership loss by head and al-Sarakhsi by capital",
+      "type": "permanent",
+      "group": "seed",
+      "label": "Maimonides divides partnership loss by head and al-Sarakhsi by capital",
+      "value": 15,
+      "color": "#e6ab02",
       "shape": "dot"
     },
     {
@@ -2975,7 +2993,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Naming a partner pledges his wealth trajectory to the company's credit",
-      "value": 30,
+      "value": 31,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -3389,7 +3407,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Persona ficta made the corporation a-moral ab initio",
-      "value": 17,
+      "value": 18,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -3866,7 +3884,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Scots partnership has legal personality and English partnership does not",
-      "value": 15,
+      "value": 16,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -3974,7 +3992,7 @@
       "type": "reference",
       "group": "reference",
       "label": "Shirka and shutafut coding and application 2026-12-04",
-      "value": 12,
+      "value": 20,
       "color": "#66a61e",
       "shape": "dot"
     },
@@ -4384,6 +4402,15 @@
       "shape": "dot"
     },
     {
+      "id": "Suretyship alone separates the mufawada from the inan partnership",
+      "type": "permanent",
+      "group": "seed",
+      "label": "Suretyship alone separates the mufawada from the inan partnership",
+      "value": 18,
+      "color": "#e6ab02",
+      "shape": "dot"
+    },
+    {
       "id": "Svenska Ostindiska Companiet - the Gothenburg archive",
       "type": "reference",
       "group": "reference",
@@ -4703,7 +4730,7 @@
       "type": "source",
       "group": "source",
       "label": "The Genoese Rota held that a firm signature binds the partners as a body of names",
-      "value": 17,
+      "value": 18,
       "color": "#7570b3",
       "shape": "dot"
     },
@@ -4730,7 +4757,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "The Hanafi investor answers beyond his capital for the agent's purchases and the Maliki does not",
-      "value": 12,
+      "value": 14,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -5045,7 +5072,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "The commenda and the qirad do not separate on loss allocation",
-      "value": 34,
+      "value": 35,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -5171,7 +5198,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "The fictive household supplied partition and perpetuity without legal personality",
-      "value": 28,
+      "value": 29,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -5261,7 +5288,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "The isqa refuses the agent's shield",
-      "value": 39,
+      "value": 40,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -5405,7 +5432,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "The name rule sorts debtors and is not an early form of limited liability",
-      "value": 20,
+      "value": 21,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -5693,7 +5720,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "The waqf and the nación flamenca diverge only at legal personality",
-      "value": 17,
+      "value": 18,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -6215,7 +6242,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - Entity-shielding and corporate forms",
-      "value": 217,
+      "value": 221,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -6251,7 +6278,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - Geniza archives",
-      "value": 53,
+      "value": 54,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -6269,7 +6296,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - HistorEE",
-      "value": 676,
+      "value": 679,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -6287,7 +6314,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - Islamic contract doctrine",
-      "value": 79,
+      "value": 86,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -6395,7 +6422,7 @@
       "type": "database",
       "group": "database",
       "label": "organizational_forms",
-      "value": 46,
+      "value": 49,
       "color": "#a6761d",
       "shape": "database"
     },
@@ -6404,7 +6431,7 @@
       "type": "database",
       "group": "database",
       "label": "loss_mitigation_forms",
-      "value": 68,
+      "value": 69,
       "color": "#a6761d",
       "shape": "database"
     },
@@ -7866,6 +7893,54 @@
     {
       "from": "Aktipis and Cronk on need-based transfers and herd survival",
       "to": "Under absorption pooling raises the probability of ruin to the power of the pool"
+    },
+    {
+      "from": "Al-Sarakhsi's like one person is a unity of the partners not a legal person",
+      "to": "Kuran's brake is a refusal of immortal entities"
+    },
+    {
+      "from": "Al-Sarakhsi's like one person is a unity of the partners not a legal person",
+      "to": "MOC - Entity-shielding and corporate forms"
+    },
+    {
+      "from": "Al-Sarakhsi's like one person is a unity of the partners not a legal person",
+      "to": "MOC - HistorEE"
+    },
+    {
+      "from": "Al-Sarakhsi's like one person is a unity of the partners not a legal person",
+      "to": "MOC - Islamic contract doctrine"
+    },
+    {
+      "from": "Al-Sarakhsi's like one person is a unity of the partners not a legal person",
+      "to": "Persona ficta made the corporation a-moral ab initio"
+    },
+    {
+      "from": "Al-Sarakhsi's like one person is a unity of the partners not a legal person",
+      "to": "Scots partnership has legal personality and English partnership does not"
+    },
+    {
+      "from": "Al-Sarakhsi's like one person is a unity of the partners not a legal person",
+      "to": "Shirka and shutafut coding and application 2026-12-04"
+    },
+    {
+      "from": "Al-Sarakhsi's like one person is a unity of the partners not a legal person",
+      "to": "Suretyship alone separates the mufawada from the inan partnership"
+    },
+    {
+      "from": "Al-Sarakhsi's like one person is a unity of the partners not a legal person",
+      "to": "The Genoese Rota held that a firm signature binds the partners as a body of names"
+    },
+    {
+      "from": "Al-Sarakhsi's like one person is a unity of the partners not a legal person",
+      "to": "The fictive household supplied partition and perpetuity without legal personality"
+    },
+    {
+      "from": "Al-Sarakhsi's like one person is a unity of the partners not a legal person",
+      "to": "The waqf and the nación flamenca diverge only at legal personality"
+    },
+    {
+      "from": "Al-Sarakhsi's like one person is a unity of the partners not a legal person",
+      "to": "organizational_forms"
     },
     {
       "from": "Among isoelastic transforms only the logarithm has no boundary",
@@ -9690,6 +9765,10 @@
     {
       "from": "Blind re-coding workflow - operator, coder, application",
       "to": "Primary against secondary coding workflow - three arms, reveal, application"
+    },
+    {
+      "from": "Blind re-coding workflow - operator, coder, application",
+      "to": "Shirka and shutafut coding and application 2026-12-04"
     },
     {
       "from": "Blind re-coding workflow - operator, coder, application",
@@ -17149,6 +17228,10 @@
     },
     {
       "from": "MOC - Entity-shielding and corporate forms",
+      "to": "Al-Sarakhsi's like one person is a unity of the partners not a legal person"
+    },
+    {
+      "from": "MOC - Entity-shielding and corporate forms",
       "to": "Ancarano's consilium 332 caps the passive partner's liability to a creditor at the company's body"
     },
     {
@@ -17358,6 +17441,10 @@
     {
       "from": "MOC - Entity-shielding and corporate forms",
       "to": "Social immunity is a consequence of individuation not evidence for it"
+    },
+    {
+      "from": "MOC - Entity-shielding and corporate forms",
+      "to": "Suretyship alone separates the mufawada from the inan partnership"
     },
     {
       "from": "MOC - Entity-shielding and corporate forms",
@@ -20157,6 +20244,10 @@
     },
     {
       "from": "MOC - Islamic contract doctrine",
+      "to": "Al-Sarakhsi's like one person is a unity of the partners not a legal person"
+    },
+    {
+      "from": "MOC - Islamic contract doctrine",
       "to": "Doctrine has been read as subsistence protection but never through the time average"
     },
     {
@@ -20197,6 +20288,10 @@
     },
     {
       "from": "MOC - Islamic contract doctrine",
+      "to": "Maimonides divides partnership loss by head and al-Sarakhsi by capital"
+    },
+    {
+      "from": "MOC - Islamic contract doctrine",
       "to": "Naviganti - Latin Christendom rejected the sea loan too"
     },
     {
@@ -20213,7 +20308,15 @@
     },
     {
       "from": "MOC - Islamic contract doctrine",
+      "to": "Shirka and shutafut coding and application 2026-12-04"
+    },
+    {
+      "from": "MOC - Islamic contract doctrine",
       "to": "Skin in the game is asymmetric in the mudaraba"
+    },
+    {
+      "from": "MOC - Islamic contract doctrine",
+      "to": "Suretyship alone separates the mufawada from the inan partnership"
     },
     {
       "from": "MOC - Islamic contract doctrine",
@@ -21638,6 +21741,54 @@
     {
       "from": "Maharashtra State Archives - the Peshwa Daftar",
       "to": "Modi script and the forty million documents"
+    },
+    {
+      "from": "Maimonides divides partnership loss by head and al-Sarakhsi by capital",
+      "to": "Doctrine, deed and conduct are three layers and the time-average test needs all three"
+    },
+    {
+      "from": "Maimonides divides partnership loss by head and al-Sarakhsi by capital",
+      "to": "Geniza partnership documents - where the census's isqa and qirad evidence sits"
+    },
+    {
+      "from": "Maimonides divides partnership loss by head and al-Sarakhsi by capital",
+      "to": "MOC - Geniza archives"
+    },
+    {
+      "from": "Maimonides divides partnership loss by head and al-Sarakhsi by capital",
+      "to": "MOC - HistorEE"
+    },
+    {
+      "from": "Maimonides divides partnership loss by head and al-Sarakhsi by capital",
+      "to": "MOC - Islamic contract doctrine"
+    },
+    {
+      "from": "Maimonides divides partnership loss by head and al-Sarakhsi by capital",
+      "to": "Shirka and shutafut coding and application 2026-12-04"
+    },
+    {
+      "from": "Maimonides divides partnership loss by head and al-Sarakhsi by capital",
+      "to": "Suretyship alone separates the mufawada from the inan partnership"
+    },
+    {
+      "from": "Maimonides divides partnership loss by head and al-Sarakhsi by capital",
+      "to": "The Hanafi investor answers beyond his capital for the agent's purchases and the Maliki does not"
+    },
+    {
+      "from": "Maimonides divides partnership loss by head and al-Sarakhsi by capital",
+      "to": "The commenda and the qirad do not separate on loss allocation"
+    },
+    {
+      "from": "Maimonides divides partnership loss by head and al-Sarakhsi by capital",
+      "to": "The isqa refuses the agent's shield"
+    },
+    {
+      "from": "Maimonides divides partnership loss by head and al-Sarakhsi by capital",
+      "to": "loss_mitigation_forms"
+    },
+    {
+      "from": "Maimonides divides partnership loss by head and al-Sarakhsi by capital",
+      "to": "organizational_forms"
     },
     {
       "from": "Mandeville's hive is the game-theoretic hive",
@@ -25893,6 +26044,10 @@
     },
     {
       "from": "Shirka and shutafut coding and application 2026-12-04",
+      "to": "Al-Sarakhsi's like one person is a unity of the partners not a legal person"
+    },
+    {
+      "from": "Shirka and shutafut coding and application 2026-12-04",
       "to": "Blind re-coding workflow - operator, coder, application"
     },
     {
@@ -25922,6 +26077,14 @@
     {
       "from": "Shirka and shutafut coding and application 2026-12-04",
       "to": "MOC - Islamic contract doctrine"
+    },
+    {
+      "from": "Shirka and shutafut coding and application 2026-12-04",
+      "to": "Maimonides divides partnership loss by head and al-Sarakhsi by capital"
+    },
+    {
+      "from": "Shirka and shutafut coding and application 2026-12-04",
+      "to": "Suretyship alone separates the mufawada from the inan partnership"
     },
     {
       "from": "Shirka and shutafut coding and application 2026-12-04",
@@ -27250,6 +27413,54 @@
     {
       "from": "Sumitomo Historical Archives - Kyoto",
       "to": "Mitsui Bunko - the Mitsui house archive"
+    },
+    {
+      "from": "Suretyship alone separates the mufawada from the inan partnership",
+      "to": "Al-Sarakhsi's like one person is a unity of the partners not a legal person"
+    },
+    {
+      "from": "Suretyship alone separates the mufawada from the inan partnership",
+      "to": "Doctrine, deed and conduct are three layers and the time-average test needs all three"
+    },
+    {
+      "from": "Suretyship alone separates the mufawada from the inan partnership",
+      "to": "Entity shielding and owner shielding protect different trajectories"
+    },
+    {
+      "from": "Suretyship alone separates the mufawada from the inan partnership",
+      "to": "In solidum carries three senses that code differently"
+    },
+    {
+      "from": "Suretyship alone separates the mufawada from the inan partnership",
+      "to": "MOC - Entity-shielding and corporate forms"
+    },
+    {
+      "from": "Suretyship alone separates the mufawada from the inan partnership",
+      "to": "MOC - HistorEE"
+    },
+    {
+      "from": "Suretyship alone separates the mufawada from the inan partnership",
+      "to": "MOC - Islamic contract doctrine"
+    },
+    {
+      "from": "Suretyship alone separates the mufawada from the inan partnership",
+      "to": "Naming a partner pledges his wealth trajectory to the company's credit"
+    },
+    {
+      "from": "Suretyship alone separates the mufawada from the inan partnership",
+      "to": "Shirka and shutafut coding and application 2026-12-04"
+    },
+    {
+      "from": "Suretyship alone separates the mufawada from the inan partnership",
+      "to": "The Hanafi investor answers beyond his capital for the agent's purchases and the Maliki does not"
+    },
+    {
+      "from": "Suretyship alone separates the mufawada from the inan partnership",
+      "to": "The name rule sorts debtors and is not an early form of limited liability"
+    },
+    {
+      "from": "Suretyship alone separates the mufawada from the inan partnership",
+      "to": "organizational_forms"
     },
     {
       "from": "Svenska Ostindiska Companiet - the Gothenburg archive",

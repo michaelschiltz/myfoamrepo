@@ -31,6 +31,9 @@ Three new rows were coded blind, each with an `_alloc` row: `shirka_mufawada` an
 
 ## Links
 
+- [[Suretyship alone separates the mufawada from the inan partnership]]
+- [[Maimonides divides partnership loss by head and al-Sarakhsi by capital]]
+- [[Al-Sarakhsi's like one person is a unity of the partners not a legal person]]
 - [[In solidum carries three senses that code differently]]
 - [[Entity shielding and owner shielding protect different trajectories]]
 - [[Castilian compania coding and application 2026-12-01]]
