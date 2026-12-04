@@ -442,6 +442,7 @@ digraph vault {
   "Shielding raises the variance an entity can carry" [fillcolor="#e6ab02", fontcolor=white, shape=ellipse];
   "Shiga University - the Omi merchant archives" [fillcolor="#66a61e", fontcolor=white, shape=ellipse];
   "Shiho kenkyu 1928 - who answers for a ko and how it was defrauded" [fillcolor="#66a61e", fontcolor=white, shape=ellipse];
+  "Shirka and shutafut coding and application 2026-12-04" [fillcolor="#66a61e", fontcolor=white, shape=ellipse];
   "Shiryo Net and the disaster survival rule" [fillcolor="#66a61e", fontcolor=white, shape=ellipse];
   "Silk Road documents - one site's archive in twelve institutions" [fillcolor="#66a61e", fontcolor=white, shape=ellipse];
   "Silk Road in Rare Books - the thirty-three volumes behind the DSR essays" [fillcolor="#66a61e", fontcolor=white, shape=ellipse];
@@ -5581,6 +5582,16 @@ digraph vault {
   "Shiho kenkyu 1928 - who answers for a ko and how it was defrauded" -> "The bidding ko transfers from the liquidity-constrained to the liquid";
   "Shiho kenkyu 1928 - who answers for a ko and how it was defrauded" -> "Yui 1934 - the law of ko and who bears a member's default";
   "Shiho kenkyu 1928 - who answers for a ko and how it was defrauded" -> "loss_mitigation_forms";
+  "Shirka and shutafut coding and application 2026-12-04" -> "Blind re-coding workflow - operator, coder, application";
+  "Shirka and shutafut coding and application 2026-12-04" -> "Castilian compania coding and application 2026-12-01";
+  "Shirka and shutafut coding and application 2026-12-04" -> "Doctrine, deed and conduct are three layers and the time-average test needs all three";
+  "Shirka and shutafut coding and application 2026-12-04" -> "Entity shielding and owner shielding protect different trajectories";
+  "Shirka and shutafut coding and application 2026-12-04" -> "In solidum carries three senses that code differently";
+  "Shirka and shutafut coding and application 2026-12-04" -> "MOC - Entity-shielding and corporate forms";
+  "Shirka and shutafut coding and application 2026-12-04" -> "MOC - HistorEE";
+  "Shirka and shutafut coding and application 2026-12-04" -> "MOC - Islamic contract doctrine";
+  "Shirka and shutafut coding and application 2026-12-04" -> "loss_mitigation_forms";
+  "Shirka and shutafut coding and application 2026-12-04" -> "organizational_forms";
   "Shiryo Net and the disaster survival rule" -> "Genchi hozon - keeping documents where they are";
   "Shiryo Net and the disaster survival rule" -> "Handoff - the non-European archive survey";
   "Shiryo Net and the disaster survival rule" -> "Japanese archives - custody follows the house";

@@ -950,7 +950,7 @@
       "type": "reference",
       "group": "reference",
       "label": "Blind re-coding workflow - operator, coder, application",
-      "value": 29,
+      "value": 30,
       "color": "#66a61e",
       "shape": "dot"
     },
@@ -1112,7 +1112,7 @@
       "type": "reference",
       "group": "reference",
       "label": "Castilian compania coding and application 2026-12-01",
-      "value": 25,
+      "value": 26,
       "color": "#66a61e",
       "shape": "dot"
     },
@@ -1544,7 +1544,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Doctrine, deed and conduct are three layers and the time-average test needs all three",
-      "value": 24,
+      "value": 25,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -1697,7 +1697,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Entity shielding and owner shielding protect different trajectories",
-      "value": 61,
+      "value": 62,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -2309,7 +2309,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "In solidum carries three senses that code differently",
-      "value": 21,
+      "value": 22,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -3966,6 +3966,15 @@
       "group": "reference",
       "label": "Shiho kenkyu 1928 - who answers for a ko and how it was defrauded",
       "value": 17,
+      "color": "#66a61e",
+      "shape": "dot"
+    },
+    {
+      "id": "Shirka and shutafut coding and application 2026-12-04",
+      "type": "reference",
+      "group": "reference",
+      "label": "Shirka and shutafut coding and application 2026-12-04",
+      "value": 12,
       "color": "#66a61e",
       "shape": "dot"
     },
@@ -6206,7 +6215,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - Entity-shielding and corporate forms",
-      "value": 216,
+      "value": 217,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -6260,7 +6269,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - HistorEE",
-      "value": 675,
+      "value": 676,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -6278,7 +6287,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - Islamic contract doctrine",
-      "value": 77,
+      "value": 79,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -6386,7 +6395,7 @@
       "type": "database",
       "group": "database",
       "label": "organizational_forms",
-      "value": 45,
+      "value": 46,
       "color": "#a6761d",
       "shape": "database"
     },
@@ -6395,7 +6404,7 @@
       "type": "database",
       "group": "database",
       "label": "loss_mitigation_forms",
-      "value": 67,
+      "value": 68,
       "color": "#a6761d",
       "shape": "database"
     },
@@ -25881,6 +25890,46 @@
     {
       "from": "Shiho kenkyu 1928 - who answers for a ko and how it was defrauded",
       "to": "loss_mitigation_forms"
+    },
+    {
+      "from": "Shirka and shutafut coding and application 2026-12-04",
+      "to": "Blind re-coding workflow - operator, coder, application"
+    },
+    {
+      "from": "Shirka and shutafut coding and application 2026-12-04",
+      "to": "Castilian compania coding and application 2026-12-01"
+    },
+    {
+      "from": "Shirka and shutafut coding and application 2026-12-04",
+      "to": "Doctrine, deed and conduct are three layers and the time-average test needs all three"
+    },
+    {
+      "from": "Shirka and shutafut coding and application 2026-12-04",
+      "to": "Entity shielding and owner shielding protect different trajectories"
+    },
+    {
+      "from": "Shirka and shutafut coding and application 2026-12-04",
+      "to": "In solidum carries three senses that code differently"
+    },
+    {
+      "from": "Shirka and shutafut coding and application 2026-12-04",
+      "to": "MOC - Entity-shielding and corporate forms"
+    },
+    {
+      "from": "Shirka and shutafut coding and application 2026-12-04",
+      "to": "MOC - HistorEE"
+    },
+    {
+      "from": "Shirka and shutafut coding and application 2026-12-04",
+      "to": "MOC - Islamic contract doctrine"
+    },
+    {
+      "from": "Shirka and shutafut coding and application 2026-12-04",
+      "to": "loss_mitigation_forms"
+    },
+    {
+      "from": "Shirka and shutafut coding and application 2026-12-04",
+      "to": "organizational_forms"
     },
     {
       "from": "Shiryo Net and the disaster survival rule",
