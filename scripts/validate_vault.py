@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Validate the Foam vault against the conventions in CLAUDE.md.
+Validate the Foam vault against the conventions in AGENTS.md.
 
 Checks (errors fail the run, exit code 1):
   1. Frontmatter present with required keys (`source-session` required on

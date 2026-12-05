@@ -14,7 +14,7 @@ No wikilinks below: plain backticks are used for note and file names so that not
 
 ## Abbreviations
 
-**MOC — Map of Content.** A hub note that indexes and organizes other notes rather than making a claim of its own. Lives in `mocs/`, carries `type: moc`, and is named `MOC - <topic>`. Two kinds are in use: *thematic* MOCs, which gather an argument area (`MOC - Islamic contract doctrine`), and *project* MOCs, which gather an output (`MOC - HistorEE`). Per `CLAUDE.md`, every atomic note links to at least one of each.
+**MOC — Map of Content.** A hub note that indexes and organizes other notes rather than making a claim of its own. Lives in `mocs/`, carries `type: moc`, and is named `MOC - <topic>`. Two kinds are in use: *thematic* MOCs, which gather an argument area (`MOC - Islamic contract doctrine`), and *project* MOCs, which gather an output (`MOC - HistorEE`). Per `AGENTS.md`, every atomic note links to at least one of each.
 
 **HistorEE.** The ERC Synergy Grant project (2027 call) applying ergodicity economics to the comparative institutional history of cooperative risk-pooling arrangements. Used as the `project:` value on notes belonging to it. The alternative value `erc-synergy` marks notes about the *application* itself rather than its substance.
 

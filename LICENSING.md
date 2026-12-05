@@ -5,7 +5,7 @@ This repository carries two licences, split by what a file *is*, mirroring the a
 ## The split
 
 **Prose — [CC BY 4.0](./LICENSE-NOTES.md).**
-All note content is licensed under the Creative Commons Attribution 4.0 International licence. This covers the atomic notes and hubs (`notes/`, `mocs/`), the controlled vocabulary (`tags.md`), the glossary (`glossary.md`), and the prose of `readme.md`. You may share and adapt this material, including commercially, provided you give appropriate credit (see *Attribution* below).
+All note content is licensed under the Creative Commons Attribution 4.0 International licence. This covers the atomic notes and hubs (`notes/`, `mocs/`), the controlled vocabulary (`tags.md`), the glossary (`glossary.md`), the agent rules (`AGENTS.md`, `CLAUDE.md`), the skill in `.agents/skills/`, and the prose of `readme.md`. You may share and adapt this material, including commercially, provided you give appropriate credit (see *Attribution* below).
 
 **Code — [MIT](./LICENSE).**
 All executable material is licensed under the MIT licence: everything in `scripts/`, the git hooks in `.githooks/`, and the GitHub Actions workflows in `.github/`.

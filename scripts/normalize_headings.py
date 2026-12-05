@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Idempotently insert a blank line after every heading (CLAUDE.md convention).
+Idempotently insert a blank line after every heading (AGENTS.md convention).
 Auto-fix step; safe to run repeatedly. Pure standard library.
 
 Run from the repo root:  python3 scripts/normalize_headings.py
