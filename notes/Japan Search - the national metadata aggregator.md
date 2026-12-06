@@ -43,6 +43,25 @@ status: seed
 
 **Two primary bases the census has been citing second-hand are online.** The 1935 農林省 survey, 『農村金融資料 第1号 頼母子講ニ関スル調査』, is at NDL Digital with internet access (pid 1077357); the vault's magnitudes come from it through 並松 and 有本ほか. *[Read the same day; see HistorEE_codebooks logbook 5, 2026-10-21 (iv). It is a census of February 1934, published 1935, and its definition of the 講親 changes what the 66.3 per cent means: [[Relief ko for a named person is claimed to be unattested outside Japan]].]* And the 取退無尽禁令 is imaged at the National Archives (item 744923), with the 古事類苑's 法律部四十八 博弈 取退無盡・頼母子講 (pp. 68–74) at NIJL — the primary layer under `torinoke_mujin`.
 
+## The 投銀 count, 2026-12-06
+
+Run the same way as the 頼母子 count (public search API from the site's own origin in MS's Chrome), after MS spotted the holdings. Titles, holders, databases, dates and access flags only; no image opened.
+
+| Term   | Records | Note                                                                                       |
+|--------|--------:|--------------------------------------------------------------------------------------------|
+| 投銀   |      30 | 7 original deeds at the Fukuoka City Museum, imaged; the rest literature or other senses     |
+| 抛銀   |      17 | literature and fiction (南条範夫『抛銀商人』); no document                                    |
+| 海上銀 |      14 | noise (海上銀行, 海上銀河); one Toyama shipwreck-cargo record, not a loan                       |
+| 投げ銀 |       1 | a paper title (nihu)                                                                        |
+
+**The deeds: Fukuoka City Museum (福岡市博物館), the Shimai papers, online with no copyright restriction.** 勝野二郎衛門投銀借用証文, 元和9.2.15 (1623); 忠右衛門投銀借用証文, 寛永2.10.11 (1625); 本山助右衛門投銀借用証文, 寛永8.閏10.13 (1631); 力丸次兵衛投銀借用証文, 寛永9.2.9 (1632); 高木正次投銀借用証文, 寛永10.2.23 (1633; two records); and フランシスコ・カルヴァーリョ投銀証文, 16 October 1633, **a bond in Portuguese** addressed to *Ximaya Gompe*, 島井権平正則, third head after Sōshitsu. The museum's own gloss: a high-interest sea loan, repaid with interest on the voyage's completion and excused on shipwreck. The whole fonds is registered as 嶋井家文書（七百八十一通）, 室町–江戸 (cultural-property database).
+
+**Why it matters.** These are originals against which the Matsutake transcriptions (『經營と經濟』 69, 1989) can be checked, and the Portuguese bond is the original of what the census otherwise has only in Japanese translation. The 1623 deed names 勝野二郎衛門 where Matsutake's doc. 11 reading has 勝野又左衛門 — a name to check on the image. The Shimai are the house of Sōshitsu, whose 1610 testament is already in Zotero (Vaporis, `FLFAE8IL`).
+
+**Also surfaced, a different 投銀.** Toyama prefectural archives (灘浦大引網・宇波村手繰網投銀につき申上書; 後二番鰤網投銀上納につき卸状下付願書) and Ishikawa (河北郡内潟猟業…投銀取立方定) use 投銀 for money put into fishing nets. Not the sea loan; possibly a pooled stake in a net. ⚠️ Not read; flagged, not parked.
+
+**Literature at NDL Digital (restricted unless noted):** Matsutake's 『冒険貸借投銀の史的・海法的研究』 (the 1988 item is a book) and 『海運経営実体論』 3, which holds 「投銀（冒険貸借）と海事金融」; 『日本歴史』 216 (Nakamura Tadashi 1966); 『近世日中貿易史の研究』 (Yamawaki); 『歴史地理』 62(5)(406), 1933, which matches 投銀 — check whether it carries Shiba; 『日欧通交史』 (internet).
+
 ## Links
 
 - [[MOC - Japanese archives]]

@@ -1742,7 +1742,7 @@
       "type": "reference",
       "group": "reference",
       "label": "Estado da India sweep and sea-loan sources 2026-12-06",
-      "value": 15,
+      "value": 16,
       "color": "#66a61e",
       "shape": "dot"
     },
@@ -2489,7 +2489,7 @@
       "type": "reference",
       "group": "reference",
       "label": "Japan Search - the national metadata aggregator",
-      "value": 14,
+      "value": 15,
       "color": "#66a61e",
       "shape": "dot"
     },
@@ -12654,6 +12654,10 @@
     {
       "from": "Estado da India sweep and sea-loan sources 2026-12-06",
       "to": "Insurance is a split-off from the sea loan not a coordinate mechanism"
+    },
+    {
+      "from": "Estado da India sweep and sea-loan sources 2026-12-06",
+      "to": "Japan Search - the national metadata aggregator"
     },
     {
       "from": "Estado da India sweep and sea-loan sources 2026-12-06",
