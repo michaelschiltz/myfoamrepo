@@ -194,6 +194,7 @@ digraph vault {
   "Entity-shielding" [fillcolor="#666666", fontcolor=white, shape=ellipse];
   "Ergodicity breaking and order-dependence are independent axes" [fillcolor="#e6ab02", fontcolor=white, shape=ellipse];
   "Ergodicity is indecomposability not randomness" [fillcolor="#e6ab02", fontcolor=white, shape=ellipse];
+  "Estado da India sweep and sea-loan sources 2026-12-06" [fillcolor="#66a61e", fontcolor=white, shape=ellipse];
   "Every utility function is growth-optimal under some dynamic" [fillcolor="#e6ab02", fontcolor=white, shape=ellipse];
   "Extending a pool along kin proximity buys N without buying decorrelation" [fillcolor="#e6ab02", fontcolor=white, shape=ellipse];
   "FS - the Registry of Friendly Societies" [fillcolor="#66a61e", fontcolor=white, shape=ellipse];
@@ -2264,6 +2265,19 @@ digraph vault {
   "Ergodicity is indecomposability not randomness" -> "Stationarity is a precondition of ergodicity not a corollary";
   "Ergodicity is indecomposability not randomness" -> "The word ergodic carries four incompatible senses";
   "Ergodicity is indecomposability not randomness" -> "Time-average";
+  "Estado da India sweep and sea-loan sources 2026-12-06" -> "Blind re-coding workflow - operator, coder, application";
+  "Estado da India sweep and sea-loan sources 2026-12-06" -> "Bottomry and respondentia are one institution named twice in English";
+  "Estado da India sweep and sea-loan sources 2026-12-06" -> "Insurance is a split-off from the sea loan not a coordinate mechanism";
+  "Estado da India sweep and sea-loan sources 2026-12-06" -> "Legal violence is the weapon of the militarily insufficient";
+  "Estado da India sweep and sea-loan sources 2026-12-06" -> "MOC - HistorEE";
+  "Estado da India sweep and sea-loan sources 2026-12-06" -> "MOC - Japanese archives";
+  "Estado da India sweep and sea-loan sources 2026-12-06" -> "MOC - Risk-sharing vs risk-pricing";
+  "Estado da India sweep and sea-loan sources 2026-12-06" -> "MOC - South Asian archives";
+  "Estado da India sweep and sea-loan sources 2026-12-06" -> "Scuttling rewards fraud in the sea loan";
+  "Estado da India sweep and sea-loan sources 2026-12-06" -> "Sweep 2026-11-24 - medieval and early modern statements of diversification";
+  "Estado da India sweep and sea-loan sources 2026-12-06" -> "The double refusal of the sea loan is evidence about the filter not about independence";
+  "Estado da India sweep and sea-loan sources 2026-12-06" -> "The sea loan is a contingent claim not a loan";
+  "Estado da India sweep and sea-loan sources 2026-12-06" -> "loss_mitigation_forms";
   "Every utility function is growth-optimal under some dynamic" -> "Economics had its ensemble moment in 1738 and psychologized it";
   "Every utility function is growth-optimal under some dynamic" -> "Jensen supplies the gap but only the dynamic privileges the logarithm";
   "Every utility function is growth-optimal under some dynamic" -> "MOC - Defending the ergodicity claim";
@@ -3831,6 +3845,7 @@ digraph vault {
   "MOC - HistorEE" -> "Entity shielding and owner shielding protect different trajectories";
   "MOC - HistorEE" -> "Entity-shielding";
   "MOC - HistorEE" -> "Ergodicity breaking and order-dependence are independent axes";
+  "MOC - HistorEE" -> "Estado da India sweep and sea-loan sources 2026-12-06";
   "MOC - HistorEE" -> "Every utility function is growth-optimal under some dynamic";
   "MOC - HistorEE" -> "Felicius builds partners' liability on the name and rejects the Genoese cap on the institor";
   "MOC - HistorEE" -> "Fitness decoupling may be a short-horizon artefact";

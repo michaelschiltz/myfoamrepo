@@ -434,3 +434,7 @@ Project hub for the book. Atomic notes hang off both this project MOC and a them
 - [[The Genoese statute of 1588-89 makes the nomen both the liability rule and the asset partition]]
 - [[Felicius builds partners' liability on the name and rejects the Genoese cap on the institor]]
 - [[The name rule sorts debtors and is not an early form of limited liability]]
+
+## Notes — Estado da Índia sweep (2026-12-06)
+
+- [[Estado da India sweep and sea-loan sources 2026-12-06]]

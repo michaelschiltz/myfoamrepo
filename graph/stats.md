@@ -6,9 +6,9 @@
 
 |                                                    | count |
 |----------------------------------------------------|------:|
-| Notes in `notes/`                                  |   684 |
+| Notes in `notes/`                                  |   685 |
 | of which `permanent` (arguments)                   |   312 |
-| of which `reference` (archives, editions, tooling) |   321 |
+| of which `reference` (archives, editions, tooling) |   322 |
 | of which `source` (literature)                     |    51 |
 | Maps of Content in `mocs/`                         |    28 |
 
@@ -25,6 +25,6 @@
 | dataset                                 | notes |
 |-----------------------------------------|------:|
 | `clearing_records`                      |     1 |
-| `loss_mitigation_forms`                 |    68 |
+| `loss_mitigation_forms`                 |    69 |
 | `organizational_forms`                  |    48 |
-| Notes and MOCs with a `database:` field |    98 |
+| Notes and MOCs with a `database:` field |    99 |

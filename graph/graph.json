@@ -959,7 +959,7 @@
       "type": "reference",
       "group": "reference",
       "label": "Blind re-coding workflow - operator, coder, application",
-      "value": 31,
+      "value": 32,
       "color": "#66a61e",
       "shape": "dot"
     },
@@ -1004,7 +1004,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Bottomry and respondentia are one institution named twice in English",
-      "value": 14,
+      "value": 15,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -1738,6 +1738,15 @@
       "shape": "dot"
     },
     {
+      "id": "Estado da India sweep and sea-loan sources 2026-12-06",
+      "type": "reference",
+      "group": "reference",
+      "label": "Estado da India sweep and sea-loan sources 2026-12-06",
+      "value": 15,
+      "color": "#66a61e",
+      "shape": "dot"
+    },
+    {
       "id": "Every utility function is growth-optimal under some dynamic",
       "type": "permanent",
       "group": "seed",
@@ -2399,7 +2408,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Insurance is a split-off from the sea loan not a coordinate mechanism",
-      "value": 16,
+      "value": 17,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -2696,7 +2705,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Legal violence is the weapon of the militarily insufficient",
-      "value": 8,
+      "value": 9,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -3902,7 +3911,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Scuttling rewards fraud in the sea loan",
-      "value": 22,
+      "value": 23,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -4424,7 +4433,7 @@
       "type": "reference",
       "group": "reference",
       "label": "Sweep 2026-11-24 - medieval and early modern statements of diversification",
-      "value": 13,
+      "value": 14,
       "color": "#66a61e",
       "shape": "dot"
     },
@@ -5153,7 +5162,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "The double refusal of the sea loan is evidence about the filter not about independence",
-      "value": 22,
+      "value": 23,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -5567,7 +5576,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "The sea loan is a contingent claim not a loan",
-      "value": 23,
+      "value": 24,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -6296,7 +6305,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - HistorEE",
-      "value": 679,
+      "value": 681,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -6332,7 +6341,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - Japanese archives",
-      "value": 106,
+      "value": 107,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -6368,7 +6377,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - Risk-sharing vs risk-pricing",
-      "value": 240,
+      "value": 241,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -6395,7 +6404,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - South Asian archives",
-      "value": 60,
+      "value": 61,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -6431,7 +6440,7 @@
       "type": "database",
       "group": "database",
       "label": "loss_mitigation_forms",
-      "value": 69,
+      "value": 70,
       "color": "#a6761d",
       "shape": "database"
     },
@@ -12633,6 +12642,58 @@
     {
       "from": "Ergodicity is indecomposability not randomness",
       "to": "Time-average"
+    },
+    {
+      "from": "Estado da India sweep and sea-loan sources 2026-12-06",
+      "to": "Blind re-coding workflow - operator, coder, application"
+    },
+    {
+      "from": "Estado da India sweep and sea-loan sources 2026-12-06",
+      "to": "Bottomry and respondentia are one institution named twice in English"
+    },
+    {
+      "from": "Estado da India sweep and sea-loan sources 2026-12-06",
+      "to": "Insurance is a split-off from the sea loan not a coordinate mechanism"
+    },
+    {
+      "from": "Estado da India sweep and sea-loan sources 2026-12-06",
+      "to": "Legal violence is the weapon of the militarily insufficient"
+    },
+    {
+      "from": "Estado da India sweep and sea-loan sources 2026-12-06",
+      "to": "MOC - HistorEE"
+    },
+    {
+      "from": "Estado da India sweep and sea-loan sources 2026-12-06",
+      "to": "MOC - Japanese archives"
+    },
+    {
+      "from": "Estado da India sweep and sea-loan sources 2026-12-06",
+      "to": "MOC - Risk-sharing vs risk-pricing"
+    },
+    {
+      "from": "Estado da India sweep and sea-loan sources 2026-12-06",
+      "to": "MOC - South Asian archives"
+    },
+    {
+      "from": "Estado da India sweep and sea-loan sources 2026-12-06",
+      "to": "Scuttling rewards fraud in the sea loan"
+    },
+    {
+      "from": "Estado da India sweep and sea-loan sources 2026-12-06",
+      "to": "Sweep 2026-11-24 - medieval and early modern statements of diversification"
+    },
+    {
+      "from": "Estado da India sweep and sea-loan sources 2026-12-06",
+      "to": "The double refusal of the sea loan is evidence about the filter not about independence"
+    },
+    {
+      "from": "Estado da India sweep and sea-loan sources 2026-12-06",
+      "to": "The sea loan is a contingent claim not a loan"
+    },
+    {
+      "from": "Estado da India sweep and sea-loan sources 2026-12-06",
+      "to": "loss_mitigation_forms"
     },
     {
       "from": "Every utility function is growth-optimal under some dynamic",
@@ -18901,6 +18962,10 @@
     {
       "from": "MOC - HistorEE",
       "to": "Ergodicity breaking and order-dependence are independent axes"
+    },
+    {
+      "from": "MOC - HistorEE",
+      "to": "Estado da India sweep and sea-loan sources 2026-12-06"
     },
     {
       "from": "MOC - HistorEE",
