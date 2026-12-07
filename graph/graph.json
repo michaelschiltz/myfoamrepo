@@ -1742,7 +1742,7 @@
       "type": "reference",
       "group": "reference",
       "label": "Estado da India sweep and sea-loan sources 2026-12-06",
-      "value": 16,
+      "value": 18,
       "color": "#66a61e",
       "shape": "dot"
     },
@@ -2489,7 +2489,7 @@
       "type": "reference",
       "group": "reference",
       "label": "Japan Search - the national metadata aggregator",
-      "value": 15,
+      "value": 16,
       "color": "#66a61e",
       "shape": "dot"
     },
@@ -4433,7 +4433,7 @@
       "type": "reference",
       "group": "reference",
       "label": "Sweep 2026-11-24 - medieval and early modern statements of diversification",
-      "value": 14,
+      "value": 15,
       "color": "#66a61e",
       "shape": "dot"
     },
@@ -15366,6 +15366,10 @@
     {
       "from": "Japan Search - the national metadata aggregator",
       "to": "Books are imaged and documents are not - the Japanese digital split"
+    },
+    {
+      "from": "Japan Search - the national metadata aggregator",
+      "to": "Estado da India sweep and sea-loan sources 2026-12-06"
     },
     {
       "from": "Japan Search - the national metadata aggregator",

@@ -2946,6 +2946,7 @@ digraph vault {
   "JTS Library - the Elkan Nathan Adler Geniza collection" -> "MOC - Geniza archives";
   "JTS Library - the Elkan Nathan Adler Geniza collection" -> "Princeton Geniza Project - the documentary database";
   "Japan Search - the national metadata aggregator" -> "Books are imaged and documents are not - the Japanese digital split";
+  "Japan Search - the national metadata aggregator" -> "Estado da India sweep and sea-loan sources 2026-12-06";
   "Japan Search - the national metadata aggregator" -> "MOC - European archives and digital collections";
   "Japan Search - the national metadata aggregator" -> "MOC - Japanese archives";
   "Japan Search - the national metadata aggregator" -> "NIJL Kokusho Database - the classical books union layer";
