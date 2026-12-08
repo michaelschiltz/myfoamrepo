@@ -71,6 +71,14 @@ Matsutake Hideo, 「朱印船時代とそれ以後の長崎の海外貿易」 (1
 - **The city as borrower.** Macao borrowed at *respondência* through its *feitor* under council resolutions (up to 50,000 taels ordered 1632, 66,000 raised; about 97,000 at 25% in 1638). Hakata bonds call lending to the city *shitadekashi* (したでかし, from *cidade*). This bears on entity shielding.
 - **The Jesuits as borrowers.** The Jesuits took sea loans from 1612. Rodrigues's Memorandum (1629) judges them, from the borrower's side, worse than plain debt: borrow 3,000–4,000 taels plainly rather than 10,000 at sea risk, and never take a new sea loan to repay an old one.
 
+## Operator pass for a blind coding, 2026-12-08
+
+- MS ruled seven reading conventions and the scope on 2026-12-08: one row, `kaijogin`, in `loss_mitigation_forms`, on eleven characteristics; *kotozutegin* out as a form; instances by loan.
+- The European sea-loan rows (`sea_loan`, `bottomry`, `respondentia`, `bodemerij_amsterdam`) are withheld from the coder, so that any agreement with them is not a copy. 24 predictions are written against them and scored at application.
+- Bundle `~/GitHub/_blind-kaijogin-2026-12-08` built at codebooks `64ae3d4`, without the vault, hand-redacted (28 note sentences and one fragment, four definitions, 8 logbook sections and 25 further passages), sources added: Matsutake 1989 (1)–(2), the eight Fukuoka images, Oka 2001, Oka 2021 chs 3–4 and 6 §§4–5.
+- Records: HistorEE_codebooks `records/*kaijogin*` (brief, addendum, budget, predictions, read-back, value tables, two manifests, bundle README, priors template, prompt); claude.ai Project doc `claude/kaijogin-operator-2026-12-08.md`.
+- Next: the coding chat, outside the Project, memory off, given only the bundle.
+
 ## Blind economy
 
 - `MC1` of the three sea-loan forms was already spent (2026-08-16); nothing newly spent on them.
