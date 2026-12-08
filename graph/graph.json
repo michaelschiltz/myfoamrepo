@@ -14,7 +14,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "A blind re-coding is only blind if the value sets are",
-      "value": 17,
+      "value": 18,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -959,7 +959,7 @@
       "type": "reference",
       "group": "reference",
       "label": "Blind re-coding workflow - operator, coder, application",
-      "value": 32,
+      "value": 33,
       "color": "#66a61e",
       "shape": "dot"
     },
@@ -1013,7 +1013,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Bottomry separates from the sea loan on recourse not on collateral",
-      "value": 14,
+      "value": 15,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -1742,7 +1742,7 @@
       "type": "reference",
       "group": "reference",
       "label": "Estado da India sweep and sea-loan sources 2026-12-06",
-      "value": 18,
+      "value": 19,
       "color": "#66a61e",
       "shape": "dot"
     },
@@ -2562,6 +2562,15 @@
       "group": "reference",
       "label": "Kadijski spisi - the kadi documents at Dubrovnik",
       "value": 17,
+      "color": "#66a61e",
+      "shape": "dot"
+    },
+    {
+      "id": "Kaijogin coding and application 2026-12-08",
+      "type": "reference",
+      "group": "reference",
+      "label": "Kaijogin coding and application 2026-12-08",
+      "value": 11,
       "color": "#66a61e",
       "shape": "dot"
     },
@@ -3524,7 +3533,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Pricing is orthogonal to mitigation mechanism not a stage of it",
-      "value": 29,
+      "value": 30,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -5576,7 +5585,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "The sea loan is a contingent claim not a loan",
-      "value": 24,
+      "value": 25,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -6305,7 +6314,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - HistorEE",
-      "value": 681,
+      "value": 682,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -6341,7 +6350,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - Japanese archives",
-      "value": 107,
+      "value": 108,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -6377,7 +6386,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - Risk-sharing vs risk-pricing",
-      "value": 241,
+      "value": 242,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -6440,7 +6449,7 @@
       "type": "database",
       "group": "database",
       "label": "loss_mitigation_forms",
-      "value": 70,
+      "value": 71,
       "color": "#a6761d",
       "shape": "database"
     },
@@ -15634,6 +15643,46 @@
     {
       "from": "Kadijski spisi - the kadi documents at Dubrovnik",
       "to": "The Ragusan chancery and notarial series"
+    },
+    {
+      "from": "Kaijogin coding and application 2026-12-08",
+      "to": "A blind re-coding is only blind if the value sets are"
+    },
+    {
+      "from": "Kaijogin coding and application 2026-12-08",
+      "to": "Blind re-coding workflow - operator, coder, application"
+    },
+    {
+      "from": "Kaijogin coding and application 2026-12-08",
+      "to": "Bottomry separates from the sea loan on recourse not on collateral"
+    },
+    {
+      "from": "Kaijogin coding and application 2026-12-08",
+      "to": "Estado da India sweep and sea-loan sources 2026-12-06"
+    },
+    {
+      "from": "Kaijogin coding and application 2026-12-08",
+      "to": "MOC - HistorEE"
+    },
+    {
+      "from": "Kaijogin coding and application 2026-12-08",
+      "to": "MOC - Japanese archives"
+    },
+    {
+      "from": "Kaijogin coding and application 2026-12-08",
+      "to": "MOC - Risk-sharing vs risk-pricing"
+    },
+    {
+      "from": "Kaijogin coding and application 2026-12-08",
+      "to": "Pricing is orthogonal to mitigation mechanism not a stage of it"
+    },
+    {
+      "from": "Kaijogin coding and application 2026-12-08",
+      "to": "The sea loan is a contingent claim not a loan"
+    },
+    {
+      "from": "Kaijogin coding and application 2026-12-08",
+      "to": "loss_mitigation_forms"
     },
     {
       "from": "Kamer van Assurantie en Averij - Amsterdam",

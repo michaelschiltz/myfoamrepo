@@ -286,6 +286,7 @@ digraph vault {
   "Juridictions consulaires - the merchant courts" [fillcolor="#66a61e", fontcolor=white, shape=ellipse];
   "KADOC - religious archives at Leuven" [fillcolor="#66a61e", fontcolor=white, shape=ellipse];
   "Kadijski spisi - the kadi documents at Dubrovnik" [fillcolor="#66a61e", fontcolor=white, shape=ellipse];
+  "Kaijogin coding and application 2026-12-08" [fillcolor="#66a61e", fontcolor=white, shape=ellipse];
   "Kamer van Assurantie en Averij - Amsterdam" [fillcolor="#66a61e", fontcolor=white, shape=ellipse];
   "Kansallisarkisto - Finland" [fillcolor="#66a61e", fontcolor=white, shape=ellipse];
   "Kelly 2026 on the mechanisms of historical persistence" [fillcolor="#7570b3", fontcolor=white, shape=ellipse];
@@ -3013,6 +3014,16 @@ digraph vault {
   "Kadijski spisi - the kadi documents at Dubrovnik" -> "The Dubrovnik Ottoman documents in three scripts";
   "Kadijski spisi - the kadi documents at Dubrovnik" -> "The Ottoman documents at Dubrovnik";
   "Kadijski spisi - the kadi documents at Dubrovnik" -> "The Ragusan chancery and notarial series";
+  "Kaijogin coding and application 2026-12-08" -> "A blind re-coding is only blind if the value sets are";
+  "Kaijogin coding and application 2026-12-08" -> "Blind re-coding workflow - operator, coder, application";
+  "Kaijogin coding and application 2026-12-08" -> "Bottomry separates from the sea loan on recourse not on collateral";
+  "Kaijogin coding and application 2026-12-08" -> "Estado da India sweep and sea-loan sources 2026-12-06";
+  "Kaijogin coding and application 2026-12-08" -> "MOC - HistorEE";
+  "Kaijogin coding and application 2026-12-08" -> "MOC - Japanese archives";
+  "Kaijogin coding and application 2026-12-08" -> "MOC - Risk-sharing vs risk-pricing";
+  "Kaijogin coding and application 2026-12-08" -> "Pricing is orthogonal to mitigation mechanism not a stage of it";
+  "Kaijogin coding and application 2026-12-08" -> "The sea loan is a contingent claim not a loan";
+  "Kaijogin coding and application 2026-12-08" -> "loss_mitigation_forms";
   "Kamer van Assurantie en Averij - Amsterdam" -> "Averijgrossen - the general average adjudications";
   "Kamer van Assurantie en Averij - Amsterdam" -> "MOC - European archives and digital collections";
   "Kamer van Assurantie en Averij - Amsterdam" -> "MOC - Risk-sharing vs risk-pricing";
