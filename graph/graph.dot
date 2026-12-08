@@ -287,6 +287,7 @@ digraph vault {
   "KADOC - religious archives at Leuven" [fillcolor="#66a61e", fontcolor=white, shape=ellipse];
   "Kadijski spisi - the kadi documents at Dubrovnik" [fillcolor="#66a61e", fontcolor=white, shape=ellipse];
   "Kaijogin coding and application 2026-12-08" [fillcolor="#66a61e", fontcolor=white, shape=ellipse];
+  "Kaijogin is one Nagasaki custom written in three formularies" [fillcolor="#e6ab02", fontcolor=white, shape=ellipse];
   "Kamer van Assurantie en Averij - Amsterdam" [fillcolor="#66a61e", fontcolor=white, shape=ellipse];
   "Kansallisarkisto - Finland" [fillcolor="#66a61e", fontcolor=white, shape=ellipse];
   "Kelly 2026 on the mechanisms of historical persistence" [fillcolor="#7570b3", fontcolor=white, shape=ellipse];
@@ -3024,6 +3025,15 @@ digraph vault {
   "Kaijogin coding and application 2026-12-08" -> "Pricing is orthogonal to mitigation mechanism not a stage of it";
   "Kaijogin coding and application 2026-12-08" -> "The sea loan is a contingent claim not a loan";
   "Kaijogin coding and application 2026-12-08" -> "loss_mitigation_forms";
+  "Kaijogin is one Nagasaki custom written in three formularies" -> "Bottomry and respondentia are one institution named twice in English";
+  "Kaijogin is one Nagasaki custom written in three formularies" -> "Estado da India sweep and sea-loan sources 2026-12-06";
+  "Kaijogin is one Nagasaki custom written in three formularies" -> "Homoplasy is the finding not the noise";
+  "Kaijogin is one Nagasaki custom written in three formularies" -> "Kaijogin coding and application 2026-12-08";
+  "Kaijogin is one Nagasaki custom written in three formularies" -> "MOC - HistorEE";
+  "Kaijogin is one Nagasaki custom written in three formularies" -> "MOC - Japanese archives";
+  "Kaijogin is one Nagasaki custom written in three formularies" -> "MOC - Risk-sharing vs risk-pricing";
+  "Kaijogin is one Nagasaki custom written in three formularies" -> "The sea loan is a contingent claim not a loan";
+  "Kaijogin is one Nagasaki custom written in three formularies" -> "loss_mitigation_forms";
   "Kamer van Assurantie en Averij - Amsterdam" -> "Averijgrossen - the general average adjudications";
   "Kamer van Assurantie en Averij - Amsterdam" -> "MOC - European archives and digital collections";
   "Kamer van Assurantie en Averij - Amsterdam" -> "MOC - Risk-sharing vs risk-pricing";

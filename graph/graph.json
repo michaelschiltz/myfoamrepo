@@ -1004,7 +1004,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Bottomry and respondentia are one institution named twice in English",
-      "value": 15,
+      "value": 16,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -1742,7 +1742,7 @@
       "type": "reference",
       "group": "reference",
       "label": "Estado da India sweep and sea-loan sources 2026-12-06",
-      "value": 19,
+      "value": 20,
       "color": "#66a61e",
       "shape": "dot"
     },
@@ -2255,7 +2255,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Homoplasy is the finding not the noise",
-      "value": 77,
+      "value": 78,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -2570,8 +2570,17 @@
       "type": "reference",
       "group": "reference",
       "label": "Kaijogin coding and application 2026-12-08",
-      "value": 11,
+      "value": 12,
       "color": "#66a61e",
+      "shape": "dot"
+    },
+    {
+      "id": "Kaijogin is one Nagasaki custom written in three formularies",
+      "type": "permanent",
+      "group": "seed",
+      "label": "Kaijogin is one Nagasaki custom written in three formularies",
+      "value": 10,
+      "color": "#e6ab02",
       "shape": "dot"
     },
     {
@@ -5585,7 +5594,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "The sea loan is a contingent claim not a loan",
-      "value": 25,
+      "value": 26,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -6314,7 +6323,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - HistorEE",
-      "value": 682,
+      "value": 683,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -6350,7 +6359,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - Japanese archives",
-      "value": 108,
+      "value": 109,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -6386,7 +6395,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - Risk-sharing vs risk-pricing",
-      "value": 242,
+      "value": 243,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -6449,7 +6458,7 @@
       "type": "database",
       "group": "database",
       "label": "loss_mitigation_forms",
-      "value": 71,
+      "value": 72,
       "color": "#a6761d",
       "shape": "database"
     },
@@ -15682,6 +15691,42 @@
     },
     {
       "from": "Kaijogin coding and application 2026-12-08",
+      "to": "loss_mitigation_forms"
+    },
+    {
+      "from": "Kaijogin is one Nagasaki custom written in three formularies",
+      "to": "Bottomry and respondentia are one institution named twice in English"
+    },
+    {
+      "from": "Kaijogin is one Nagasaki custom written in three formularies",
+      "to": "Estado da India sweep and sea-loan sources 2026-12-06"
+    },
+    {
+      "from": "Kaijogin is one Nagasaki custom written in three formularies",
+      "to": "Homoplasy is the finding not the noise"
+    },
+    {
+      "from": "Kaijogin is one Nagasaki custom written in three formularies",
+      "to": "Kaijogin coding and application 2026-12-08"
+    },
+    {
+      "from": "Kaijogin is one Nagasaki custom written in three formularies",
+      "to": "MOC - HistorEE"
+    },
+    {
+      "from": "Kaijogin is one Nagasaki custom written in three formularies",
+      "to": "MOC - Japanese archives"
+    },
+    {
+      "from": "Kaijogin is one Nagasaki custom written in three formularies",
+      "to": "MOC - Risk-sharing vs risk-pricing"
+    },
+    {
+      "from": "Kaijogin is one Nagasaki custom written in three formularies",
+      "to": "The sea loan is a contingent claim not a loan"
+    },
+    {
+      "from": "Kaijogin is one Nagasaki custom written in three formularies",
       "to": "loss_mitigation_forms"
     },
     {
