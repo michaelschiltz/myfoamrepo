@@ -30,6 +30,10 @@ Thematic hub for **why the coding instrument has the shape it has**: what the co
 - *Two forms differ on a cell; is that a finding?* Not yet: [[A difference between coded forms is a difference of evidence, vocabulary or form]].
 - *How do you know the coder wasn't steered?* See [[A blind re-coding is only blind if the value sets are]], [[Blind re-coding workflow - operator, coder, application]], [[Hold the rater fixed and vary the evidence]].
 
+## The literature, swept
+
+- [[Coding categories and their legitimation literature]]: the Undermind sweep of 2026-12-09, and what it does to each decision
+
 ## Well-formed characteristics
 
 - [[Typology and character coding literature]]: Watanabe, Sereno, Vogt, Haspelmath, Campbell and Fiske, Marx and Duşa, Elman, Spaulding
@@ -53,12 +57,13 @@ Thematic hub for **why the coding instrument has the shape it has**: what the co
 
 ## Where the literature lives in Zotero
 
-Collection `method — coding categories and their legitimation` (`6G6DKCA5`), created 2026-12-09:
+Collection `HistorEE — coding categories and their legitimation` (`6G6DKCA5`), created 2026-12-09:
 
 - `1 comparative concepts and concept formation`: Haspelmath and the debate around him, Sartori, Collier and Mahon, Gerring, Goertz, Collier et al., Elman
 - `2 the corporation as a bundle — definitions and their critics`: the *Anatomy*, Hansmann–Kraakman(–Squire), Harris, Gelderblom–de Jong–Jonker, Dari-Mattiacci et al., Taviani, Le Bris–Goetzmann–Pouget, Ruskola, Kuran, Zelin, Zhang–Morley
 - `3 function, generalisation and the dimensions of meaning`: Luhmann, Michaels
 - `4 classification, facets and their consequences`: Star, Bowker and Star
+- `5 coding comparative datasets — validity, missingness, documentation`: Seshat and its critics, the anti-director rights recoding, leximetrics, the Comparative Constitutions Project, typology method
 - `method — typology and character coding` (`PC5UWAAV`), moved under this collection unchanged: the character-coding literature of [[Typology and character coding literature]]
 
 ## Links

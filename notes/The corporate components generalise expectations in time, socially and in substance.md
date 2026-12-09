@@ -35,6 +35,10 @@ If the components generalise expectations socially, the social dimension of *dec
 
 An interpretation, not a coding rule. It is in neither the application nor `CHARACTER-CODING.md`, and nothing in the census depends on it. Whether it belongs in the Part 1 framing is a writing decision.
 
+## Addendum 2026-12-09: the sweep
+
+No published application of the three dimensions or of congruent generalisation to legal personality or the corporate form turned up. The nearest is a 2020 historical-organisational framework that grades factual generalisation through persons, roles, programmes and values, which gives the factual dimension an internal scale worth trying on `AP`. See [[Coding categories and their legitimation literature]].
+
 ## Links
 
 - [[The Anatomy five are descriptive categories of modern corporate law]]

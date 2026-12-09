@@ -139,6 +139,7 @@ digraph vault {
   "Chinese genealogies - Shanghai Library and FamilySearch" [fillcolor="#66a61e", fontcolor=white, shape=ellipse];
   "Chit funds and kuri - a living rotating association with no historical archive" [fillcolor="#66a61e", fontcolor=white, shape=ellipse];
   "Clark's institution-invariant law leaves heredity as the only carrier" [fillcolor="#e6ab02", fontcolor=white, shape=ellipse];
+  "Coding categories and their legitimation literature" [fillcolor="#66a61e", fontcolor=white, shape=ellipse];
   "Comanda capital was mixed with the agent's own unless the contract said otherwise" [fillcolor="#e6ab02", fontcolor=white, shape=ellipse];
   "Comanda coding collated with the editors' study 2026-11-01" [fillcolor="#66a61e", fontcolor=white, shape=ellipse];
   "Comanda names several contracts in the Catalan sources" [fillcolor="#e6ab02", fontcolor=white, shape=ellipse];
@@ -1783,6 +1784,16 @@ digraph vault {
   "Clark's institution-invariant law leaves heredity as the only carrier" -> "Regression was invented as a stationarity argument";
   "Clark's institution-invariant law leaves heredity as the only carrier" -> "Time-homogeneity not stationarity is what removes time";
   "Clark's institution-invariant law leaves heredity as the only carrier" -> "Under multiplicative dynamics the restoring force is an institutional achievement";
+  "Coding categories and their legitimation literature" -> "Blind re-coding workflow - operator, coder, application";
+  "Coding categories and their legitimation literature" -> "Components cut across facets and only components carry a comparison";
+  "Coding categories and their legitimation literature" -> "MOC - HistorEE";
+  "Coding categories and their legitimation literature" -> "MOC - The coding instrument and its rationale";
+  "Coding categories and their legitimation literature" -> "The Anatomy five are descriptive categories of modern corporate law";
+  "Coding categories and their legitimation literature" -> "The component sets are comparative concepts not descriptive categories";
+  "Coding categories and their legitimation literature" -> "The corporate components generalise expectations in time, socially and in substance";
+  "Coding categories and their legitimation literature" -> "Typology and character coding literature";
+  "Coding categories and their legitimation literature" -> "loss_mitigation_forms";
+  "Coding categories and their legitimation literature" -> "organizational_forms";
   "Comanda capital was mixed with the agent's own unless the contract said otherwise" -> "Hancock 2025 on trust in Barcelona and Mallorca contracts";
   "Comanda capital was mixed with the agent's own unless the contract said otherwise" -> "Latin law lets the agent mix commended capital and Hanafi law does not";
   "Comanda capital was mixed with the agent's own unless the contract said otherwise" -> "MOC - Entity-shielding and corporate forms";
@@ -3860,6 +3871,7 @@ digraph vault {
   "MOC - HistorEE" -> "Castilian merchant practice held investors' capital for at least a year";
   "MOC - HistorEE" -> "Causal inference removes time as an interval where equilibrium removed it as iteration";
   "MOC - HistorEE" -> "Clark's institution-invariant law leaves heredity as the only carrier";
+  "MOC - HistorEE" -> "Coding categories and their legitimation literature";
   "MOC - HistorEE" -> "Comanda coding collated with the editors' study 2026-11-01";
   "MOC - HistorEE" -> "Comanda primary pass coding and adjudication 2026-10-27";
   "MOC - HistorEE" -> "Comanda record eyeball check against the print 2026-11-20";
@@ -4609,6 +4621,7 @@ digraph vault {
   "MOC - The coding instrument and its rationale" -> "A difference between coded forms is a difference of evidence, vocabulary or form";
   "MOC - The coding instrument and its rationale" -> "A residual-bearer characteristic failed two blind tests for want of cases not for redundancy";
   "MOC - The coding instrument and its rationale" -> "Blind re-coding workflow - operator, coder, application";
+  "MOC - The coding instrument and its rationale" -> "Coding categories and their legitimation literature";
   "MOC - The coding instrument and its rationale" -> "Components cut across facets and only components carry a comparison";
   "MOC - The coding instrument and its rationale" -> "Count degrees of freedom not cells";
   "MOC - The coding instrument and its rationale" -> "Entity shielding and owner shielding protect different trajectories";
@@ -6737,6 +6750,7 @@ digraph vault {
   "The contingent asiento is a missing form in loss_mitigation_forms" -> "The determinate-contingent typology carries the richness";
   "The contingent asiento is a missing form in loss_mitigation_forms" -> "The sea loan is a contingent claim not a loan";
   "The contingent asiento is a missing form in loss_mitigation_forms" -> "loss_mitigation_forms";
+  "The corporate components generalise expectations in time, socially and in substance" -> "Coding categories and their legitimation literature";
   "The corporate components generalise expectations in time, socially and in substance" -> "Entity shielding and owner shielding protect different trajectories";
   "The corporate components generalise expectations in time, socially and in substance" -> "MOC - Entity-shielding and corporate forms";
   "The corporate components generalise expectations in time, socially and in substance" -> "MOC - HistorEE";

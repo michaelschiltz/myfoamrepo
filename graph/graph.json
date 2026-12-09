@@ -959,7 +959,7 @@
       "type": "reference",
       "group": "reference",
       "label": "Blind re-coding workflow - operator, coder, application",
-      "value": 34,
+      "value": 35,
       "color": "#66a61e",
       "shape": "dot"
     },
@@ -1243,6 +1243,15 @@
       "shape": "dot"
     },
     {
+      "id": "Coding categories and their legitimation literature",
+      "type": "reference",
+      "group": "reference",
+      "label": "Coding categories and their legitimation literature",
+      "value": 18,
+      "color": "#66a61e",
+      "shape": "dot"
+    },
+    {
       "id": "Comanda capital was mixed with the agent's own unless the contract said otherwise",
       "type": "permanent",
       "group": "seed",
@@ -1310,7 +1319,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Components cut across facets and only components carry a comparison",
-      "value": 22,
+      "value": 24,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -4622,7 +4631,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "The Anatomy five are descriptive categories of modern corporate law",
-      "value": 23,
+      "value": 25,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -5144,7 +5153,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "The component sets are comparative concepts not descriptive categories",
-      "value": 24,
+      "value": 26,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -5162,7 +5171,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "The corporate components generalise expectations in time, socially and in substance",
-      "value": 21,
+      "value": 24,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -5972,7 +5981,7 @@
       "type": "reference",
       "group": "reference",
       "label": "Typology and character coding literature",
-      "value": 35,
+      "value": 36,
       "color": "#66a61e",
       "shape": "dot"
     },
@@ -6368,7 +6377,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - HistorEE",
-      "value": 695,
+      "value": 697,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -6485,7 +6494,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - The coding instrument and its rationale",
-      "value": 39,
+      "value": 41,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -6503,7 +6512,7 @@
       "type": "database",
       "group": "database",
       "label": "organizational_forms",
-      "value": 54,
+      "value": 55,
       "color": "#a6761d",
       "shape": "database"
     },
@@ -6512,7 +6521,7 @@
       "type": "database",
       "group": "database",
       "label": "loss_mitigation_forms",
-      "value": 72,
+      "value": 73,
       "color": "#a6761d",
       "shape": "database"
     },
@@ -10754,6 +10763,46 @@
     {
       "from": "Clark's institution-invariant law leaves heredity as the only carrier",
       "to": "Under multiplicative dynamics the restoring force is an institutional achievement"
+    },
+    {
+      "from": "Coding categories and their legitimation literature",
+      "to": "Blind re-coding workflow - operator, coder, application"
+    },
+    {
+      "from": "Coding categories and their legitimation literature",
+      "to": "Components cut across facets and only components carry a comparison"
+    },
+    {
+      "from": "Coding categories and their legitimation literature",
+      "to": "MOC - HistorEE"
+    },
+    {
+      "from": "Coding categories and their legitimation literature",
+      "to": "MOC - The coding instrument and its rationale"
+    },
+    {
+      "from": "Coding categories and their legitimation literature",
+      "to": "The Anatomy five are descriptive categories of modern corporate law"
+    },
+    {
+      "from": "Coding categories and their legitimation literature",
+      "to": "The component sets are comparative concepts not descriptive categories"
+    },
+    {
+      "from": "Coding categories and their legitimation literature",
+      "to": "The corporate components generalise expectations in time, socially and in substance"
+    },
+    {
+      "from": "Coding categories and their legitimation literature",
+      "to": "Typology and character coding literature"
+    },
+    {
+      "from": "Coding categories and their legitimation literature",
+      "to": "loss_mitigation_forms"
+    },
+    {
+      "from": "Coding categories and their legitimation literature",
+      "to": "organizational_forms"
     },
     {
       "from": "Comanda capital was mixed with the agent's own unless the contract said otherwise",
@@ -19065,6 +19114,10 @@
     },
     {
       "from": "MOC - HistorEE",
+      "to": "Coding categories and their legitimation literature"
+    },
+    {
+      "from": "MOC - HistorEE",
       "to": "Comanda coding collated with the editors' study 2026-11-01"
     },
     {
@@ -22058,6 +22111,10 @@
     {
       "from": "MOC - The coding instrument and its rationale",
       "to": "Blind re-coding workflow - operator, coder, application"
+    },
+    {
+      "from": "MOC - The coding instrument and its rationale",
+      "to": "Coding categories and their legitimation literature"
     },
     {
       "from": "MOC - The coding instrument and its rationale",
@@ -30570,6 +30627,10 @@
     {
       "from": "The contingent asiento is a missing form in loss_mitigation_forms",
       "to": "loss_mitigation_forms"
+    },
+    {
+      "from": "The corporate components generalise expectations in time, socially and in substance",
+      "to": "Coding categories and their legitimation literature"
     },
     {
       "from": "The corporate components generalise expectations in time, socially and in substance",

@@ -447,3 +447,4 @@ Project hub for the book. Atomic notes hang off both this project MOC and a them
 - [[The component sets are comparative concepts not descriptive categories]]
 - [[The Anatomy five are descriptive categories of modern corporate law]]
 - [[The corporate components generalise expectations in time, socially and in substance]]
+- [[Coding categories and their legitimation literature]]
