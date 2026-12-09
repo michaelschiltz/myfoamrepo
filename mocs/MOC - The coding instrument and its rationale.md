@@ -52,7 +52,7 @@ Thematic hub for **why the coding instrument has the shape it has**: what the co
 
 - `vocabularies/organizational_form_characteristic.csv`: columns `facet`, `component`, `work_package`, `applicability_on`, `dependence_group`, `locator`
 - `CHARACTER-CODING.md`: the five tests for a characteristic and the declared component sets
-- `logbook/1. database architecture.md`: 2026-07-29 (design), 2026-08-03 (ii) (two component sets), 2026-08-29 (WP2 declared a comparative concept), 2026-10-11 (`CI5`)
+- `logbook/1. database architecture.md`: 2026-07-29 (design), 2026-08-03 (ii) (two component sets), 2026-08-29 (WP2 declared a comparative concept), 2026-10-11 (`CI5`), 2026-12-09 (design ratified, facet rule, governance gap, WP1 declaration proposed)
 - `ONBOARDING.md`: methodological discipline expected of a coder
 
 ## Where the literature lives in Zotero
