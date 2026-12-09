@@ -5,7 +5,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "A blind is a property of the channel not of the dataset",
-      "value": 24,
+      "value": 25,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -1247,7 +1247,7 @@
       "type": "reference",
       "group": "reference",
       "label": "Coding categories and their legitimation literature",
-      "value": 18,
+      "value": 19,
       "color": "#66a61e",
       "shape": "dot"
     },
@@ -10763,6 +10763,10 @@
     {
       "from": "Clark's institution-invariant law leaves heredity as the only carrier",
       "to": "Under multiplicative dynamics the restoring force is an institutional achievement"
+    },
+    {
+      "from": "Coding categories and their legitimation literature",
+      "to": "A blind is a property of the channel not of the dataset"
     },
     {
       "from": "Coding categories and their legitimation literature",

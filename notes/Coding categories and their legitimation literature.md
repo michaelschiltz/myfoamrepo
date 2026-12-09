@@ -11,6 +11,8 @@ status: seed
 
 # Coding categories and their legitimation literature
 
+**Read since the sweep (2026-12-09):** Beheim et al. 2021, Whitehouse et al. 2023, Spamann 2010 (467–470) and Đoàn & Đoàn 2023 (in full). Each is now cited in codebooks `CHARACTER-CODING.md` (logbook 1, 2026-12-09 (ii)).
+
 Reference note for the Undermind sweep of 2026-12-09: four deep searches in the workspace *HistorEE — coding categories and their legitimation* (`836236e4-09c6-4df1-b9af-71894423109e`), filed to the Zotero collection `HistorEE — coding categories and their legitimation` (`6G6DKCA5`) under the tag `coding-categories-sweep-2026-12-09`. What follows is what the literature does to our decisions, read from the sweep reports and abstracts. **Nothing below has yet been read in full**; treat each attribution as a lead to check.
 
 ## 1. The comparative-concept defence holds, but not in its strong form
@@ -37,7 +39,7 @@ The two soft points:
 ## 4. Comparable datasets vindicate the missingness discipline and the blind audits
 
 - **Missing is not absent, and treating it so reversed a result.** In a Seshat analysis, 61% of the moralizing-god observations were unknown and were treated as absences. The reanalysis reversed the finding and the original article was retracted (Beheim et al. 2021; the "retake", Whitehouse et al. 2022). Later work on Seshat's writing variables shows the same recoding can blur an association rather than create one. **This is the strongest external warrant for the `0`/`.NA`/`.NR` split**, and it should be cited where the split is defended.
-- **Recoding the legal evidence changes conclusions.** Spamann (2010) corrected the anti-director rights index for 33 of 46 countries; corrected and original scores correlate at 0.53, and several headline results fail. That warrants the blind re-coding procedure ([[Blind re-coding workflow - operator, coder, application]]).
+- **Recoding the legal evidence changes conclusions.** Spamann (2010) corrected the anti-director rights index for 33 of 46 countries; corrected and original scores correlate at 0.53, and three headline claims fail. **Corrected 2026-12-09, after reading (467–470):** his correction was a *documented re-collection* from primary materials with local lawyers, not a blind one. It warrants per-cell documentation and audit by recoding, not blinding as such; blinding rests on its own arguments ([[Blind re-coding workflow - operator, coder, application]], [[A blind is a property of the channel not of the dataset]]).
 - **Weighting and dependence have worked precedents.** The CBR Labour Regulation Index averages within domains to stop unequal indicator counts from weighting a domain silently. That is the same point as a declared component weighting ([[Components cut across facets and only components carry a comparison]]). A 2025 curation of linguistic feature datasets separates logical from statistical dependence and conditions subordinate features on applicability, which is our `applicability_on` and `dependence_group`.
 - **Typology method.** Bailey (1973) on monothetic and polythetic types; Collier, LaPorte and Seawright on descriptive typologies; and Fauquet (1939) on classifying co-operative institutions, a direct and early precedent for the cooperative census.
 
