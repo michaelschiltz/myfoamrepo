@@ -2597,7 +2597,7 @@
       "type": "reference",
       "group": "reference",
       "label": "Kaijogin coding and application 2026-12-08",
-      "value": 12,
+      "value": 13,
       "color": "#66a61e",
       "shape": "dot"
     },
@@ -2606,7 +2606,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Kaijogin is one Nagasaki custom written in three formularies",
-      "value": 10,
+      "value": 11,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -2660,7 +2660,7 @@
       "type": "reference",
       "group": "reference",
       "label": "Kuzushiji OCR - the NDL and CODH stack",
-      "value": 23,
+      "value": 26,
       "color": "#66a61e",
       "shape": "dot"
     },
@@ -3011,7 +3011,7 @@
       "type": "reference",
       "group": "reference",
       "label": "NDL transmission service for individuals - the residency wall",
-      "value": 11,
+      "value": 13,
       "color": "#66a61e",
       "shape": "dot"
     },
@@ -4042,6 +4042,15 @@
       "shape": "dot"
     },
     {
+      "id": "Shimai deeds - OCR pilot and print check 2026-12-09",
+      "type": "reference",
+      "group": "reference",
+      "label": "Shimai deeds - OCR pilot and print check 2026-12-09",
+      "value": 14,
+      "color": "#66a61e",
+      "shape": "dot"
+    },
+    {
       "id": "Shirka and shutafut coding and application 2026-12-04",
       "type": "reference",
       "group": "reference",
@@ -4883,7 +4892,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "The OCR text layer evidences a clause's presence, not its absence",
-      "value": 14,
+      "value": 15,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -5981,7 +5990,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Two blind model transcribers agree where both are wrong - agreement is not a reference",
-      "value": 14,
+      "value": 15,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -6305,7 +6314,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - Digitisation and text recognition",
-      "value": 57,
+      "value": 58,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -6386,7 +6395,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - HistorEE",
-      "value": 697,
+      "value": 698,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -6422,7 +6431,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - Japanese archives",
-      "value": 109,
+      "value": 110,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -6530,7 +6539,7 @@
       "type": "database",
       "group": "database",
       "label": "loss_mitigation_forms",
-      "value": 74,
+      "value": 75,
       "color": "#a6761d",
       "shape": "database"
     },
@@ -16063,6 +16072,10 @@
     },
     {
       "from": "Kuzushiji OCR - the NDL and CODH stack",
+      "to": "Shimai deeds - OCR pilot and print check 2026-12-09"
+    },
+    {
+      "from": "Kuzushiji OCR - the NDL and CODH stack",
       "to": "Transkribus - managed HTR platform"
     },
     {
@@ -22926,6 +22939,10 @@
       "to": "Osmanli Arsivi - Istanbul"
     },
     {
+      "from": "NDL transmission service for individuals - the residency wall",
+      "to": "Shimai deeds - OCR pilot and print check 2026-12-09"
+    },
+    {
       "from": "NIJL Archives - the Shiryokan village and merchant fonds",
       "to": "Echigo - the NIJL fonds behind the census's Echigo rows"
     },
@@ -26563,6 +26580,46 @@
     },
     {
       "from": "Shiho kenkyu 1928 - who answers for a ko and how it was defrauded",
+      "to": "loss_mitigation_forms"
+    },
+    {
+      "from": "Shimai deeds - OCR pilot and print check 2026-12-09",
+      "to": "Kaijogin coding and application 2026-12-08"
+    },
+    {
+      "from": "Shimai deeds - OCR pilot and print check 2026-12-09",
+      "to": "Kaijogin is one Nagasaki custom written in three formularies"
+    },
+    {
+      "from": "Shimai deeds - OCR pilot and print check 2026-12-09",
+      "to": "Kuzushiji OCR - the NDL and CODH stack"
+    },
+    {
+      "from": "Shimai deeds - OCR pilot and print check 2026-12-09",
+      "to": "MOC - Digitisation and text recognition"
+    },
+    {
+      "from": "Shimai deeds - OCR pilot and print check 2026-12-09",
+      "to": "MOC - HistorEE"
+    },
+    {
+      "from": "Shimai deeds - OCR pilot and print check 2026-12-09",
+      "to": "MOC - Japanese archives"
+    },
+    {
+      "from": "Shimai deeds - OCR pilot and print check 2026-12-09",
+      "to": "NDL transmission service for individuals - the residency wall"
+    },
+    {
+      "from": "Shimai deeds - OCR pilot and print check 2026-12-09",
+      "to": "The OCR text layer evidences a clause's presence, not its absence"
+    },
+    {
+      "from": "Shimai deeds - OCR pilot and print check 2026-12-09",
+      "to": "Two blind model transcribers agree where both are wrong - agreement is not a reference"
+    },
+    {
+      "from": "Shimai deeds - OCR pilot and print check 2026-12-09",
       "to": "loss_mitigation_forms"
     },
     {

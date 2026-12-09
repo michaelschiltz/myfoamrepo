@@ -24,6 +24,10 @@ status: seed
 - **Reading for the Japanese rows cannot be delegated abroad** without library purchase, interlibrary loan or travel.
 - **This is a staffing fact, not an archival one**, and it belongs in Decision_log A1–A2 (where the Japanese posts sit) as much as in A7 (travel).
 
+## Used
+
+- **2026-12-09.** The PI's account read Matsutake's 『投銀（なげがね）（冒険貸借）と海事金融』 (1989; pid 12067585) on screen. The book prints three Shimai deeds the `kaijogin` pass had read only on museum images, and a coder outside Japan could not have checked them. On screen only; no download. See [[Shimai deeds - OCR pilot and print check 2026-12-09]].
+
 ## Links
 
 - [[MOC - Japanese archives]]

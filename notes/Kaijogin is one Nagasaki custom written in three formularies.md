@@ -42,7 +42,7 @@ status: seed
 
 ## Where the Japanese deeds point inward
 
-- **Most Japanese deeds finance red-seal and Chinese voyages,** not Macao galliots: 十五官's ship (1614, the earliest dated deed), 西類子's ship, 小濱民部's 御朱印船 to Siam, 平野藤次郎's ship to Cochinchina. Three of the sixteen loans involve Macao.
+- **Most Japanese deeds finance red-seal and Chinese voyages,** not Macao galliots: 十五官's ship (1614, the earliest dated deed), 西類子's ship, 小濱民部's 御朱印船 to Siam, 橋本十左衛門's ship to Cambodia (1631; かほちや, read in Matsutake 1989c, 33, on 2026-12-09), 平野藤次郎's ship to Cochinchina. Three of the sixteen loans involve Macao.
 - **The organisation has no Portuguese counterpart in the corpus.**
   - Intermediaries borrow from the Shimai and lend on, owing «as collected», so the lender carries the onward borrower's default as well as the sea.
   - Several lenders can share one bond.

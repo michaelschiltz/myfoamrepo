@@ -22,9 +22,9 @@ Developer evaluation reports **average ~92% character accuracy** on the full mod
 
 - Runs **entirely locally, no cloud, no GPU required**.
 - Desktop app for Windows, macOS and Linux; also a web app; also a CLI.
-- Output as TXT (line-by-line), JSON and XML (**including layout coordinates and per-character recognition confidence**), and PDF with a transcript overlay.
+- Output as TXT (line-by-line), JSON and XML (**including layout coordinates and recognition confidence**), and PDF with a transcript overlay. *(Corrected 2026-12-09: the desktop app v1.4.3 writes one confidence per text line, not per character. The app also offers TEI, and for one image of six it wrote it.)*
 - **Retrainable on your own data**, with published instructions for calibrating both layout and character recognition.
-- Interface is Japanese-only. Not a constraint for you.
+- Interface in Japanese, with an English switch (v1.4.3, seen 2026-12-09).
 
 The confidence scores in the JSON/XML output are the underused feature: they let you route low-confidence lines to human review programmatically instead of proofreading everything. For a corpus-scale project that is the difference between feasible and not.
 
@@ -47,7 +47,7 @@ The gap is informative rather than contradictory — it is what you would expect
 
 ## Alternatives
 
-**CODH AI Kuzushiji OCR / Miwo みを** — ROIS-DS Center for Open Data in the Humanities. Free, web platform plus mobile app. Earliest and best known. Strong on *kuzushiji kana* and printed books; **accuracy drops significantly on kanji-heavy *komonjo***, which is most of what matters here. No bulk processing without special arrangement.
+**CODH AI Kuzushiji OCR / Miwo みを** — ROIS-DS Center for Open Data in the Humanities. Free. Miwo is a phone app that sends each photograph to CODH's server for recognition; its text comes out by copy and paste, and there is no public API (checked 2026-12-09). Trained on Edo-period printed books, and weaker on manuscripts by its own account. CODH's web route is the KuroNet service in the IIIF Curation Viewer, for IIIF images only, with registration. Earliest and best known. Strong on *kuzushiji kana* and printed books; **accuracy drops significantly on kanji-heavy *komonjo***, which is most of what matters here. No bulk processing without special arrangement.
 
 **Komonjo Camera 古文書カメラ** (Toppan) — has a dedicated *komonjo* mode and handles kanji-heavy manuscript material better than Miwo. But: **mobile app only, general availability limited to Japan, free tier capped at 30 pages/day**, no bulk processing. A lookup tool for a hard passage, not a pipeline.
 
@@ -60,6 +60,7 @@ The gap is informative rather than contradictory — it is what you would expect
 ## To verify
 
 - ~~Whether ver. 3 remains current or a ver. 4 has appeared since Feb 2024.~~ **Answered 2026-09-11:** the NDL used **ver. 3** to add full text for about 75,000 *kotenseki* to its Digital Collections on 1 September 2026. See [[National Diet Library - Digital Collections and the kotenseki OCR layer]].
+- **Tested 2026-12-09 on *komonjo*, not ledgers.** Six Shimai loan deeds (1623–1633) from the Fukuoka City Museum's web images, 311–1414 px wide. Usable drafts, never a witness. Dates right in all six. One whole line lost, lines duplicated where boxes overlapped, and a false line 「一、、、…〇〇」 in every output. The warning above held exactly: 壱わり増 read as 壱貫増 (10% made 50%), 嶋井 as 酒井. So did its converse: the hand corrector overrode right OCR readings three times. See [[Shimai deeds - OCR pilot and print check 2026-12-09]].
 - Practical performance on **account books and ledgers specifically** — tabular and columnar financial layouts are a layout-analysis problem, not a character-recognition problem, and every accuracy figure above is for running text. **This is the real unknown for this project and worth testing on a sample before committing.**
 
 ## Links

@@ -450,6 +450,7 @@ digraph vault {
   "Shielding raises the variance an entity can carry" [fillcolor="#e6ab02", fontcolor=white, shape=ellipse];
   "Shiga University - the Omi merchant archives" [fillcolor="#66a61e", fontcolor=white, shape=ellipse];
   "Shiho kenkyu 1928 - who answers for a ko and how it was defrauded" [fillcolor="#66a61e", fontcolor=white, shape=ellipse];
+  "Shimai deeds - OCR pilot and print check 2026-12-09" [fillcolor="#66a61e", fontcolor=white, shape=ellipse];
   "Shirka and shutafut coding and application 2026-12-04" [fillcolor="#66a61e", fontcolor=white, shape=ellipse];
   "Shiryo Net and the disaster survival rule" [fillcolor="#66a61e", fontcolor=white, shape=ellipse];
   "Silk Road documents - one site's archive in twelve institutions" [fillcolor="#66a61e", fontcolor=white, shape=ellipse];
@@ -3107,6 +3108,7 @@ digraph vault {
   "Kuzushiji OCR - the NDL and CODH stack" -> "MOC - Digitisation and text recognition";
   "Kuzushiji OCR - the NDL and CODH stack" -> "National Diet Library - Digital Collections and the kotenseki OCR layer";
   "Kuzushiji OCR - the NDL and CODH stack" -> "Open-source HTR stack - eScriptorium Kraken Loghi";
+  "Kuzushiji OCR - the NDL and CODH stack" -> "Shimai deeds - OCR pilot and print check 2026-12-09";
   "Kuzushiji OCR - the NDL and CODH stack" -> "Transkribus - managed HTR platform";
   "Kye is not a ROSCA and the equation is an artefact of comparison with mujin" -> "Divergent arbitrary particulars are the independence diagnostic";
   "Kye is not a ROSCA and the equation is an artefact of comparison with mujin" -> "Galton's problem";
@@ -4823,6 +4825,7 @@ digraph vault {
   "NDL transmission service for individuals - the residency wall" -> "MOC - Japanese archives";
   "NDL transmission service for individuals - the residency wall" -> "National Diet Library - Digital Collections and the kotenseki OCR layer";
   "NDL transmission service for individuals - the residency wall" -> "Osmanli Arsivi - Istanbul";
+  "NDL transmission service for individuals - the residency wall" -> "Shimai deeds - OCR pilot and print check 2026-12-09";
   "NIJL Archives - the Shiryokan village and merchant fonds" -> "Echigo - the NIJL fonds behind the census's Echigo rows";
   "NIJL Archives - the Shiryokan village and merchant fonds" -> "Genchi hozon - keeping documents where they are";
   "NIJL Archives - the Shiryokan village and merchant fonds" -> "Japanese archives - custody follows the house";
@@ -5733,6 +5736,16 @@ digraph vault {
   "Shiho kenkyu 1928 - who answers for a ko and how it was defrauded" -> "The bidding ko transfers from the liquidity-constrained to the liquid";
   "Shiho kenkyu 1928 - who answers for a ko and how it was defrauded" -> "Yui 1934 - the law of ko and who bears a member's default";
   "Shiho kenkyu 1928 - who answers for a ko and how it was defrauded" -> "loss_mitigation_forms";
+  "Shimai deeds - OCR pilot and print check 2026-12-09" -> "Kaijogin coding and application 2026-12-08";
+  "Shimai deeds - OCR pilot and print check 2026-12-09" -> "Kaijogin is one Nagasaki custom written in three formularies";
+  "Shimai deeds - OCR pilot and print check 2026-12-09" -> "Kuzushiji OCR - the NDL and CODH stack";
+  "Shimai deeds - OCR pilot and print check 2026-12-09" -> "MOC - Digitisation and text recognition";
+  "Shimai deeds - OCR pilot and print check 2026-12-09" -> "MOC - HistorEE";
+  "Shimai deeds - OCR pilot and print check 2026-12-09" -> "MOC - Japanese archives";
+  "Shimai deeds - OCR pilot and print check 2026-12-09" -> "NDL transmission service for individuals - the residency wall";
+  "Shimai deeds - OCR pilot and print check 2026-12-09" -> "The OCR text layer evidences a clause's presence, not its absence";
+  "Shimai deeds - OCR pilot and print check 2026-12-09" -> "Two blind model transcribers agree where both are wrong - agreement is not a reference";
+  "Shimai deeds - OCR pilot and print check 2026-12-09" -> "loss_mitigation_forms";
   "Shirka and shutafut coding and application 2026-12-04" -> "Al-Sarakhsi's like one person is a unity of the partners not a legal person";
   "Shirka and shutafut coding and application 2026-12-04" -> "Blind re-coding workflow - operator, coder, application";
   "Shirka and shutafut coding and application 2026-12-04" -> "Castilian compania coding and application 2026-12-01";
