@@ -139,6 +139,7 @@ digraph vault {
   "Chinese genealogies - Shanghai Library and FamilySearch" [fillcolor="#66a61e", fontcolor=white, shape=ellipse];
   "Chit funds and kuri - a living rotating association with no historical archive" [fillcolor="#66a61e", fontcolor=white, shape=ellipse];
   "Clark's institution-invariant law leaves heredity as the only carrier" [fillcolor="#e6ab02", fontcolor=white, shape=ellipse];
+  "Classifying cooperatives by function sorts activities not institutions" [fillcolor="#66a61e", fontcolor=white, shape=ellipse];
   "Coding categories and their legitimation literature" [fillcolor="#66a61e", fontcolor=white, shape=ellipse];
   "Comanda capital was mixed with the agent's own unless the contract said otherwise" [fillcolor="#e6ab02", fontcolor=white, shape=ellipse];
   "Comanda coding collated with the editors' study 2026-11-01" [fillcolor="#66a61e", fontcolor=white, shape=ellipse];
@@ -1784,8 +1785,18 @@ digraph vault {
   "Clark's institution-invariant law leaves heredity as the only carrier" -> "Regression was invented as a stationarity argument";
   "Clark's institution-invariant law leaves heredity as the only carrier" -> "Time-homogeneity not stationarity is what removes time";
   "Clark's institution-invariant law leaves heredity as the only carrier" -> "Under multiplicative dynamics the restoring force is an institutional achievement";
+  "Classifying cooperatives by function sorts activities not institutions" -> "Coding categories and their legitimation literature";
+  "Classifying cooperatives by function sorts activities not institutions" -> "Components cut across facets and only components carry a comparison";
+  "Classifying cooperatives by function sorts activities not institutions" -> "Count degrees of freedom not cells";
+  "Classifying cooperatives by function sorts activities not institutions" -> "Kye is not a ROSCA and the equation is an artefact of comparison with mujin";
+  "Classifying cooperatives by function sorts activities not institutions" -> "MOC - The coding instrument and its rationale";
+  "Classifying cooperatives by function sorts activities not institutions" -> "The component sets are comparative concepts not descriptive categories";
+  "Classifying cooperatives by function sorts activities not institutions" -> "Typology and character coding literature";
+  "Classifying cooperatives by function sorts activities not institutions" -> "loss_mitigation_forms";
+  "Classifying cooperatives by function sorts activities not institutions" -> "organizational_forms";
   "Coding categories and their legitimation literature" -> "A blind is a property of the channel not of the dataset";
   "Coding categories and their legitimation literature" -> "Blind re-coding workflow - operator, coder, application";
+  "Coding categories and their legitimation literature" -> "Classifying cooperatives by function sorts activities not institutions";
   "Coding categories and their legitimation literature" -> "Components cut across facets and only components carry a comparison";
   "Coding categories and their legitimation literature" -> "MOC - HistorEE";
   "Coding categories and their legitimation literature" -> "MOC - The coding instrument and its rationale";
@@ -4622,6 +4633,7 @@ digraph vault {
   "MOC - The coding instrument and its rationale" -> "A difference between coded forms is a difference of evidence, vocabulary or form";
   "MOC - The coding instrument and its rationale" -> "A residual-bearer characteristic failed two blind tests for want of cases not for redundancy";
   "MOC - The coding instrument and its rationale" -> "Blind re-coding workflow - operator, coder, application";
+  "MOC - The coding instrument and its rationale" -> "Classifying cooperatives by function sorts activities not institutions";
   "MOC - The coding instrument and its rationale" -> "Coding categories and their legitimation literature";
   "MOC - The coding instrument and its rationale" -> "Components cut across facets and only components carry a comparison";
   "MOC - The coding instrument and its rationale" -> "Count degrees of freedom not cells";

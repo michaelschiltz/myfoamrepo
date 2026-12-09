@@ -27,12 +27,14 @@ Thematic hub for **why the coding instrument has the shape it has**: what the co
 - *Where did limited liability go?* To WP1, as owner shielding: [[Entity shielding and owner shielding protect different trajectories]], [[Harris 2020 on the late plurality of limited liability]].
 - *Haven't you just added characteristics until forms separate?* See [[Count degrees of freedom not cells]], [[Typology and character coding literature]], [[A claim set chosen after the coding reports the analyst]].
 - *Why a matrix and not a score or a radar?* See [[The morphological matrix is dictated by the shape of the feature space]].
+- *Why code characteristics and not assign each form a type? And why not classify cooperatives by milieu, as the ILO's statisticians did?* See [[Classifying cooperatives by function sorts activities not institutions]].
 - *Two forms differ on a cell; is that a finding?* Not yet: [[A difference between coded forms is a difference of evidence, vocabulary or form]].
 - *How do you know the coder wasn't steered?* See [[A blind re-coding is only blind if the value sets are]], [[Blind re-coding workflow - operator, coder, application]], [[Hold the rater fixed and vary the evidence]].
 
 ## The literature, swept
 
 - [[Coding categories and their legitimation literature]]: the Undermind sweep of 2026-12-09, and what it does to each decision
+- [[Classifying cooperatives by function sorts activities not institutions]]: Fauquet (1939) on the ILO's cooperative statistics, hybrids, conventions and milieu
 
 ## Well-formed characteristics
 
@@ -52,7 +54,7 @@ Thematic hub for **why the coding instrument has the shape it has**: what the co
 
 - `vocabularies/organizational_form_characteristic.csv`: columns `facet`, `component`, `work_package`, `applicability_on`, `dependence_group`, `locator`
 - `CHARACTER-CODING.md`: the five tests for a characteristic and the declared component sets
-- `logbook/1. database architecture.md`: 2026-07-29 (design), 2026-08-03 (ii) (two component sets), 2026-08-29 (WP2 declared a comparative concept), 2026-10-11 (`CI5`), 2026-12-09 (i) design ratified, facet rule, governance gap, WP1 declaration proposed; (ii) the literature-backed passages; (iii) four gaps flagged; (iv) the four gaps ruled: `.NV`, Krippendorff's alpha, the distance rule (`CHARACTER-CODING.md` rule 5), the tradition's term
+- `logbook/1. database architecture.md`: 2026-07-29 (design), 2026-08-03 (ii) (two component sets), 2026-08-29 (WP2 declared a comparative concept), 2026-10-11 (`CI5`), 2026-12-09 (i) design ratified, facet rule, governance gap, WP1 declaration proposed; (ii) the literature-backed passages; (iii) four gaps flagged; (iv) the four gaps ruled: `.NV`, Krippendorff's alpha, the distance rule (`CHARACTER-CODING.md` rule 5), the tradition's term; (v) and (vi) the `.NV` passes adjudicated; (vii) Fauquet (1939) and the milieu question
 - `ONBOARDING.md`: methodological discipline expected of a coder
 
 ## Where the literature lives in Zotero

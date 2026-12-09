@@ -1243,11 +1243,20 @@
       "shape": "dot"
     },
     {
+      "id": "Classifying cooperatives by function sorts activities not institutions",
+      "type": "reference",
+      "group": "reference",
+      "label": "Classifying cooperatives by function sorts activities not institutions",
+      "value": 14,
+      "color": "#66a61e",
+      "shape": "dot"
+    },
+    {
       "id": "Coding categories and their legitimation literature",
       "type": "reference",
       "group": "reference",
       "label": "Coding categories and their legitimation literature",
-      "value": 19,
+      "value": 22,
       "color": "#66a61e",
       "shape": "dot"
     },
@@ -1319,7 +1328,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Components cut across facets and only components carry a comparison",
-      "value": 24,
+      "value": 25,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -1364,7 +1373,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Count degrees of freedom not cells",
-      "value": 71,
+      "value": 72,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -2660,7 +2669,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Kye is not a ROSCA and the equation is an artefact of comparison with mujin",
-      "value": 27,
+      "value": 28,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -5153,7 +5162,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "The component sets are comparative concepts not descriptive categories",
-      "value": 26,
+      "value": 27,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -5981,7 +5990,7 @@
       "type": "reference",
       "group": "reference",
       "label": "Typology and character coding literature",
-      "value": 36,
+      "value": 37,
       "color": "#66a61e",
       "shape": "dot"
     },
@@ -6494,7 +6503,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - The coding instrument and its rationale",
-      "value": 41,
+      "value": 44,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -6512,7 +6521,7 @@
       "type": "database",
       "group": "database",
       "label": "organizational_forms",
-      "value": 55,
+      "value": 56,
       "color": "#a6761d",
       "shape": "database"
     },
@@ -6521,7 +6530,7 @@
       "type": "database",
       "group": "database",
       "label": "loss_mitigation_forms",
-      "value": 73,
+      "value": 74,
       "color": "#a6761d",
       "shape": "database"
     },
@@ -10765,12 +10774,52 @@
       "to": "Under multiplicative dynamics the restoring force is an institutional achievement"
     },
     {
+      "from": "Classifying cooperatives by function sorts activities not institutions",
+      "to": "Coding categories and their legitimation literature"
+    },
+    {
+      "from": "Classifying cooperatives by function sorts activities not institutions",
+      "to": "Components cut across facets and only components carry a comparison"
+    },
+    {
+      "from": "Classifying cooperatives by function sorts activities not institutions",
+      "to": "Count degrees of freedom not cells"
+    },
+    {
+      "from": "Classifying cooperatives by function sorts activities not institutions",
+      "to": "Kye is not a ROSCA and the equation is an artefact of comparison with mujin"
+    },
+    {
+      "from": "Classifying cooperatives by function sorts activities not institutions",
+      "to": "MOC - The coding instrument and its rationale"
+    },
+    {
+      "from": "Classifying cooperatives by function sorts activities not institutions",
+      "to": "The component sets are comparative concepts not descriptive categories"
+    },
+    {
+      "from": "Classifying cooperatives by function sorts activities not institutions",
+      "to": "Typology and character coding literature"
+    },
+    {
+      "from": "Classifying cooperatives by function sorts activities not institutions",
+      "to": "loss_mitigation_forms"
+    },
+    {
+      "from": "Classifying cooperatives by function sorts activities not institutions",
+      "to": "organizational_forms"
+    },
+    {
       "from": "Coding categories and their legitimation literature",
       "to": "A blind is a property of the channel not of the dataset"
     },
     {
       "from": "Coding categories and their legitimation literature",
       "to": "Blind re-coding workflow - operator, coder, application"
+    },
+    {
+      "from": "Coding categories and their legitimation literature",
+      "to": "Classifying cooperatives by function sorts activities not institutions"
     },
     {
       "from": "Coding categories and their legitimation literature",
@@ -22115,6 +22164,10 @@
     {
       "from": "MOC - The coding instrument and its rationale",
       "to": "Blind re-coding workflow - operator, coder, application"
+    },
+    {
+      "from": "MOC - The coding instrument and its rationale",
+      "to": "Classifying cooperatives by function sorts activities not institutions"
     },
     {
       "from": "MOC - The coding instrument and its rationale",
