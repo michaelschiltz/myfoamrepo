@@ -5144,7 +5144,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "The component sets are comparative concepts not descriptive categories",
-      "value": 23,
+      "value": 24,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -5972,7 +5972,7 @@
       "type": "reference",
       "group": "reference",
       "label": "Typology and character coding literature",
-      "value": 33,
+      "value": 35,
       "color": "#66a61e",
       "shape": "dot"
     },
@@ -6485,7 +6485,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - The coding instrument and its rationale",
-      "value": 38,
+      "value": 39,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -33942,6 +33942,10 @@
     {
       "from": "Typology and character coding literature",
       "to": "The coding commons must record stated rationale not only component presence"
+    },
+    {
+      "from": "Typology and character coding literature",
+      "to": "The component sets are comparative concepts not descriptive categories"
     },
     {
       "from": "Typology and character coding literature",

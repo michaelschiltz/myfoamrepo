@@ -7580,6 +7580,7 @@ digraph vault {
   "Typology and character coding literature" -> "MOC - Historiography and method";
   "Typology and character coding literature" -> "Never let the units slide from instruments to populations";
   "Typology and character coding literature" -> "The coding commons must record stated rationale not only component presence";
+  "Typology and character coding literature" -> "The component sets are comparative concepts not descriptive categories";
   "Typology and character coding literature" -> "The morphological matrix is dictated by the shape of the feature space";
   "Typology and character coding literature" -> "organizational_forms";
   "Under absorption pooling raises the probability of ruin to the power of the pool" -> "A perfectly correlated peril leaves only the time average";

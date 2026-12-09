@@ -51,6 +51,16 @@ Thematic hub for **why the coding instrument has the shape it has**: what the co
 - `logbook/1. database architecture.md`: 2026-07-29 (design), 2026-08-03 (ii) (two component sets), 2026-08-29 (WP2 declared a comparative concept), 2026-10-11 (`CI5`)
 - `ONBOARDING.md`: methodological discipline expected of a coder
 
+## Where the literature lives in Zotero
+
+Collection `method — coding categories and their legitimation` (`6G6DKCA5`), created 2026-12-09:
+
+- `1 comparative concepts and concept formation`: Haspelmath and the debate around him, Sartori, Collier and Mahon, Gerring, Goertz, Collier et al., Elman
+- `2 the corporation as a bundle — definitions and their critics`: the *Anatomy*, Hansmann–Kraakman(–Squire), Harris, Gelderblom–de Jong–Jonker, Dari-Mattiacci et al., Taviani, Le Bris–Goetzmann–Pouget, Ruskola, Kuran, Zelin, Zhang–Morley
+- `3 function, generalisation and the dimensions of meaning`: Luhmann, Michaels
+- `4 classification, facets and their consequences`: Star, Bowker and Star
+- `method — typology and character coding` (`PC5UWAAV`), moved under this collection unchanged: the character-coding literature of [[Typology and character coding literature]]
+
 ## Links
 
 - [[MOC - Historiography and method]]

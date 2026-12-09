@@ -15,7 +15,7 @@ Bibliographic companion to [[Count degrees of freedom not cells]]. Zotero collec
 
 ## The theorem behind the objection
 
-**Watanabe, *Knowing and Guessing* (1969)** — the **ugly duckling theorem**. Over the set of all possible predicates, any two objects share the same number of predicates. Similarity is constant across every pair unless predicates are weighted, and no weighting is derivable from the objects. *Classification without bias makes all objects equally similar.* This is the formal statement of the intuition that a typology which adds characteristics until forms separate has discovered nothing. **Unverified for edition and pagination; pre-DOI, not yet in Zotero.**
+**Watanabe, *Knowing and Guessing* (1969)** — the **ugly duckling theorem**. Over the set of all possible predicates, any two objects share the same number of predicates. Similarity is constant across every pair unless predicates are weighted, and no weighting is derivable from the objects. *Classification without bias makes all objects equally similar.* This is the formal statement of the intuition that a typology which adds characteristics until forms separate has discovered nothing. In Zotero as `9RQMSFGE` (found 2026-12-09, filed to the collection then); **pagination unverified**.
 
 **Goodman, 'Seven Strictures on Similarity'** (in *Problems and Projects*, 1972) — similarity without a specified respect is empty. **Unverified.**
 
@@ -40,11 +40,11 @@ Supporting: **Hawkins, Hughes & Scotland (1997)** `10.1111/j.1096-0031.1997.tb00
 
 Distinguishes **comparative concepts** — built by the analyst for comparison, belonging to no particular system — from **descriptive categories**, internal to one tradition and not exportable. Equating a descriptive category across traditions is illegitimate.
 
-This is the sharpest external objection available to our matrix, and three characteristics fail it now: `AP4` is written around a *founder* and a *corpus*, which is waqf-shaped; `MG4=religious` for the *ʿisqa* was coded for consistency with `waqf_khayri`, which is precisely the prohibited move; `FP4`'s "political authority" does not map onto a corporate minority community. All three are flagged in the data rather than quietly repaired. The reply literature (Newmeyer, Croft, in *Language*) is worth having for balance. **Replies unverified.**
+This is the sharpest external objection available to our matrix, and three characteristics fail it now: `AP4` is written around a *founder* and a *corpus*, which is waqf-shaped; `MG4=religious` for the *ʿisqa* was coded for consistency with `waqf_khayri`, which is precisely the prohibited move; `FP4`'s "political authority" does not map onto a corporate minority community. All three are flagged in the data rather than quietly repaired. The reply literature is now held (2026-12-09): Newmeyer in *Language* 86 (2010), Haspelmath's rejoinder in the same issue, and the *Linguistic Typology* 20(2) (2016) discussion, Croft's contribution included; see [[The component sets are comparative concepts not descriptive categories]] for keys.
 
 ## Whether two characteristics are one construct
 
-**Campbell & Fiske, 'Convergent and discriminant validation by the multitrait-multimethod matrix', *Psychological Bulletin* 56 (1959), 81–105.** `10.1037/h0046016` — verified, pagination correct. Discriminant validity **cannot be settled analytically** — only by observing cases where the constructs come apart. Which is what coding the *asiento* did to `agent-loss-exposure`.
+**Campbell & Fiske, 'Convergent and discriminant validation by the multitrait-multimethod matrix', *Psychological Bulletin* 56 (1959), 81–105.** `10.1037/h0046016` — verified, pagination correct; Zotero `MLAR6U7D` (added 2026-12-09). Discriminant validity **cannot be settled analytically** — only by observing cases where the constructs come apart. Which is what coding the *asiento* did to `agent-loss-exposure`.
 
 ## How many characteristics one can afford
 
@@ -74,7 +74,7 @@ Archaeology had this argument sixty years ago, over material forms, morphologica
 
 The library holds the 1997 reprint (`DJZB7ZUV`, in Lyman, O'Brien & Dunnell's *Americanist Culture History*); the 1953 original is now added as `5GR482JX` and the two are linked `owl:sameAs` rather than merged, since original and reprint are separately citable and the pagination differs.
 
-**Still unread:** Ford's reply (*American Antiquity*, 1954) — the other half of the fork, and my characterisation of it above is secondhand; **Dunnell, *Systematics in Prehistory* (1971)**; **Adams & Adams, *Archaeological Typology and Practical Reality* (1991)**. Ford is now the highest-priority unread item.
+**Still unread:** Ford, "On the Concept of Types", *American Anthropologist* 56 (1954): 42–54, Zotero `Z4L6IDG3` (added 2026-12-09) — the other half of the fork, and my characterisation of it above is secondhand; **Dunnell, *Systematics in Prehistory* (1971)**; **Adams & Adams, *Archaeological Typology and Practical Reality* (1991)**. Ford is now the highest-priority unread item.
 
 Also **Ritchey** on cross-consistency assessment in general morphological analysis, which exists to prune the combinatorial explosion. **Unverified.**
 
