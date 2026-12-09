@@ -144,6 +144,9 @@ html = """<!doctype html><html><head><meta charset="utf-8">
   h1{font-size:14px;margin:0 0 6px}
   #status{position:fixed;bottom:12px;left:12px;background:#fffef9;border:1px solid #ddd;
           border-radius:6px;padding:4px 10px;font-size:12px;color:#555}
+  #tools{position:fixed;top:12px;right:12px;background:#fffef9;border:1px solid #ddd;border-radius:8px;
+         padding:8px 10px;font-size:12px;line-height:1.8;box-shadow:0 1px 4px rgba(0,0,0,.08);width:260px}
+  #tools input[type=text]{width:100%;box-sizing:border-box;font-size:12px;padding:3px 5px}
 </style></head><body>
 <div id="legend"><h1>Knowledge graph</h1>
   <div><span class="dot" style="background:#d95f02"></span>MOC hub</div>
@@ -156,23 +159,43 @@ html = """<!doctype html><html><head><meta charset="utf-8">
   <div style="margin-top:6px;font-size:11px;color:#777">ColorBrewer Dark2 · colourblind-safe</div>
 </div>
 <div id="net"></div>
+<div id="tools">
+  <input id="find" type="text" list="ids" placeholder="Find a note, then Enter">
+  <datalist id="ids"></datalist>
+  <label><input id="hubs" type="checkbox"> show links to the project hubs</label><br>
+  <span style="color:#777">Click a note to isolate its neighbours; click the background to clear. Labels appear as you zoom in.</span>
+</div>
 <div id="status">Laying out the graph…</div>
 <script>
 const data = __DATA__;
-const nodes = new vis.DataSet(data.nodes);
-const edges = new vis.DataSet(data.edges.map(e => ({...e, arrows:"to"})));
 // The physics runs once, to lay the graph out, and is then switched off.
 // Left running (as before 2026-12-09), barnesHut on ~700 nodes and ~7,000
 // edges never settles: the page keeps simulating and looks stuck in a loop,
 // worst in light renderers such as VSCode's built-in browser. A fixed seed
 // gives the same layout on every opening; straight edges keep it fast.
+//
+// Decluttering (2026-12-09). The project hub links to nearly every note and
+// tags.md to many, so their edges collapse the layout into one ball: they are
+// left out of the physics and hidden until asked for. Labels scale with a
+// node's degree and are drawn only above a screen size, so the overview
+// shows the MOCs and the rest appear on zooming in.
+const HUBS = new Set(["MOC - HistorEE", "tags"]);
 const status = document.getElementById("status");
+const baseColor = {};
+data.nodes.forEach(n => { baseColor[n.id] = n.color; });
+const nodes = new vis.DataSet(data.nodes);
+const edges = new vis.DataSet(data.edges.map((e, i) => {
+  const hub = HUBS.has(e.from) || HUBS.has(e.to);
+  return {...e, id: i, arrows: "to", hidden: hub, physics: !hub, hub: hub};
+}));
 const network = new vis.Network(document.getElementById("net"), {nodes, edges}, {
   layout:{randomSeed:7, improvedLayout:false},
-  nodes:{shape:"dot", scaling:{min:6,max:34}, font:{size:14, face:"Helvetica"}},
-  edges:{color:{color:"#c9c2b6", highlight:"#d95f02"}, width:0.6, smooth:false},
-  physics:{barnesHut:{gravitationalConstant:-9000, springLength:130, springConstant:0.03},
-           minVelocity:0.75, stabilization:{iterations:400, updateInterval:25}},
+  nodes:{shape:"dot", font:{size:14, face:"Helvetica"},
+         scaling:{min:6, max:34, label:{enabled:true, min:11, max:30, drawThreshold:9, maxVisible:30}}},
+  edges:{color:{color:"#d8d2c7", highlight:"#d95f02"}, width:0.5, smooth:false},
+  physics:{barnesHut:{gravitationalConstant:-26000, centralGravity:0.15, springLength:220,
+                      springConstant:0.02, avoidOverlap:0.4},
+           minVelocity:0.75, stabilization:{iterations:500, updateInterval:25}},
   interaction:{hover:true, tooltipDelay:120, hideEdgesOnDrag:true}
 });
 network.on("stabilizationProgress", p => {
@@ -182,6 +205,36 @@ network.once("stabilizationIterationsDone", () => {
   network.setOptions({physics:false});
   network.fit();
   status.textContent = nodes.length + " notes · " + edges.length + " links · layout fixed";
+});
+
+// Hub links on demand.
+document.getElementById("hubs").addEventListener("change", ev => {
+  edges.update(edges.get({filter: e => e.hub}).map(e => ({id: e.id, hidden: !ev.target.checked})));
+});
+
+// Click a note: keep it and its neighbours in colour, grey the rest.
+function isolate(id) {
+  const keep = new Set(network.getConnectedNodes(id)); keep.add(id);
+  nodes.update(data.nodes.map(n => ({id: n.id,
+    color: keep.has(n.id) ? baseColor[n.id] : "#e4e0d8",
+    font: {color: keep.has(n.id) ? "#222" : "#c8c2b8"}})));
+}
+function clearIsolation() {
+  nodes.update(data.nodes.map(n => ({id: n.id, color: baseColor[n.id], font: {color: "#222"}})));
+}
+network.on("click", p => { p.nodes.length ? isolate(p.nodes[0]) : clearIsolation(); });
+
+// Find a note by name.
+const list = document.getElementById("ids");
+data.nodes.map(n => n.id).sort().forEach(id => {
+  const o = document.createElement("option"); o.value = id; list.appendChild(o);
+});
+document.getElementById("find").addEventListener("keydown", ev => {
+  if (ev.key !== "Enter") return;
+  const id = ev.target.value.trim();
+  if (!nodes.get(id)) { status.textContent = "No note named \u201c" + id + "\u201d"; return; }
+  network.selectNodes([id]); isolate(id);
+  network.focus(id, {scale: 1.1, animation: {duration: 600}});
 });
 </script></body></html>"""
 html = html.replace("__DATA__", json.dumps(data, ensure_ascii=False))
