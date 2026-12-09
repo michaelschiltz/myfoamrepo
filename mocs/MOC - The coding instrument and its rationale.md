@@ -64,7 +64,7 @@ Collection `HistorEE — coding categories and their legitimation` (`6G6DKCA5`),
 - `3 function, generalisation and the dimensions of meaning`: Luhmann, Michaels
 - `4 classification, facets and their consequences`: Star, Bowker and Star
 - `5 coding comparative datasets — validity, missingness, documentation`: Seshat and its critics, the anti-director rights recoding, leximetrics, the Comparative Constitutions Project, typology method
-- `method — typology and character coding` (`PC5UWAAV`), moved under this collection unchanged: the character-coding literature of [[Typology and character coding literature]]
+- `6 typology and character coding` (`PC5UWAAV`), formerly the top-level `method — typology and character coding`, moved here and numbered 2026-12-09: the character-coding literature of [[Typology and character coding literature]]
 
 ## Links
 

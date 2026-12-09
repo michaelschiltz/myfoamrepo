@@ -11,7 +11,7 @@ status: seed
 
 # Typology and character coding literature
 
-Bibliographic companion to [[Count degrees of freedom not cells]]. Zotero collection `method — typology and character coding`; operational rules in `CHARACTER-CODING.md` in the codebooks repo. All DOIs below verified through CrossRef; items marked **unverified** are from memory and must be checked before they reach a footnote.
+Bibliographic companion to [[Count degrees of freedom not cells]]. Zotero collection `HistorEE — coding categories and their legitimation / 6 typology and character coding` (renamed from `method — typology and character coding`, 2026-12-09); operational rules in `CHARACTER-CODING.md` in the codebooks repo. All DOIs below verified through CrossRef; items marked **unverified** are from memory and must be checked before they reach a footnote.
 
 ## The theorem behind the objection
 
