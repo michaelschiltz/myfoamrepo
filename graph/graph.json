@@ -14,7 +14,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "A blind re-coding is only blind if the value sets are",
-      "value": 18,
+      "value": 19,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -23,7 +23,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "A claim set chosen after the coding reports the analyst",
-      "value": 16,
+      "value": 19,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -77,7 +77,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "A difference between coded forms is a difference of evidence, vocabulary or form",
-      "value": 21,
+      "value": 23,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -185,7 +185,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "A residual-bearer characteristic failed two blind tests for want of cases not for redundancy",
-      "value": 15,
+      "value": 16,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -959,7 +959,7 @@
       "type": "reference",
       "group": "reference",
       "label": "Blind re-coding workflow - operator, coder, application",
-      "value": 33,
+      "value": 34,
       "color": "#66a61e",
       "shape": "dot"
     },
@@ -1306,6 +1306,15 @@
       "shape": "dot"
     },
     {
+      "id": "Components cut across facets and only components carry a comparison",
+      "type": "permanent",
+      "group": "seed",
+      "label": "Components cut across facets and only components carry a comparison",
+      "value": 22,
+      "color": "#e6ab02",
+      "shape": "dot"
+    },
+    {
       "id": "Conditioning on survival is an ensemble operation",
       "type": "permanent",
       "group": "seed",
@@ -1346,7 +1355,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Count degrees of freedom not cells",
-      "value": 67,
+      "value": 71,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -1706,7 +1715,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Entity shielding and owner shielding protect different trajectories",
-      "value": 63,
+      "value": 70,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -1715,7 +1724,7 @@
       "type": "permanent",
       "group": "stub",
       "label": "Entity-shielding",
-      "value": 55,
+      "value": 56,
       "color": "#666666",
       "shape": "dot"
     },
@@ -2156,7 +2165,7 @@
       "type": "source",
       "group": "source",
       "label": "Harris 2020 on the late plurality of limited liability",
-      "value": 35,
+      "value": 38,
       "color": "#7570b3",
       "shape": "dot"
     },
@@ -2246,7 +2255,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Hold the rater fixed and vary the evidence",
-      "value": 26,
+      "value": 27,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -2327,7 +2336,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "In solidum carries three senses that code differently",
-      "value": 23,
+      "value": 24,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -2642,7 +2651,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Kye is not a ROSCA and the equation is an artefact of comparison with mujin",
-      "value": 24,
+      "value": 27,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -3047,7 +3056,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Natie is a false cognate",
-      "value": 25,
+      "value": 26,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -4609,6 +4618,15 @@
       "shape": "dot"
     },
     {
+      "id": "The Anatomy five are descriptive categories of modern corporate law",
+      "type": "permanent",
+      "group": "seed",
+      "label": "The Anatomy five are descriptive categories of modern corporate law",
+      "value": 23,
+      "color": "#e6ab02",
+      "shape": "dot"
+    },
+    {
       "id": "The Antwerp phases separate on two cells and the boundary is textual",
       "type": "permanent",
       "group": "seed",
@@ -5122,6 +5140,15 @@
       "shape": "dot"
     },
     {
+      "id": "The component sets are comparative concepts not descriptive categories",
+      "type": "permanent",
+      "group": "seed",
+      "label": "The component sets are comparative concepts not descriptive categories",
+      "value": 23,
+      "color": "#e6ab02",
+      "shape": "dot"
+    },
+    {
       "id": "The contingent asiento is a missing form in loss_mitigation_forms",
       "type": "permanent",
       "group": "seed",
@@ -5131,11 +5158,20 @@
       "shape": "dot"
     },
     {
+      "id": "The corporate components generalise expectations in time, socially and in substance",
+      "type": "permanent",
+      "group": "seed",
+      "label": "The corporate components generalise expectations in time, socially and in substance",
+      "value": 21,
+      "color": "#e6ab02",
+      "shape": "dot"
+    },
+    {
       "id": "The corporation is not the omega - the naties are an undisplaced niche",
       "type": "permanent",
       "group": "seed",
       "label": "The corporation is not the omega - the naties are an undisplaced niche",
-      "value": 37,
+      "value": 39,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -5144,7 +5180,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "The creditor limb of entity shielding has no witness",
-      "value": 32,
+      "value": 33,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -5221,11 +5257,20 @@
       "shape": "dot"
     },
     {
+      "id": "The facet codes are an anatomy and carry no theory",
+      "type": "permanent",
+      "group": "seed",
+      "label": "The facet codes are an anatomy and carry no theory",
+      "value": 19,
+      "color": "#e6ab02",
+      "shape": "dot"
+    },
+    {
       "id": "The fictive household supplied partition and perpetuity without legal personality",
       "type": "permanent",
       "group": "seed",
       "label": "The fictive household supplied partition and perpetuity without legal personality",
-      "value": 29,
+      "value": 31,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -5369,7 +5414,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "The liability characteristics cannot express what Harris found",
-      "value": 24,
+      "value": 25,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -5423,7 +5468,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "The morphological matrix is dictated by the shape of the feature space",
-      "value": 37,
+      "value": 40,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -5882,7 +5927,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Transferable claims reconcile lock-in with member exit",
-      "value": 34,
+      "value": 35,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -5927,7 +5972,7 @@
       "type": "reference",
       "group": "reference",
       "label": "Typology and character coding literature",
-      "value": 26,
+      "value": 33,
       "color": "#66a61e",
       "shape": "dot"
     },
@@ -6269,7 +6314,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - Entity-shielding and corporate forms",
-      "value": 221,
+      "value": 229,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -6323,7 +6368,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - HistorEE",
-      "value": 683,
+      "value": 695,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -6332,7 +6377,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - Historiography and method",
-      "value": 289,
+      "value": 294,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -6436,6 +6481,15 @@
       "shape": "dot"
     },
     {
+      "id": "MOC - The coding instrument and its rationale",
+      "type": "moc",
+      "group": "moc",
+      "label": "MOC - The coding instrument and its rationale",
+      "value": 38,
+      "color": "#d95f02",
+      "shape": "dot"
+    },
+    {
       "id": "tags",
       "type": "reference",
       "group": "reference",
@@ -6449,7 +6503,7 @@
       "type": "database",
       "group": "database",
       "label": "organizational_forms",
-      "value": 49,
+      "value": 54,
       "color": "#a6761d",
       "shape": "database"
     },
@@ -10936,6 +10990,42 @@
     {
       "from": "Common shocks leave the cross-section a single realisation",
       "to": "The three Kelly critiques establish different nulls"
+    },
+    {
+      "from": "Components cut across facets and only components carry a comparison",
+      "to": "A claim set chosen after the coding reports the analyst"
+    },
+    {
+      "from": "Components cut across facets and only components carry a comparison",
+      "to": "Count degrees of freedom not cells"
+    },
+    {
+      "from": "Components cut across facets and only components carry a comparison",
+      "to": "Entity shielding and owner shielding protect different trajectories"
+    },
+    {
+      "from": "Components cut across facets and only components carry a comparison",
+      "to": "MOC - HistorEE"
+    },
+    {
+      "from": "Components cut across facets and only components carry a comparison",
+      "to": "MOC - The coding instrument and its rationale"
+    },
+    {
+      "from": "Components cut across facets and only components carry a comparison",
+      "to": "The component sets are comparative concepts not descriptive categories"
+    },
+    {
+      "from": "Components cut across facets and only components carry a comparison",
+      "to": "The facet codes are an anatomy and carry no theory"
+    },
+    {
+      "from": "Components cut across facets and only components carry a comparison",
+      "to": "Typology and character coding literature"
+    },
+    {
+      "from": "Components cut across facets and only components carry a comparison",
+      "to": "organizational_forms"
     },
     {
       "from": "Conditioning on survival is an ensemble operation",
@@ -17531,6 +17621,10 @@
     },
     {
       "from": "MOC - Entity-shielding and corporate forms",
+      "to": "MOC - The coding instrument and its rationale"
+    },
+    {
+      "from": "MOC - Entity-shielding and corporate forms",
       "to": "Mare Liberum was a corporate legal weapon"
     },
     {
@@ -17615,6 +17709,10 @@
     },
     {
       "from": "MOC - Entity-shielding and corporate forms",
+      "to": "The Anatomy five are descriptive categories of modern corporate law"
+    },
+    {
+      "from": "MOC - Entity-shielding and corporate forms",
       "to": "The Antwerp phases separate on two cells and the boundary is textual"
     },
     {
@@ -17656,6 +17754,14 @@
     {
       "from": "MOC - Entity-shielding and corporate forms",
       "to": "The colony's immune boundary is a graded configuration not a wall"
+    },
+    {
+      "from": "MOC - Entity-shielding and corporate forms",
+      "to": "The component sets are comparative concepts not descriptive categories"
+    },
+    {
+      "from": "MOC - Entity-shielding and corporate forms",
+      "to": "The corporate components generalise expectations in time, socially and in substance"
     },
     {
       "from": "MOC - Entity-shielding and corporate forms",
@@ -18971,6 +19077,10 @@
     },
     {
       "from": "MOC - HistorEE",
+      "to": "Components cut across facets and only components carry a comparison"
+    },
+    {
+      "from": "MOC - HistorEE",
       "to": "Conditioning on survival is an ensemble operation"
     },
     {
@@ -19236,6 +19346,10 @@
     {
       "from": "MOC - HistorEE",
       "to": "MOC - Risk-sharing vs risk-pricing"
+    },
+    {
+      "from": "MOC - HistorEE",
+      "to": "MOC - The coding instrument and its rationale"
     },
     {
       "from": "MOC - HistorEE",
@@ -19535,6 +19649,10 @@
     },
     {
       "from": "MOC - HistorEE",
+      "to": "The Anatomy five are descriptive categories of modern corporate law"
+    },
+    {
+      "from": "MOC - HistorEE",
       "to": "The Antwerp phases separate on two cells and the boundary is textual"
     },
     {
@@ -19623,7 +19741,15 @@
     },
     {
       "from": "MOC - HistorEE",
+      "to": "The component sets are comparative concepts not descriptive categories"
+    },
+    {
+      "from": "MOC - HistorEE",
       "to": "The contingent asiento is a missing form in loss_mitigation_forms"
+    },
+    {
+      "from": "MOC - HistorEE",
+      "to": "The corporate components generalise expectations in time, socially and in substance"
     },
     {
       "from": "MOC - HistorEE",
@@ -19648,6 +19774,10 @@
     {
       "from": "MOC - HistorEE",
       "to": "The expectation value describes a pool that re-shares not a population"
+    },
+    {
+      "from": "MOC - HistorEE",
+      "to": "The facet codes are an anatomy and carry no theory"
     },
     {
       "from": "MOC - HistorEE",
@@ -19999,6 +20129,10 @@
     },
     {
       "from": "MOC - Historiography and method",
+      "to": "Components cut across facets and only components carry a comparison"
+    },
+    {
+      "from": "MOC - Historiography and method",
       "to": "Count degrees of freedom not cells"
     },
     {
@@ -20124,6 +20258,10 @@
     {
       "from": "MOC - Historiography and method",
       "to": "MOC - Path dependence and sequence"
+    },
+    {
+      "from": "MOC - Historiography and method",
+      "to": "MOC - The coding instrument and its rationale"
     },
     {
       "from": "MOC - Historiography and method",
@@ -20263,6 +20401,10 @@
     },
     {
       "from": "MOC - Historiography and method",
+      "to": "The component sets are comparative concepts not descriptive categories"
+    },
+    {
+      "from": "MOC - Historiography and method",
       "to": "The corporation is not the omega - the naties are an undisplaced niche"
     },
     {
@@ -20272,6 +20414,10 @@
     {
       "from": "MOC - Historiography and method",
       "to": "The durable-and-coupled cell is the underexplored one"
+    },
+    {
+      "from": "MOC - Historiography and method",
+      "to": "The facet codes are an anatomy and carry no theory"
     },
     {
       "from": "MOC - Historiography and method",
@@ -21892,6 +22038,102 @@
     {
       "from": "MOC - Spanish archives",
       "to": "Real Chancilleria de Valladolid"
+    },
+    {
+      "from": "MOC - The coding instrument and its rationale",
+      "to": "A blind re-coding is only blind if the value sets are"
+    },
+    {
+      "from": "MOC - The coding instrument and its rationale",
+      "to": "A claim set chosen after the coding reports the analyst"
+    },
+    {
+      "from": "MOC - The coding instrument and its rationale",
+      "to": "A difference between coded forms is a difference of evidence, vocabulary or form"
+    },
+    {
+      "from": "MOC - The coding instrument and its rationale",
+      "to": "A residual-bearer characteristic failed two blind tests for want of cases not for redundancy"
+    },
+    {
+      "from": "MOC - The coding instrument and its rationale",
+      "to": "Blind re-coding workflow - operator, coder, application"
+    },
+    {
+      "from": "MOC - The coding instrument and its rationale",
+      "to": "Components cut across facets and only components carry a comparison"
+    },
+    {
+      "from": "MOC - The coding instrument and its rationale",
+      "to": "Count degrees of freedom not cells"
+    },
+    {
+      "from": "MOC - The coding instrument and its rationale",
+      "to": "Entity shielding and owner shielding protect different trajectories"
+    },
+    {
+      "from": "MOC - The coding instrument and its rationale",
+      "to": "Harris 2020 on the late plurality of limited liability"
+    },
+    {
+      "from": "MOC - The coding instrument and its rationale",
+      "to": "Hold the rater fixed and vary the evidence"
+    },
+    {
+      "from": "MOC - The coding instrument and its rationale",
+      "to": "In solidum carries three senses that code differently"
+    },
+    {
+      "from": "MOC - The coding instrument and its rationale",
+      "to": "Kye is not a ROSCA and the equation is an artefact of comparison with mujin"
+    },
+    {
+      "from": "MOC - The coding instrument and its rationale",
+      "to": "MOC - Entity-shielding and corporate forms"
+    },
+    {
+      "from": "MOC - The coding instrument and its rationale",
+      "to": "MOC - HistorEE"
+    },
+    {
+      "from": "MOC - The coding instrument and its rationale",
+      "to": "MOC - Historiography and method"
+    },
+    {
+      "from": "MOC - The coding instrument and its rationale",
+      "to": "Natie is a false cognate"
+    },
+    {
+      "from": "MOC - The coding instrument and its rationale",
+      "to": "The Anatomy five are descriptive categories of modern corporate law"
+    },
+    {
+      "from": "MOC - The coding instrument and its rationale",
+      "to": "The component sets are comparative concepts not descriptive categories"
+    },
+    {
+      "from": "MOC - The coding instrument and its rationale",
+      "to": "The corporate components generalise expectations in time, socially and in substance"
+    },
+    {
+      "from": "MOC - The coding instrument and its rationale",
+      "to": "The creditor limb of entity shielding has no witness"
+    },
+    {
+      "from": "MOC - The coding instrument and its rationale",
+      "to": "The facet codes are an anatomy and carry no theory"
+    },
+    {
+      "from": "MOC - The coding instrument and its rationale",
+      "to": "The liability characteristics cannot express what Harris found"
+    },
+    {
+      "from": "MOC - The coding instrument and its rationale",
+      "to": "The morphological matrix is dictated by the shape of the feature space"
+    },
+    {
+      "from": "MOC - The coding instrument and its rationale",
+      "to": "Typology and character coding literature"
     },
     {
       "from": "Maharashtra State Archives - the Peshwa Daftar",
@@ -28350,6 +28592,46 @@
       "to": "Osmanli Arsivi - Istanbul"
     },
     {
+      "from": "The Anatomy five are descriptive categories of modern corporate law",
+      "to": "Components cut across facets and only components carry a comparison"
+    },
+    {
+      "from": "The Anatomy five are descriptive categories of modern corporate law",
+      "to": "Entity shielding and owner shielding protect different trajectories"
+    },
+    {
+      "from": "The Anatomy five are descriptive categories of modern corporate law",
+      "to": "Harris 2020 on the late plurality of limited liability"
+    },
+    {
+      "from": "The Anatomy five are descriptive categories of modern corporate law",
+      "to": "MOC - Entity-shielding and corporate forms"
+    },
+    {
+      "from": "The Anatomy five are descriptive categories of modern corporate law",
+      "to": "MOC - HistorEE"
+    },
+    {
+      "from": "The Anatomy five are descriptive categories of modern corporate law",
+      "to": "MOC - The coding instrument and its rationale"
+    },
+    {
+      "from": "The Anatomy five are descriptive categories of modern corporate law",
+      "to": "The component sets are comparative concepts not descriptive categories"
+    },
+    {
+      "from": "The Anatomy five are descriptive categories of modern corporate law",
+      "to": "The corporate components generalise expectations in time, socially and in substance"
+    },
+    {
+      "from": "The Anatomy five are descriptive categories of modern corporate law",
+      "to": "The corporation is not the omega - the naties are an undisplaced niche"
+    },
+    {
+      "from": "The Anatomy five are descriptive categories of modern corporate law",
+      "to": "organizational_forms"
+    },
+    {
       "from": "The Antwerp phases separate on two cells and the boundary is textual",
       "to": "A shared compilation never licenses an inference to shared practice"
     },
@@ -30218,6 +30500,46 @@
       "to": "Unilateral and bilateral commenda collapse on profit and separate on loss"
     },
     {
+      "from": "The component sets are comparative concepts not descriptive categories",
+      "to": "A difference between coded forms is a difference of evidence, vocabulary or form"
+    },
+    {
+      "from": "The component sets are comparative concepts not descriptive categories",
+      "to": "Components cut across facets and only components carry a comparison"
+    },
+    {
+      "from": "The component sets are comparative concepts not descriptive categories",
+      "to": "Kye is not a ROSCA and the equation is an artefact of comparison with mujin"
+    },
+    {
+      "from": "The component sets are comparative concepts not descriptive categories",
+      "to": "MOC - Entity-shielding and corporate forms"
+    },
+    {
+      "from": "The component sets are comparative concepts not descriptive categories",
+      "to": "MOC - HistorEE"
+    },
+    {
+      "from": "The component sets are comparative concepts not descriptive categories",
+      "to": "MOC - The coding instrument and its rationale"
+    },
+    {
+      "from": "The component sets are comparative concepts not descriptive categories",
+      "to": "The Anatomy five are descriptive categories of modern corporate law"
+    },
+    {
+      "from": "The component sets are comparative concepts not descriptive categories",
+      "to": "The corporate components generalise expectations in time, socially and in substance"
+    },
+    {
+      "from": "The component sets are comparative concepts not descriptive categories",
+      "to": "Typology and character coding literature"
+    },
+    {
+      "from": "The component sets are comparative concepts not descriptive categories",
+      "to": "organizational_forms"
+    },
+    {
       "from": "The contingent asiento is a missing form in loss_mitigation_forms",
       "to": "A contingency clause priced at zero is evidence for a time-average criterion"
     },
@@ -30248,6 +30570,46 @@
     {
       "from": "The contingent asiento is a missing form in loss_mitigation_forms",
       "to": "loss_mitigation_forms"
+    },
+    {
+      "from": "The corporate components generalise expectations in time, socially and in substance",
+      "to": "Entity shielding and owner shielding protect different trajectories"
+    },
+    {
+      "from": "The corporate components generalise expectations in time, socially and in substance",
+      "to": "MOC - Entity-shielding and corporate forms"
+    },
+    {
+      "from": "The corporate components generalise expectations in time, socially and in substance",
+      "to": "MOC - HistorEE"
+    },
+    {
+      "from": "The corporate components generalise expectations in time, socially and in substance",
+      "to": "MOC - The coding instrument and its rationale"
+    },
+    {
+      "from": "The corporate components generalise expectations in time, socially and in substance",
+      "to": "The Anatomy five are descriptive categories of modern corporate law"
+    },
+    {
+      "from": "The corporate components generalise expectations in time, socially and in substance",
+      "to": "The component sets are comparative concepts not descriptive categories"
+    },
+    {
+      "from": "The corporate components generalise expectations in time, socially and in substance",
+      "to": "The facet codes are an anatomy and carry no theory"
+    },
+    {
+      "from": "The corporate components generalise expectations in time, socially and in substance",
+      "to": "The fictive household supplied partition and perpetuity without legal personality"
+    },
+    {
+      "from": "The corporate components generalise expectations in time, socially and in substance",
+      "to": "Transferable claims reconcile lock-in with member exit"
+    },
+    {
+      "from": "The corporate components generalise expectations in time, socially and in substance",
+      "to": "organizational_forms"
     },
     {
       "from": "The corporation is not the omega - the naties are an undisplaced niche",
@@ -30620,6 +30982,38 @@
     {
       "from": "The expectation value describes a pool that re-shares not a population",
       "to": "Time-average"
+    },
+    {
+      "from": "The facet codes are an anatomy and carry no theory",
+      "to": "Components cut across facets and only components carry a comparison"
+    },
+    {
+      "from": "The facet codes are an anatomy and carry no theory",
+      "to": "Count degrees of freedom not cells"
+    },
+    {
+      "from": "The facet codes are an anatomy and carry no theory",
+      "to": "Entity-shielding"
+    },
+    {
+      "from": "The facet codes are an anatomy and carry no theory",
+      "to": "MOC - HistorEE"
+    },
+    {
+      "from": "The facet codes are an anatomy and carry no theory",
+      "to": "MOC - The coding instrument and its rationale"
+    },
+    {
+      "from": "The facet codes are an anatomy and carry no theory",
+      "to": "The morphological matrix is dictated by the shape of the feature space"
+    },
+    {
+      "from": "The facet codes are an anatomy and carry no theory",
+      "to": "Typology and character coding literature"
+    },
+    {
+      "from": "The facet codes are an anatomy and carry no theory",
+      "to": "organizational_forms"
     },
     {
       "from": "The fictive household supplied partition and perpetuity without legal personality",

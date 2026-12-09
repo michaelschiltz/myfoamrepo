@@ -52,9 +52,13 @@ Thematic hub for the corporate-form apparatus: asset-partitioning, identity-wrap
 - [[The creditor limb of entity shielding has no witness]]
 - [[The Antwerp phases separate on two cells and the boundary is textual]]
 - [[Independence of apparatus is not independence of question]]
+- [[The Anatomy five are descriptive categories of modern corporate law]]
+- [[The corporate components generalise expectations in time, socially and in substance]]
+- [[The component sets are comparative concepts not descriptive categories]]
 
 ## Links
 
+- [[MOC - The coding instrument and its rationale]]
 - [[MOC - Risk-sharing vs risk-pricing]]
 - [[MOC - Ergodicity and the time-ensemble distinction]]
 - [[MOC - Path dependence and sequence]]

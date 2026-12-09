@@ -1,0 +1,58 @@
+---
+title: MOC - The coding instrument and its rationale
+type: moc
+tags: [moc]
+project: HistorEE
+created: 2026-12-09
+status: seed
+---
+
+# MOC — The coding instrument and its rationale
+
+Thematic hub for **why the coding instrument has the shape it has**: what the codes are, which groupings may carry a comparison, why the categories are not the *Anatomy of Corporate Law*'s, and where the instrument still falls short. It is written for an onboarder meeting `HistorEE_codebooks` for the first time and for a referee who asks why. The operational rules live in the codebooks repo; this hub holds the arguments for them.
+
+## Start here
+
+- [[The facet codes are an anatomy and carry no theory]]: what `LP`, `AP`, `TS`, `CI`, `LR`, `MG`, `FP` and `CF` are, who chose them, and why nothing comparative may be read off them
+- [[Components cut across facets and only components carry a comparison]]: the two declared component sets, the full mapping, and the three binding rules
+- [[The component sets are comparative concepts not descriptive categories]]: Haspelmath's distinction, MS's ruling of 2026-08-29, the Taviani objection, and the three characteristics that still fail it
+- [[The Anatomy five are descriptive categories of modern corporate law]]: why the textbook list cannot travel, where limited liability went, and the governance gap
+- [[The corporate components generalise expectations in time, socially and in substance]]: the Luhmannian reading (congruent generalisation), and why the three dimensions are not a partition
+
+## Questions a referee or onboarder will ask
+
+- *Do the codes `AP`, `LR` etc. mean anything?* Only where a characteristic is filed. See [[The facet codes are an anatomy and carry no theory]].
+- *Why these five components and not the Anatomy's?* See [[The Anatomy five are descriptive categories of modern corporate law]].
+- *Isn't this anachronism, the VOC read back onto San Giorgio?* See [[The component sets are comparative concepts not descriptive categories]].
+- *Where did limited liability go?* To WP1, as owner shielding: [[Entity shielding and owner shielding protect different trajectories]], [[Harris 2020 on the late plurality of limited liability]].
+- *Haven't you just added characteristics until forms separate?* See [[Count degrees of freedom not cells]], [[Typology and character coding literature]], [[A claim set chosen after the coding reports the analyst]].
+- *Why a matrix and not a score or a radar?* See [[The morphological matrix is dictated by the shape of the feature space]].
+- *Two forms differ on a cell; is that a finding?* Not yet: [[A difference between coded forms is a difference of evidence, vocabulary or form]].
+- *How do you know the coder wasn't steered?* See [[A blind re-coding is only blind if the value sets are]], [[Blind re-coding workflow - operator, coder, application]], [[Hold the rater fixed and vary the evidence]].
+
+## Well-formed characteristics
+
+- [[Typology and character coding literature]]: Watanabe, Sereno, Vogt, Haspelmath, Campbell and Fiske, Marx and Duşa, Elman, Spaulding
+- [[Count degrees of freedom not cells]]
+- [[A residual-bearer characteristic failed two blind tests for want of cases not for redundancy]]
+- [[The liability characteristics cannot express what Harris found]]
+- [[The creditor limb of entity shielding has no witness]]
+- [[In solidum carries three senses that code differently]]
+
+## The comparative-concept error, worked
+
+- [[Kye is not a ROSCA and the equation is an artefact of comparison with mujin]]: a descriptive category exported across a whole national literature
+- [[Natie is a false cognate]]: one word, two institutions
+
+## Where the record lives in HistorEE_codebooks
+
+- `vocabularies/organizational_form_characteristic.csv`: columns `facet`, `component`, `work_package`, `applicability_on`, `dependence_group`, `locator`
+- `CHARACTER-CODING.md`: the five tests for a characteristic and the declared component sets
+- `logbook/1. database architecture.md`: 2026-07-29 (design), 2026-08-03 (ii) (two component sets), 2026-08-29 (WP2 declared a comparative concept), 2026-10-11 (`CI5`)
+- `ONBOARDING.md`: methodological discipline expected of a coder
+
+## Links
+
+- [[MOC - Historiography and method]]
+- [[MOC - Entity-shielding and corporate forms]]
+- [[MOC - HistorEE]]

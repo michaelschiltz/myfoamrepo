@@ -20,6 +20,7 @@ Project hub for the book. Atomic notes hang off both this project MOC and a them
 - [[MOC - Historiography and method]]
 - [[MOC - Path dependence and sequence]]
 - [[MOC - Defending the ergodicity claim]]
+- [[MOC - The coding instrument and its rationale]]
 
 ## Notes — Ron Harris session
 
@@ -438,3 +439,11 @@ Project hub for the book. Atomic notes hang off both this project MOC and a them
 ## Notes — Estado da Índia sweep (2026-12-06)
 
 - [[Estado da India sweep and sea-loan sources 2026-12-06]]
+
+## Notes — the coding categories and their rationale (2026-12-09)
+
+- [[The facet codes are an anatomy and carry no theory]]
+- [[Components cut across facets and only components carry a comparison]]
+- [[The component sets are comparative concepts not descriptive categories]]
+- [[The Anatomy five are descriptive categories of modern corporate law]]
+- [[The corporate components generalise expectations in time, socially and in substance]]

@@ -212,3 +212,10 @@ Where the sources for the European companies are and are not machine-readable is
 - [[A long-horizon persistence coefficient bounds no relaxation time]] — qualifies the squeeze inequality; fixed heterogeneity as the third reading
 - [[Common shocks leave the cross-section a single realisation]] — §3.1 as Birkhoff's failure case; where spatial and temporal failures meet
 - [[In solidum carries three senses that code differently]] — a coding hazard for `LR1`: joint-and-several, stake cap and *beneficium competentiae* share one phrase
+
+## Added 2026-12-09 — the coding categories and their rationale
+
+- [[MOC - The coding instrument and its rationale]]: hub for onboarders and referees
+- [[The facet codes are an anatomy and carry no theory]]: filing addresses, chosen by the assistant and accepted by MS; numbering records order of entry
+- [[Components cut across facets and only components carry a comparison]]: the mapping and the three binding rules
+- [[The component sets are comparative concepts not descriptive categories]]: Haspelmath, MS's ruling of 2026-08-29, the Taviani objection
