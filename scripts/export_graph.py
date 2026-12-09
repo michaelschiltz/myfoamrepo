@@ -142,6 +142,8 @@ html = """<!doctype html><html><head><meta charset="utf-8">
   .dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:middle}
   .sq{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;vertical-align:middle}
   h1{font-size:14px;margin:0 0 6px}
+  #status{position:fixed;bottom:12px;left:12px;background:#fffef9;border:1px solid #ddd;
+          border-radius:6px;padding:4px 10px;font-size:12px;color:#555}
 </style></head><body>
 <div id="legend"><h1>Knowledge graph</h1>
   <div><span class="dot" style="background:#d95f02"></span>MOC hub</div>
@@ -154,16 +156,32 @@ html = """<!doctype html><html><head><meta charset="utf-8">
   <div style="margin-top:6px;font-size:11px;color:#777">ColorBrewer Dark2 · colourblind-safe</div>
 </div>
 <div id="net"></div>
+<div id="status">Laying out the graph…</div>
 <script>
 const data = __DATA__;
 const nodes = new vis.DataSet(data.nodes);
 const edges = new vis.DataSet(data.edges.map(e => ({...e, arrows:"to"})));
-new vis.Network(document.getElementById("net"), {nodes, edges}, {
+// The physics runs once, to lay the graph out, and is then switched off.
+// Left running (as before 2026-12-09), barnesHut on ~700 nodes and ~7,000
+// edges never settles: the page keeps simulating and looks stuck in a loop,
+// worst in light renderers such as VSCode's built-in browser. A fixed seed
+// gives the same layout on every opening; straight edges keep it fast.
+const status = document.getElementById("status");
+const network = new vis.Network(document.getElementById("net"), {nodes, edges}, {
+  layout:{randomSeed:7, improvedLayout:false},
   nodes:{shape:"dot", scaling:{min:6,max:34}, font:{size:14, face:"Helvetica"}},
-  edges:{color:{color:"#c9c2b6", highlight:"#d95f02"}, width:0.6, smooth:{type:"continuous"}},
+  edges:{color:{color:"#c9c2b6", highlight:"#d95f02"}, width:0.6, smooth:false},
   physics:{barnesHut:{gravitationalConstant:-9000, springLength:130, springConstant:0.03},
-           stabilization:{iterations:220}},
-  interaction:{hover:true, tooltipDelay:120}
+           minVelocity:0.75, stabilization:{iterations:400, updateInterval:25}},
+  interaction:{hover:true, tooltipDelay:120, hideEdgesOnDrag:true}
+});
+network.on("stabilizationProgress", p => {
+  status.textContent = "Laying out the graph… " + Math.round(100 * p.iterations / p.total) + "%";
+});
+network.once("stabilizationIterationsDone", () => {
+  network.setOptions({physics:false});
+  network.fit();
+  status.textContent = nodes.length + " notes · " + edges.length + " links · layout fixed";
 });
 </script></body></html>"""
 html = html.replace("__DATA__", json.dumps(data, ensure_ascii=False))
