@@ -1247,7 +1247,7 @@
       "type": "reference",
       "group": "reference",
       "label": "Classifying cooperatives by function sorts activities not institutions",
-      "value": 14,
+      "value": 15,
       "color": "#66a61e",
       "shape": "dot"
     },
@@ -1328,7 +1328,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Components cut across facets and only components carry a comparison",
-      "value": 25,
+      "value": 26,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -5162,7 +5162,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "The component sets are comparative concepts not descriptive categories",
-      "value": 27,
+      "value": 29,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -30616,6 +30616,10 @@
     {
       "from": "The component sets are comparative concepts not descriptive categories",
       "to": "A difference between coded forms is a difference of evidence, vocabulary or form"
+    },
+    {
+      "from": "The component sets are comparative concepts not descriptive categories",
+      "to": "Classifying cooperatives by function sorts activities not institutions"
     },
     {
       "from": "The component sets are comparative concepts not descriptive categories",

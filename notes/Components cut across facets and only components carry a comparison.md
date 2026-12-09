@@ -40,7 +40,9 @@ Discriminating power is free. Over enough predicates any two objects are equally
 
 The WP2 five answer *what makes a corporation*; the project's mechanism asks *whether a trajectory can reach zero*. Mapped onto the five alone, nineteen characteristics went unassigned, among them every result the matrix had then produced, and `AP3` mapped to nothing. The WP1 four were declared on 2026-08-03 to give that mechanism a coded expression. The two sets are one mechanism applied to two units: the member and the fund ([[Entity shielding and owner shielding protect different trajectories]]).
 
-**Status of the WP1 set.** When declared it was marked "proposed here and not yet in the application" (logbook 1, 2026-08-03 (ii)). Check the current Part 1 and Part 2 before citing it as the application's.
+**Status of the WP1 set.** When declared it was marked "proposed here and not yet in the application" (logbook 1, 2026-08-03 (ii)). Check the current Part 1 and Part 2 before citing it as the application's. Declared a comparative concept by MS on 2026-12-09, as WP2 was on 2026-08-29 ([[The component sets are comparative concepts not descriptive categories]]).
+
+**Distances.** A similarity or distance claim on either set uses the distance rule of codebooks `CHARACTER-CODING.md` rule 5, with its two sensitivity tests. A claim on WP1 must also survive a third, for milieu: it must hold on pairs of forms that share `MB1` and on pairs that do not (ruled 2026-12-09).
 
 ## Links
 

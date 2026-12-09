@@ -6746,6 +6746,7 @@ digraph vault {
   "The commenda splits a dynamic that has no utility representation" -> "Time-average optimization is a survivorship property not an intention";
   "The commenda splits a dynamic that has no utility representation" -> "Unilateral and bilateral commenda collapse on profit and separate on loss";
   "The component sets are comparative concepts not descriptive categories" -> "A difference between coded forms is a difference of evidence, vocabulary or form";
+  "The component sets are comparative concepts not descriptive categories" -> "Classifying cooperatives by function sorts activities not institutions";
   "The component sets are comparative concepts not descriptive categories" -> "Components cut across facets and only components carry a comparison";
   "The component sets are comparative concepts not descriptive categories" -> "Kye is not a ROSCA and the equation is an artefact of comparison with mujin";
   "The component sets are comparative concepts not descriptive categories" -> "MOC - Entity-shielding and corporate forms";

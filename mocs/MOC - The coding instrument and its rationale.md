@@ -15,7 +15,7 @@ Thematic hub for **why the coding instrument has the shape it has**: what the co
 
 - [[The facet codes are an anatomy and carry no theory]]: what `LP`, `AP`, `TS`, `CI`, `LR`, `MG`, `FP` and `CF` are, who chose them, and why nothing comparative may be read off them
 - [[Components cut across facets and only components carry a comparison]]: the two declared component sets, the full mapping, and the three binding rules
-- [[The component sets are comparative concepts not descriptive categories]]: Haspelmath's distinction, MS's ruling of 2026-08-29, the Taviani objection, and the three characteristics that still fail it
+- [[The component sets are comparative concepts not descriptive categories]]: Haspelmath's distinction, MS's rulings of 2026-08-29 (WP2) and 2026-12-09 (WP1), the Taviani objection, and the three characteristics that still fail it
 - [[The Anatomy five are descriptive categories of modern corporate law]]: why the textbook list cannot travel, where limited liability went, and the governance gap
 - [[The corporate components generalise expectations in time, socially and in substance]]: the Luhmannian reading (congruent generalisation), and why the three dimensions are not a partition
 
@@ -54,7 +54,7 @@ Thematic hub for **why the coding instrument has the shape it has**: what the co
 
 - `vocabularies/organizational_form_characteristic.csv`: columns `facet`, `component`, `work_package`, `applicability_on`, `dependence_group`, `locator`
 - `CHARACTER-CODING.md`: the five tests for a characteristic and the declared component sets
-- `logbook/1. database architecture.md`: 2026-07-29 (design), 2026-08-03 (ii) (two component sets), 2026-08-29 (WP2 declared a comparative concept), 2026-10-11 (`CI5`), 2026-12-09 (i) design ratified, facet rule, governance gap, WP1 declaration proposed; (ii) the literature-backed passages; (iii) four gaps flagged; (iv) the four gaps ruled: `.NV`, Krippendorff's alpha, the distance rule (`CHARACTER-CODING.md` rule 5), the tradition's term; (v) and (vi) the `.NV` passes adjudicated; (vii) Fauquet (1939) and the milieu question
+- `logbook/1. database architecture.md`: 2026-07-29 (design), 2026-08-03 (ii) (two component sets), 2026-08-29 (WP2 declared a comparative concept), 2026-10-11 (`CI5`), 2026-12-09 (i) design ratified, facet rule, governance gap, WP1 declaration proposed; (ii) the literature-backed passages; (iii) four gaps flagged; (iv) the four gaps ruled: `.NV`, Krippendorff's alpha, the distance rule (`CHARACTER-CODING.md` rule 5), the tradition's term; (v) and (vi) the `.NV` passes adjudicated; (vii) Fauquet (1939) and the milieu question; (viii) WP1 declared a comparative concept, and a milieu test added to the distance rule
 - `ONBOARDING.md`: methodological discipline expected of a coder
 
 ## Where the literature lives in Zotero

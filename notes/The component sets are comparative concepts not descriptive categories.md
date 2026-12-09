@@ -25,7 +25,7 @@ The set was kept unchanged, because the San Giorgio coding had already produced 
 2. A source that objects to the frame is **cited beside the result**, not filed against it. The objection is evidence about what the frame does.
 3. It is no licence to code loosely. The `articulation` column records, cell by cell, whether a tradition said the thing in its own idiom; it is where the descriptive-category record lives. On `casa_san_giorgio` only `CI3`, `LR3` and `MG2` are `articulated`.
 
-The same reasoning holds for WP1, whose components are defined by what happens to a member's trajectory, not by any tradition's doctrine.
+**WP1 was declared on the same terms by MS on 2026-12-09** (codebooks, `records/RULINGS-wp1-concept-and-milieu-2026-12-09.md`; logbook 1, 2026-12-09 (viii)), with one addition: its components are defined by what happens to a member's trajectory, not by any tradition's doctrine, so it is more openly theory-laden than WP2, and a claim on WP1 says so. The four bindings apply unchanged. A WP1 similarity claim also carries a milieu test, after Fauquet's objection that milieu, not function, explains cooperative diversity ([[Classifying cooperatives by function sorts activities not institutions]]).
 
 ## Where the instrument still falls short
 
