@@ -88,3 +88,7 @@ The Part 2 WP1 session's *ideas* are written as atomic notes (below) and kept un
 
 - [[Stoic loci on cooperation - few argue from interdependence]] — revised; 6.54 stays the epigraph, and the verification status of every locus is now recorded
 - [[Musonius's bee dies alone - the Stoic hive argued from the member's ruin]] — one sentence beside 6.42 in Objective 1's prose, after the Greek is checked
+
+## Added 2026-12-11 — Muslim merchants in China
+
+- [[The maritime Muslim channel can carry exposure but not the transmission test]] — the proposal should say the channel marks exposure only

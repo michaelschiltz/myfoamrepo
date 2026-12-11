@@ -129,3 +129,9 @@ Regional hub, the fourth non-European pass, linked from the country table of [[M
 - [[MOC - Digitisation and text recognition]]
 - [[MOC - Acquisitions and the antiquarian trade]]
 - [[MOC - ERC Synergy Grant]]
+
+## Added 2026-12-11 — Muslim merchants in China
+
+- [[Muslim merchants in China - the literature and where it is held]] — Zotero `3BPEC88F`
+- [[The maritime Muslim channel can carry exposure but not the transmission test]]
+- [[After 1400 Muslim China documents communal property not partnership]] — mosque congregations as property-holding bodies; candidate comparator for `shenhui_gu`

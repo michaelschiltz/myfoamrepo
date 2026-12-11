@@ -52,3 +52,8 @@ status: seed
 - [[Handoff - the non-European archive survey]]
 - [[Isqa reading list to acquire]]
 - [[MOC - HistorEE]]
+
+## Added 2026-12-11 — Muslim merchants in China
+
+- [[Yarkand legal documents - Arabic and Old Uyghur deeds under the Qarakhanids]] — Huart 1914, Erdal 1984, Gronke 1986; originals lost
+- [[Muslim merchants in China - the literature and where it is held]] — subcollection 4 holds the *Akhbār* editions, Ferrand, the *Zhufan zhi*, Ibn Baṭṭūṭa and the Quanzhou inscriptions

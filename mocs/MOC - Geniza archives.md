@@ -95,3 +95,7 @@ Regional hub, the second non-European pass, linked from the country table of [[M
 - [[MOC - Digitisation and text recognition]]
 - [[MOC - Acquisitions and the antiquarian trade]]
 - [[MOC - ERC Synergy Grant]]
+
+## Added 2026-12-11 — Muslim merchants in China
+
+- [[A merchant's estate abroad is where the Geniza and Guangzhou can be compared]] — Maḍmūn of Aden and a drowned merchant's estate

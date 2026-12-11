@@ -105,3 +105,10 @@ Hub for the Inner Asian documentary material, linked from the country table of [
 - [[MOC - Digitisation and text recognition]]
 - [[MOC - Acquisitions and the antiquarian trade]]
 - [[MOC - ERC Synergy Grant]]
+
+## Added 2026-12-11 — Muslim merchants in China
+
+- [[Yarkand legal documents - Arabic and Old Uyghur deeds under the Qarakhanids]]
+- [[The Yarkand deeds date a switch from a Chinese-model formulary to an Islamic one]]
+- [[Old Uyghur ortok also names co-owners with recorded shares]] — bears on the open question whether any Uyghur contract is an *ortoq* contract
+- [[Muslim merchants in China - the literature and where it is held]]

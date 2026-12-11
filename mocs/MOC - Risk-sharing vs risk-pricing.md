@@ -173,3 +173,8 @@ Thematic hub for the instrument axis: risk-*sharing* forms that keep every party
 
 - [[Castilian doctrine leaves the lost capital with its owner unless a pact shifts it]] — non-communication as the default, communication where industry equals capital, the pact tying loss to profit share; doc. 9 writes out the default, doc. 8 the pact
 - [[Martinez Gijon 1979 on the Castilian compania]] — source note
+
+## Added 2026-12-11 — Muslim merchants in China
+
+- [[The Yuan official-capital ship is a state commenda with an unrecorded loss rule]] — 70:30, normative only
+- [[Capping interest at the principal is a ruin-barrier device]] — bounds compounding at double the principal

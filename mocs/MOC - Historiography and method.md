@@ -219,3 +219,9 @@ Where the sources for the European companies are and are not machine-readable is
 - [[The facet codes are an anatomy and carry no theory]]: filing addresses, chosen by the assistant and accepted by MS; numbering records order of entry
 - [[Components cut across facets and only components carry a comparison]]: the mapping and the three binding rules
 - [[The component sets are comparative concepts not descriptive categories]]: Haspelmath, MS's ruling of 2026-08-29, the Taviani objection
+
+## Added 2026-12-11 — Muslim merchants in China
+
+- [[The maritime Muslim channel can carry exposure but not the transmission test]] — exposure is a fact about contact; the stemmatic test needs clauses
+- [[The Yarkand deeds date a switch from a Chinese-model formulary to an Islamic one]] — a calibration in deeds, beside the chronicle-based *ortoq*
+- [[Narrative evidence of practice supports presence never absence]] — a story is neither doctrine nor deed

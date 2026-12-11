@@ -34,6 +34,13 @@ The two ends of the grant's "seam" strand. **The headline for both: there is no 
 - **The two standard articles**: Allsen, "Mongolian Princes and Their Merchant Partners, 1200–1260", *Asia Major* 3rd ser. 2/2 (1989), 83–126; Endicott-West, "Merchant Associations in Yüan China: The Ortoγ", *Asia Major* 3rd ser. 2/2 (1989), 127–154.
 - **Where private instruments might be** (none verified): Li Yiyou, 《黑城出土文書（漢文文書卷）》 (Kexue, 1991) — Khara-Khoto loan contracts; Gronke, *Arabische und persische Privaturkunden des 12. und 13. Jahrhunderts aus Ardabil* (Berlin, 1982); Herrmann, *Persische Urkunden der Mongolenzeit* (Wiesbaden, 2004). **With the Uyghur contracts and the Khara-Khoto volume already held, these are the places to look for an *ortoq* instrument.**
 
+## Added 11 December 2026 — Chinese-side reading tools for the *ortoq*
+
+- **Yokkaichi Yasuhiro 四日市康博, 「元朝斡脱政策にみる交易活動と宗教活動の諸相：附『元典章』斡脱関連条文訳註」 (2006)** — an annotated Japanese translation of the 元典章 *ortoq* articles; the working tool for a normative coding. Zotero `HZAMJ8FH`. ⚠️ Venue not recorded.
+- **Atago Matsuo 愛宕松男, 「斡脱銭とその背景」 上・下, 『東洋史研究』 32/1–2 (1973)** — *ortoq* loans and the silver flow; 上 open access (Kyoto, handle 2433/153505). Zotero `ACVAP4NT`, `D92R7HMY`.
+- **Bayalieva 2016** on 至正條格 卷28 (maritime trade and transport), `V4VH75PA`; **Sidorovich 2021** on the history and text of the 至正條格, `8QFLTEMD`.
+- Full list: [[Muslim merchants in China - the literature and where it is held]].
+
 ## Links
 
 - [[MOC - Source editions]]
@@ -41,6 +48,8 @@ The two ends of the grant's "seam" strand. **The headline for both: there is no 
 - [[Old Uyghur contracts - the documentary layer under the ortoq]]
 - [[The Silk Road layer 3 is a national editorial programme]]
 - [[The Prize Papers - HCA 32 and the German money]]
+- [[Muslim merchants in China - the literature and where it is held]]
+- [[Capping interest at the principal is a ruin-barrier device]]
 
 ## Source
 

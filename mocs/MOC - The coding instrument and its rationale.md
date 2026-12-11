@@ -73,3 +73,7 @@ Collection `HistorEE — coding categories and their legitimation` (`6G6DKCA5`),
 - [[MOC - Historiography and method]]
 - [[MOC - Entity-shielding and corporate forms]]
 - [[MOC - HistorEE]]
+
+## Added 2026-12-11 — Muslim merchants in China
+
+- [[Narrative evidence of practice supports presence never absence]] — proposed evidence class, not ruled

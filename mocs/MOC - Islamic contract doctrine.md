@@ -100,3 +100,8 @@ The *ribbit* material is filed here rather than in a separate hub, because its v
 - [[Maimonides divides partnership loss by head and al-Sarakhsi by capital]] — 4:3 by head where all dealt, a contrary pact stands; al-Sarakhsī by capital, a contrary pact void; no column carries it
 - [[Al-Sarakhsi's like one person is a unity of the partners not a legal person]] — *ka-shakhṣ wāḥid* (pp. 174, 190, 214) rests on suretyship and agency, is confined to trade and lasts while the partnership stands; `LP1` stays `.NR`
 - [[Shirka and shutafut coding and application 2026-12-04]] — the pass report
+
+## Added 2026-12-11 — Muslim merchants in China
+
+- [[Capping interest at the principal is a ruin-barrier device]] — the Chinese answer to the exposure *ribā* refuses
+- [[After 1400 Muslim China documents communal property not partnership]] — *waqf* and congregational property in China

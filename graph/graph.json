@@ -109,6 +109,15 @@
       "shape": "dot"
     },
     {
+      "id": "A merchant's estate abroad is where the Geniza and Guangzhou can be compared",
+      "type": "permanent",
+      "group": "seed",
+      "label": "A merchant's estate abroad is where the Geniza and Guangzhou can be compared",
+      "value": 14,
+      "color": "#e6ab02",
+      "shape": "dot"
+    },
+    {
       "id": "A migrated institution collects local names not local forms",
       "type": "permanent",
       "group": "seed",
@@ -221,7 +230,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "A shared compilation never licenses an inference to shared practice",
-      "value": 11,
+      "value": 12,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -313,6 +322,15 @@
       "label": "Adamou Berman and Peters 2026 on the two growth rates",
       "value": 15,
       "color": "#7570b3",
+      "shape": "dot"
+    },
+    {
+      "id": "After 1400 Muslim China documents communal property not partnership",
+      "type": "permanent",
+      "group": "seed",
+      "label": "After 1400 Muslim China documents communal property not partnership",
+      "value": 12,
+      "color": "#e6ab02",
       "shape": "dot"
     },
     {
@@ -1108,6 +1126,15 @@
       "shape": "dot"
     },
     {
+      "id": "Capping interest at the principal is a ruin-barrier device",
+      "type": "permanent",
+      "group": "seed",
+      "label": "Capping interest at the principal is a ruin-barrier device",
+      "value": 18,
+      "color": "#e6ab02",
+      "shape": "dot"
+    },
+    {
       "id": "Casa di San Giorgio - the Genoese public debt archive",
       "type": "reference",
       "group": "reference",
@@ -1526,7 +1553,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Divergent arbitrary particulars are the independence diagnostic",
-      "value": 66,
+      "value": 69,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -1580,7 +1607,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Doctrine, deed and conduct are three layers and the time-average test needs all three",
-      "value": 27,
+      "value": 31,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -1958,7 +1985,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Galton's problem",
-      "value": 50,
+      "value": 54,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -2021,7 +2048,7 @@
       "type": "reference",
       "group": "reference",
       "label": "Geniza partnership documents - where the census's isqa and qirad evidence sits",
-      "value": 24,
+      "value": 25,
       "color": "#66a61e",
       "shape": "dot"
     },
@@ -2444,7 +2471,7 @@
       "type": "reference",
       "group": "reference",
       "label": "Invisible East - an open corpus for the eastern Islamicate documents",
-      "value": 16,
+      "value": 20,
       "color": "#66a61e",
       "shape": "dot"
     },
@@ -2453,7 +2480,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Islamic doctrine refuses risk-commodification at step one",
-      "value": 36,
+      "value": 38,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -2462,7 +2489,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Isqa qirad and commenda are a liability-variable triad",
-      "value": 36,
+      "value": 37,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -2998,6 +3025,15 @@
       "shape": "dot"
     },
     {
+      "id": "Muslim merchants in China - the literature and where it is held",
+      "type": "reference",
+      "group": "reference",
+      "label": "Muslim merchants in China - the literature and where it is held",
+      "value": 21,
+      "color": "#66a61e",
+      "shape": "dot"
+    },
+    {
       "id": "Musonius's bee dies alone - the Stoic hive argued from the member's ruin",
       "type": "permanent",
       "group": "seed",
@@ -3048,6 +3084,15 @@
       "group": "seed",
       "label": "Naming a partner pledges his wealth trajectory to the company's credit",
       "value": 31,
+      "color": "#e6ab02",
+      "shape": "dot"
+    },
+    {
+      "id": "Narrative evidence of practice supports presence never absence",
+      "type": "permanent",
+      "group": "seed",
+      "label": "Narrative evidence of practice supports presence never absence",
+      "value": 16,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -3290,8 +3335,17 @@
       "type": "reference",
       "group": "reference",
       "label": "Old Uyghur contracts - the documentary layer under the ortoq",
-      "value": 20,
+      "value": 27,
       "color": "#66a61e",
+      "shape": "dot"
+    },
+    {
+      "id": "Old Uyghur ortok also names co-owners with recorded shares",
+      "type": "permanent",
+      "group": "seed",
+      "label": "Old Uyghur ortok also names co-owners with recorded shares",
+      "value": 15,
+      "color": "#e6ab02",
       "shape": "dot"
     },
     {
@@ -3812,7 +3866,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Ribbit mandates exposure rather than forbidding gain",
-      "value": 27,
+      "value": 28,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -4217,7 +4271,7 @@
       "type": "reference",
       "group": "reference",
       "label": "Source editions - New Julfa and the Mongol ortoq",
-      "value": 8,
+      "value": 12,
       "color": "#66a61e",
       "shape": "dot"
     },
@@ -4505,7 +4559,7 @@
       "type": "reference",
       "group": "reference",
       "label": "Taiwan Shiho - the colonial survey of Chinese associations and shares",
-      "value": 12,
+      "value": 13,
       "color": "#66a61e",
       "shape": "dot"
     },
@@ -4631,7 +4685,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "The Afghan corpora show partnership as traces because their archives are a landlord's and a granary's",
-      "value": 23,
+      "value": 24,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -4892,7 +4946,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "The OCR text layer evidences a clause's presence, not its absence",
-      "value": 15,
+      "value": 16,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -4973,7 +5027,7 @@
       "type": "reference",
       "group": "reference",
       "label": "The Silk Road record is documents and the census codes chronicles",
-      "value": 17,
+      "value": 19,
       "color": "#66a61e",
       "shape": "dot"
     },
@@ -5010,6 +5064,24 @@
       "group": "seed",
       "label": "The Wakker counterexample refutes expected log utility too",
       "value": 28,
+      "color": "#e6ab02",
+      "shape": "dot"
+    },
+    {
+      "id": "The Yarkand deeds date a switch from a Chinese-model formulary to an Islamic one",
+      "type": "permanent",
+      "group": "seed",
+      "label": "The Yarkand deeds date a switch from a Chinese-model formulary to an Islamic one",
+      "value": 20,
+      "color": "#e6ab02",
+      "shape": "dot"
+    },
+    {
+      "id": "The Yuan official-capital ship is a state commenda with an unrecorded loss rule",
+      "type": "permanent",
+      "group": "seed",
+      "label": "The Yuan official-capital ship is a state commenda with an unrecorded loss rule",
+      "value": 13,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -5455,6 +5527,15 @@
       "shape": "dot"
     },
     {
+      "id": "The maritime Muslim channel can carry exposure but not the transmission test",
+      "type": "permanent",
+      "group": "seed",
+      "label": "The maritime Muslim channel can carry exposure but not the transmission test",
+      "value": 30,
+      "color": "#e6ab02",
+      "shape": "dot"
+    },
+    {
       "id": "The market selection literature is the project's nearest formal neighbour",
       "type": "permanent",
       "group": "seed",
@@ -5576,7 +5657,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "The ortoq is the discriminating instrument",
-      "value": 31,
+      "value": 45,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -5819,7 +5900,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "The waqf and the nación flamenca diverge only at legal personality",
-      "value": 18,
+      "value": 19,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -5828,7 +5909,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "The waqf partition converts absence into refusal",
-      "value": 22,
+      "value": 25,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -5972,7 +6053,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Transmission versus independent recurrence is the load-bearing test",
-      "value": 57,
+      "value": 59,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -6053,7 +6134,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Uyghur leases were written either as a fixed rent or as a crop share",
-      "value": 16,
+      "value": 17,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -6184,6 +6265,15 @@
       "shape": "dot"
     },
     {
+      "id": "Yarkand legal documents - Arabic and Old Uyghur deeds under the Qarakhanids",
+      "type": "reference",
+      "group": "reference",
+      "label": "Yarkand legal documents - Arabic and Old Uyghur deeds under the Qarakhanids",
+      "value": 15,
+      "color": "#66a61e",
+      "shape": "dot"
+    },
+    {
       "id": "Yui 1934 - the law of ko and who bears a member's default",
       "type": "reference",
       "group": "reference",
@@ -6287,7 +6377,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - Chinese archives",
-      "value": 81,
+      "value": 86,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -6332,7 +6422,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - ERC Synergy Grant",
-      "value": 96,
+      "value": 98,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -6341,7 +6431,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - Entity-shielding and corporate forms",
-      "value": 229,
+      "value": 231,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -6350,7 +6440,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - Ergodicity and the time-ensemble distinction",
-      "value": 259,
+      "value": 261,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -6377,7 +6467,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - Geniza archives",
-      "value": 54,
+      "value": 56,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -6395,7 +6485,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - HistorEE",
-      "value": 698,
+      "value": 716,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -6404,7 +6494,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - Historiography and method",
-      "value": 294,
+      "value": 300,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -6413,7 +6503,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - Islamic contract doctrine",
-      "value": 86,
+      "value": 89,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -6467,7 +6557,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - Risk-sharing vs risk-pricing",
-      "value": 243,
+      "value": 247,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -6476,7 +6566,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - Silk Road archives",
-      "value": 59,
+      "value": 67,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -6485,7 +6575,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - Source editions",
-      "value": 57,
+      "value": 61,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -6512,7 +6602,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - The coding instrument and its rationale",
-      "value": 44,
+      "value": 46,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -7009,6 +7099,34 @@
     {
       "from": "A long-horizon persistence coefficient bounds no relaxation time",
       "to": "Voigtlander and Voth measured the relaxation time and reported a mixture"
+    },
+    {
+      "from": "A merchant's estate abroad is where the Geniza and Guangzhou can be compared",
+      "to": "Geniza partnership documents - where the census's isqa and qirad evidence sits"
+    },
+    {
+      "from": "A merchant's estate abroad is where the Geniza and Guangzhou can be compared",
+      "to": "MOC - Entity-shielding and corporate forms"
+    },
+    {
+      "from": "A merchant's estate abroad is where the Geniza and Guangzhou can be compared",
+      "to": "MOC - Geniza archives"
+    },
+    {
+      "from": "A merchant's estate abroad is where the Geniza and Guangzhou can be compared",
+      "to": "MOC - HistorEE"
+    },
+    {
+      "from": "A merchant's estate abroad is where the Geniza and Guangzhou can be compared",
+      "to": "Narrative evidence of practice supports presence never absence"
+    },
+    {
+      "from": "A merchant's estate abroad is where the Geniza and Guangzhou can be compared",
+      "to": "The maritime Muslim channel can carry exposure but not the transmission test"
+    },
+    {
+      "from": "A merchant's estate abroad is where the Geniza and Guangzhou can be compared",
+      "to": "The waqf partition converts absence into refusal"
     },
     {
       "from": "A migrated institution collects local names not local forms",
@@ -7877,6 +7995,34 @@
     {
       "from": "Adamou Berman and Peters 2026 on the two growth rates",
       "to": "The time-average growth rate from cross-sections is a licensed space-for-time step"
+    },
+    {
+      "from": "After 1400 Muslim China documents communal property not partnership",
+      "to": "MOC - Chinese archives"
+    },
+    {
+      "from": "After 1400 Muslim China documents communal property not partnership",
+      "to": "MOC - HistorEE"
+    },
+    {
+      "from": "After 1400 Muslim China documents communal property not partnership",
+      "to": "MOC - Islamic contract doctrine"
+    },
+    {
+      "from": "After 1400 Muslim China documents communal property not partnership",
+      "to": "Muslim merchants in China - the literature and where it is held"
+    },
+    {
+      "from": "After 1400 Muslim China documents communal property not partnership",
+      "to": "Taiwan Shiho - the colonial survey of Chinese associations and shares"
+    },
+    {
+      "from": "After 1400 Muslim China documents communal property not partnership",
+      "to": "The waqf and the nación flamenca diverge only at legal personality"
+    },
+    {
+      "from": "After 1400 Muslim China documents communal property not partnership",
+      "to": "The waqf partition converts absence into refusal"
     },
     {
       "from": "Agent-borne capital loss clusters in local contracts",
@@ -10365,6 +10511,34 @@
     {
       "from": "Cambridge University Library - the Taylor-Schechter Genizah Collection",
       "to": "Princeton Geniza Project - the documentary database"
+    },
+    {
+      "from": "Capping interest at the principal is a ruin-barrier device",
+      "to": "Islamic doctrine refuses risk-commodification at step one"
+    },
+    {
+      "from": "Capping interest at the principal is a ruin-barrier device",
+      "to": "MOC - Ergodicity and the time-ensemble distinction"
+    },
+    {
+      "from": "Capping interest at the principal is a ruin-barrier device",
+      "to": "MOC - HistorEE"
+    },
+    {
+      "from": "Capping interest at the principal is a ruin-barrier device",
+      "to": "MOC - Risk-sharing vs risk-pricing"
+    },
+    {
+      "from": "Capping interest at the principal is a ruin-barrier device",
+      "to": "Ribbit mandates exposure rather than forbidding gain"
+    },
+    {
+      "from": "Capping interest at the principal is a ruin-barrier device",
+      "to": "The Yuan official-capital ship is a state commenda with an unrecorded loss rule"
+    },
+    {
+      "from": "Capping interest at the principal is a ruin-barrier device",
+      "to": "The ortoq is the discriminating instrument"
     },
     {
       "from": "Casa di San Giorgio - the Genoese public debt archive",
@@ -15379,6 +15553,14 @@
       "to": "The Khalili Bactrian documents - a private collection as the archive"
     },
     {
+      "from": "Invisible East - an open corpus for the eastern Islamicate documents",
+      "to": "The maritime Muslim channel can carry exposure but not the transmission test"
+    },
+    {
+      "from": "Invisible East - an open corpus for the eastern Islamicate documents",
+      "to": "Yarkand legal documents - Arabic and Old Uyghur deeds under the Qarakhanids"
+    },
+    {
       "from": "Islamic doctrine refuses risk-commodification at step one",
       "to": "A fair wager lowers both trajectories which maysir forbids and skin in the game permits"
     },
@@ -16816,6 +16998,10 @@
     },
     {
       "from": "MOC - Chinese archives",
+      "to": "After 1400 Muslim China documents communal property not partnership"
+    },
+    {
+      "from": "MOC - Chinese archives",
       "to": "Ba County archive - Sichuan Provincial Archives"
     },
     {
@@ -16892,6 +17078,10 @@
     },
     {
       "from": "MOC - Chinese archives",
+      "to": "Muslim merchants in China - the literature and where it is held"
+    },
+    {
+      "from": "MOC - Chinese archives",
       "to": "National Library Sofia - the Oriental Department and the 1931 sale"
     },
     {
@@ -16925,6 +17115,10 @@
     {
       "from": "MOC - Chinese archives",
       "to": "The eight thousand sacks - the Grand Secretariat archives sold as waste paper"
+    },
+    {
+      "from": "MOC - Chinese archives",
+      "to": "The maritime Muslim channel can carry exposure but not the transmission test"
     },
     {
       "from": "MOC - Chinese archives",
@@ -17544,6 +17738,10 @@
     },
     {
       "from": "MOC - ERC Synergy Grant",
+      "to": "The maritime Muslim channel can carry exposure but not the transmission test"
+    },
+    {
+      "from": "MOC - ERC Synergy Grant",
       "to": "The ortoq is the discriminating instrument"
     },
     {
@@ -17581,6 +17779,10 @@
     {
       "from": "MOC - ERC Synergy Grant",
       "to": "Voigtlander and Voth measured the relaxation time and reported a mixture"
+    },
+    {
+      "from": "MOC - Entity-shielding and corporate forms",
+      "to": "A merchant's estate abroad is where the Geniza and Guangzhou can be compared"
     },
     {
       "from": "MOC - Entity-shielding and corporate forms",
@@ -18057,6 +18259,10 @@
     {
       "from": "MOC - Ergodicity and the time-ensemble distinction",
       "to": "Bernoulli split Sempronius's cargo by the logarithm and Roy by the probability of disaster"
+    },
+    {
+      "from": "MOC - Ergodicity and the time-ensemble distinction",
+      "to": "Capping interest at the principal is a ruin-barrier device"
     },
     {
       "from": "MOC - Ergodicity and the time-ensemble distinction",
@@ -18820,6 +19026,10 @@
     },
     {
       "from": "MOC - Geniza archives",
+      "to": "A merchant's estate abroad is where the Geniza and Guangzhou can be compared"
+    },
+    {
+      "from": "MOC - Geniza archives",
       "to": "Bodleian Library - the Oxford Genizah fragments"
     },
     {
@@ -19036,6 +19246,10 @@
     },
     {
       "from": "MOC - HistorEE",
+      "to": "A merchant's estate abroad is where the Geniza and Guangzhou can be compared"
+    },
+    {
+      "from": "MOC - HistorEE",
       "to": "A migrated institution collects local names not local forms"
     },
     {
@@ -19096,6 +19310,10 @@
     },
     {
       "from": "MOC - HistorEE",
+      "to": "After 1400 Muslim China documents communal property not partnership"
+    },
+    {
+      "from": "MOC - HistorEE",
       "to": "Agent-borne capital loss clusters in local contracts"
     },
     {
@@ -19153,6 +19371,10 @@
     {
       "from": "MOC - HistorEE",
       "to": "Blind re-coding workflow - operator, coder, application"
+    },
+    {
+      "from": "MOC - HistorEE",
+      "to": "Capping interest at the principal is a ruin-barrier device"
     },
     {
       "from": "MOC - HistorEE",
@@ -19500,11 +19722,19 @@
     },
     {
       "from": "MOC - HistorEE",
+      "to": "Muslim merchants in China - the literature and where it is held"
+    },
+    {
+      "from": "MOC - HistorEE",
       "to": "Musonius's bee dies alone - the Stoic hive argued from the member's ruin"
     },
     {
       "from": "MOC - HistorEE",
       "to": "Naming a partner pledges his wealth trajectory to the company's credit"
+    },
+    {
+      "from": "MOC - HistorEE",
+      "to": "Narrative evidence of practice supports presence never absence"
     },
     {
       "from": "MOC - HistorEE",
@@ -19529,6 +19759,10 @@
     {
       "from": "MOC - HistorEE",
       "to": "Okurasho 1915 - a Finance Ministry survey of mujin with eleven rulebooks"
+    },
+    {
+      "from": "MOC - HistorEE",
+      "to": "Old Uyghur ortok also names co-owners with recorded shares"
     },
     {
       "from": "MOC - HistorEE",
@@ -19816,6 +20050,14 @@
     },
     {
       "from": "MOC - HistorEE",
+      "to": "The Yarkand deeds date a switch from a Chinese-model formulary to an Islamic one"
+    },
+    {
+      "from": "MOC - HistorEE",
+      "to": "The Yuan official-capital ship is a state commenda with an unrecorded loss rule"
+    },
+    {
+      "from": "MOC - HistorEE",
       "to": "The absorbing barrier is a second route to the hypothesis not a sharpening of the first"
     },
     {
@@ -19941,6 +20183,10 @@
     {
       "from": "MOC - HistorEE",
       "to": "The liability characteristics cannot express what Harris found"
+    },
+    {
+      "from": "MOC - HistorEE",
+      "to": "The maritime Muslim channel can carry exposure but not the transmission test"
     },
     {
       "from": "MOC - HistorEE",
@@ -20137,6 +20383,10 @@
     {
       "from": "MOC - HistorEE",
       "to": "Whiggish history of finance names the ascent narrative"
+    },
+    {
+      "from": "MOC - HistorEE",
+      "to": "Yarkand legal documents - Arabic and Old Uyghur deeds under the Qarakhanids"
     },
     {
       "from": "MOC - HistorEE",
@@ -20396,6 +20646,10 @@
     },
     {
       "from": "MOC - Historiography and method",
+      "to": "Narrative evidence of practice supports presence never absence"
+    },
+    {
+      "from": "MOC - Historiography and method",
       "to": "Never let the units slide from instruments to populations"
     },
     {
@@ -20516,6 +20770,10 @@
     },
     {
       "from": "MOC - Historiography and method",
+      "to": "The Yarkand deeds date a switch from a Chinese-model formulary to an Islamic one"
+    },
+    {
+      "from": "MOC - Historiography and method",
       "to": "The ascent narrative is the Jensen error as historiography"
     },
     {
@@ -20557,6 +20815,10 @@
     {
       "from": "MOC - Historiography and method",
       "to": "The liability principle was demoted from rule to maxim"
+    },
+    {
+      "from": "MOC - Historiography and method",
+      "to": "The maritime Muslim channel can carry exposure but not the transmission test"
     },
     {
       "from": "MOC - Historiography and method",
@@ -20676,7 +20938,15 @@
     },
     {
       "from": "MOC - Islamic contract doctrine",
+      "to": "After 1400 Muslim China documents communal property not partnership"
+    },
+    {
+      "from": "MOC - Islamic contract doctrine",
       "to": "Al-Sarakhsi's like one person is a unity of the partners not a legal person"
+    },
+    {
+      "from": "MOC - Islamic contract doctrine",
+      "to": "Capping interest at the principal is a ruin-barrier device"
     },
     {
       "from": "MOC - Islamic contract doctrine",
@@ -21396,6 +21666,10 @@
     },
     {
       "from": "MOC - Risk-sharing vs risk-pricing",
+      "to": "Capping interest at the principal is a ruin-barrier device"
+    },
+    {
+      "from": "MOC - Risk-sharing vs risk-pricing",
       "to": "Castilian doctrine leaves the lost capital with its owner unless a pact shifts it"
     },
     {
@@ -21632,6 +21906,10 @@
     },
     {
       "from": "MOC - Risk-sharing vs risk-pricing",
+      "to": "The Yuan official-capital ship is a state commenda with an unrecorded loss rule"
+    },
+    {
+      "from": "MOC - Risk-sharing vs risk-pricing",
       "to": "The bidding ko transfers from the liquidity-constrained to the liquid"
     },
     {
@@ -21820,6 +22098,10 @@
     },
     {
       "from": "MOC - Silk Road archives",
+      "to": "Muslim merchants in China - the literature and where it is held"
+    },
+    {
+      "from": "MOC - Silk Road archives",
       "to": "NIYA TOCHARIAN - an FP7 fellowship testing Burrow's Tocharian substrate in Niya Prakrit"
     },
     {
@@ -21829,6 +22111,10 @@
     {
       "from": "MOC - Silk Road archives",
       "to": "Old Uyghur contracts - the documentary layer under the ortoq"
+    },
+    {
+      "from": "MOC - Silk Road archives",
+      "to": "Old Uyghur ortok also names co-owners with recorded shares"
     },
     {
       "from": "MOC - Silk Road archives",
@@ -21868,7 +22154,15 @@
     },
     {
       "from": "MOC - Silk Road archives",
+      "to": "The Yarkand deeds date a switch from a Chinese-model formulary to an Islamic one"
+    },
+    {
+      "from": "MOC - Silk Road archives",
       "to": "Toyo Bunko and the Digital Silk Road - the expedition library not the finds"
+    },
+    {
+      "from": "MOC - Silk Road archives",
+      "to": "Yarkand legal documents - Arabic and Old Uyghur deeds under the Qarakhanids"
     },
     {
       "from": "MOC - Source editions",
@@ -21889,6 +22183,10 @@
     {
       "from": "MOC - Source editions",
       "to": "MOC - HistorEE"
+    },
+    {
+      "from": "MOC - Source editions",
+      "to": "Muslim merchants in China - the literature and where it is held"
     },
     {
       "from": "MOC - Source editions",
@@ -21957,6 +22255,10 @@
     {
       "from": "MOC - Source editions",
       "to": "The VOC-EIC digital asymmetry is an access regime not a survival difference"
+    },
+    {
+      "from": "MOC - Source editions",
+      "to": "Yarkand legal documents - Arabic and Old Uyghur deeds under the Qarakhanids"
     },
     {
       "from": "MOC - South Asian archives",
@@ -22225,6 +22527,10 @@
     {
       "from": "MOC - The coding instrument and its rationale",
       "to": "MOC - Historiography and method"
+    },
+    {
+      "from": "MOC - The coding instrument and its rationale",
+      "to": "Narrative evidence of practice supports presence never absence"
     },
     {
       "from": "MOC - The coding instrument and its rationale",
@@ -22883,6 +23189,50 @@
       "to": "The ascent narrative is the Jensen error as historiography"
     },
     {
+      "from": "Muslim merchants in China - the literature and where it is held",
+      "to": "A merchant's estate abroad is where the Geniza and Guangzhou can be compared"
+    },
+    {
+      "from": "Muslim merchants in China - the literature and where it is held",
+      "to": "After 1400 Muslim China documents communal property not partnership"
+    },
+    {
+      "from": "Muslim merchants in China - the literature and where it is held",
+      "to": "Capping interest at the principal is a ruin-barrier device"
+    },
+    {
+      "from": "Muslim merchants in China - the literature and where it is held",
+      "to": "MOC - Chinese archives"
+    },
+    {
+      "from": "Muslim merchants in China - the literature and where it is held",
+      "to": "MOC - Silk Road archives"
+    },
+    {
+      "from": "Muslim merchants in China - the literature and where it is held",
+      "to": "MOC - Source editions"
+    },
+    {
+      "from": "Muslim merchants in China - the literature and where it is held",
+      "to": "Old Uyghur ortok also names co-owners with recorded shares"
+    },
+    {
+      "from": "Muslim merchants in China - the literature and where it is held",
+      "to": "Source editions - New Julfa and the Mongol ortoq"
+    },
+    {
+      "from": "Muslim merchants in China - the literature and where it is held",
+      "to": "The Yuan official-capital ship is a state commenda with an unrecorded loss rule"
+    },
+    {
+      "from": "Muslim merchants in China - the literature and where it is held",
+      "to": "The maritime Muslim channel can carry exposure but not the transmission test"
+    },
+    {
+      "from": "Muslim merchants in China - the literature and where it is held",
+      "to": "Yarkand legal documents - Arabic and Old Uyghur deeds under the Qarakhanids"
+    },
+    {
       "from": "Musonius's bee dies alone - the Stoic hive argued from the member's ruin",
       "to": "Absorbing barrier"
     },
@@ -23069,6 +23419,38 @@
     {
       "from": "Naming a partner pledges his wealth trajectory to the company's credit",
       "to": "The name rule sorts debtors and is not an early form of limited liability"
+    },
+    {
+      "from": "Narrative evidence of practice supports presence never absence",
+      "to": "A shared compilation never licenses an inference to shared practice"
+    },
+    {
+      "from": "Narrative evidence of practice supports presence never absence",
+      "to": "Doctrine, deed and conduct are three layers and the time-average test needs all three"
+    },
+    {
+      "from": "Narrative evidence of practice supports presence never absence",
+      "to": "MOC - HistorEE"
+    },
+    {
+      "from": "Narrative evidence of practice supports presence never absence",
+      "to": "MOC - Historiography and method"
+    },
+    {
+      "from": "Narrative evidence of practice supports presence never absence",
+      "to": "MOC - The coding instrument and its rationale"
+    },
+    {
+      "from": "Narrative evidence of practice supports presence never absence",
+      "to": "The OCR text layer evidences a clause's presence, not its absence"
+    },
+    {
+      "from": "Narrative evidence of practice supports presence never absence",
+      "to": "The Silk Road record is documents and the census codes chronicles"
+    },
+    {
+      "from": "Narrative evidence of practice supports presence never absence",
+      "to": "The maritime Muslim channel can carry exposure but not the transmission test"
     },
     {
       "from": "Natie and kabu-nakama are a convergence pair",
@@ -23784,6 +24166,10 @@
     },
     {
       "from": "Old Uyghur contracts - the documentary layer under the ortoq",
+      "to": "Old Uyghur ortok also names co-owners with recorded shares"
+    },
+    {
+      "from": "Old Uyghur contracts - the documentary layer under the ortoq",
       "to": "Ryukoku University and the Otani collection"
     },
     {
@@ -23804,6 +24190,34 @@
     },
     {
       "from": "Old Uyghur contracts - the documentary layer under the ortoq",
+      "to": "Uyghur leases were written either as a fixed rent or as a crop share"
+    },
+    {
+      "from": "Old Uyghur contracts - the documentary layer under the ortoq",
+      "to": "Yarkand legal documents - Arabic and Old Uyghur deeds under the Qarakhanids"
+    },
+    {
+      "from": "Old Uyghur ortok also names co-owners with recorded shares",
+      "to": "MOC - HistorEE"
+    },
+    {
+      "from": "Old Uyghur ortok also names co-owners with recorded shares",
+      "to": "MOC - Silk Road archives"
+    },
+    {
+      "from": "Old Uyghur ortok also names co-owners with recorded shares",
+      "to": "Old Uyghur contracts - the documentary layer under the ortoq"
+    },
+    {
+      "from": "Old Uyghur ortok also names co-owners with recorded shares",
+      "to": "The Silk Road record is documents and the census codes chronicles"
+    },
+    {
+      "from": "Old Uyghur ortok also names co-owners with recorded shares",
+      "to": "The ortoq is the discriminating instrument"
+    },
+    {
+      "from": "Old Uyghur ortok also names co-owners with recorded shares",
       "to": "Uyghur leases were written either as a fixed rent or as a crop share"
     },
     {
@@ -27252,7 +27666,15 @@
     },
     {
       "from": "Source editions - New Julfa and the Mongol ortoq",
+      "to": "Capping interest at the principal is a ruin-barrier device"
+    },
+    {
+      "from": "Source editions - New Julfa and the Mongol ortoq",
       "to": "MOC - Source editions"
+    },
+    {
+      "from": "Source editions - New Julfa and the Mongol ortoq",
+      "to": "Muslim merchants in China - the literature and where it is held"
     },
     {
       "from": "Source editions - New Julfa and the Mongol ortoq",
@@ -30003,6 +30425,78 @@
       "to": "The published critique never engages absorption"
     },
     {
+      "from": "The Yarkand deeds date a switch from a Chinese-model formulary to an Islamic one",
+      "to": "Divergent arbitrary particulars are the independence diagnostic"
+    },
+    {
+      "from": "The Yarkand deeds date a switch from a Chinese-model formulary to an Islamic one",
+      "to": "Galton's problem"
+    },
+    {
+      "from": "The Yarkand deeds date a switch from a Chinese-model formulary to an Islamic one",
+      "to": "MOC - HistorEE"
+    },
+    {
+      "from": "The Yarkand deeds date a switch from a Chinese-model formulary to an Islamic one",
+      "to": "MOC - Historiography and method"
+    },
+    {
+      "from": "The Yarkand deeds date a switch from a Chinese-model formulary to an Islamic one",
+      "to": "MOC - Silk Road archives"
+    },
+    {
+      "from": "The Yarkand deeds date a switch from a Chinese-model formulary to an Islamic one",
+      "to": "Old Uyghur contracts - the documentary layer under the ortoq"
+    },
+    {
+      "from": "The Yarkand deeds date a switch from a Chinese-model formulary to an Islamic one",
+      "to": "The maritime Muslim channel can carry exposure but not the transmission test"
+    },
+    {
+      "from": "The Yarkand deeds date a switch from a Chinese-model formulary to an Islamic one",
+      "to": "The ortoq is the discriminating instrument"
+    },
+    {
+      "from": "The Yarkand deeds date a switch from a Chinese-model formulary to an Islamic one",
+      "to": "Transmission versus independent recurrence is the load-bearing test"
+    },
+    {
+      "from": "The Yarkand deeds date a switch from a Chinese-model formulary to an Islamic one",
+      "to": "Yarkand legal documents - Arabic and Old Uyghur deeds under the Qarakhanids"
+    },
+    {
+      "from": "The Yuan official-capital ship is a state commenda with an unrecorded loss rule",
+      "to": "Capping interest at the principal is a ruin-barrier device"
+    },
+    {
+      "from": "The Yuan official-capital ship is a state commenda with an unrecorded loss rule",
+      "to": "Galton's problem"
+    },
+    {
+      "from": "The Yuan official-capital ship is a state commenda with an unrecorded loss rule",
+      "to": "Isqa qirad and commenda are a liability-variable triad"
+    },
+    {
+      "from": "The Yuan official-capital ship is a state commenda with an unrecorded loss rule",
+      "to": "MOC - HistorEE"
+    },
+    {
+      "from": "The Yuan official-capital ship is a state commenda with an unrecorded loss rule",
+      "to": "MOC - Risk-sharing vs risk-pricing"
+    },
+    {
+      "from": "The Yuan official-capital ship is a state commenda with an unrecorded loss rule",
+      "to": "Muslim merchants in China - the literature and where it is held"
+    },
+    {
+      "from": "The Yuan official-capital ship is a state commenda with an unrecorded loss rule",
+      "to": "The maritime Muslim channel can carry exposure but not the transmission test"
+    },
+    {
+      "from": "The Yuan official-capital ship is a state commenda with an unrecorded loss rule",
+      "to": "The ortoq is the discriminating instrument"
+    },
+    {
       "from": "The absorbing barrier is a second route to the hypothesis not a sharpening of the first",
       "to": "Absorption without ergodicity economics is just ruin theory"
     },
@@ -31859,6 +32353,54 @@
       "to": "The sea loan is a contingent claim not a loan"
     },
     {
+      "from": "The maritime Muslim channel can carry exposure but not the transmission test",
+      "to": "Divergent arbitrary particulars are the independence diagnostic"
+    },
+    {
+      "from": "The maritime Muslim channel can carry exposure but not the transmission test",
+      "to": "Doctrine, deed and conduct are three layers and the time-average test needs all three"
+    },
+    {
+      "from": "The maritime Muslim channel can carry exposure but not the transmission test",
+      "to": "Galton's problem"
+    },
+    {
+      "from": "The maritime Muslim channel can carry exposure but not the transmission test",
+      "to": "MOC - ERC Synergy Grant"
+    },
+    {
+      "from": "The maritime Muslim channel can carry exposure but not the transmission test",
+      "to": "MOC - HistorEE"
+    },
+    {
+      "from": "The maritime Muslim channel can carry exposure but not the transmission test",
+      "to": "MOC - Historiography and method"
+    },
+    {
+      "from": "The maritime Muslim channel can carry exposure but not the transmission test",
+      "to": "Muslim merchants in China - the literature and where it is held"
+    },
+    {
+      "from": "The maritime Muslim channel can carry exposure but not the transmission test",
+      "to": "Narrative evidence of practice supports presence never absence"
+    },
+    {
+      "from": "The maritime Muslim channel can carry exposure but not the transmission test",
+      "to": "The Afghan corpora show partnership as traces because their archives are a landlord's and a granary's"
+    },
+    {
+      "from": "The maritime Muslim channel can carry exposure but not the transmission test",
+      "to": "The Yarkand deeds date a switch from a Chinese-model formulary to an Islamic one"
+    },
+    {
+      "from": "The maritime Muslim channel can carry exposure but not the transmission test",
+      "to": "The ortoq is the discriminating instrument"
+    },
+    {
+      "from": "The maritime Muslim channel can carry exposure but not the transmission test",
+      "to": "Transmission versus independent recurrence is the load-bearing test"
+    },
+    {
       "from": "The market selection literature is the project's nearest formal neighbour",
       "to": "Absorption without ergodicity economics is just ruin theory"
     },
@@ -32344,6 +32886,10 @@
     },
     {
       "from": "The ortoq is the discriminating instrument",
+      "to": "Capping interest at the principal is a ruin-barrier device"
+    },
+    {
+      "from": "The ortoq is the discriminating instrument",
       "to": "MOC - ERC Synergy Grant"
     },
     {
@@ -32360,7 +32906,19 @@
     },
     {
       "from": "The ortoq is the discriminating instrument",
+      "to": "Old Uyghur ortok also names co-owners with recorded shares"
+    },
+    {
+      "from": "The ortoq is the discriminating instrument",
       "to": "The Silk Road record is documents and the census codes chronicles"
+    },
+    {
+      "from": "The ortoq is the discriminating instrument",
+      "to": "The Yarkand deeds date a switch from a Chinese-model formulary to an Islamic one"
+    },
+    {
+      "from": "The ortoq is the discriminating instrument",
+      "to": "The maritime Muslim channel can carry exposure but not the transmission test"
     },
     {
       "from": "The ortoq is the discriminating instrument",
@@ -34929,6 +35487,26 @@
     {
       "from": "Who answers for a ko member's default was drafted not given",
       "to": "loss_mitigation_forms"
+    },
+    {
+      "from": "Yarkand legal documents - Arabic and Old Uyghur deeds under the Qarakhanids",
+      "to": "Invisible East - an open corpus for the eastern Islamicate documents"
+    },
+    {
+      "from": "Yarkand legal documents - Arabic and Old Uyghur deeds under the Qarakhanids",
+      "to": "MOC - Silk Road archives"
+    },
+    {
+      "from": "Yarkand legal documents - Arabic and Old Uyghur deeds under the Qarakhanids",
+      "to": "MOC - Source editions"
+    },
+    {
+      "from": "Yarkand legal documents - Arabic and Old Uyghur deeds under the Qarakhanids",
+      "to": "Old Uyghur contracts - the documentary layer under the ortoq"
+    },
+    {
+      "from": "Yarkand legal documents - Arabic and Old Uyghur deeds under the Qarakhanids",
+      "to": "The Yarkand deeds date a switch from a Chinese-model formulary to an Islamic one"
     },
     {
       "from": "Yui 1934 - the law of ko and who bears a member's default",

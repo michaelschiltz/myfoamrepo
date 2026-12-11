@@ -25,6 +25,10 @@ University of Oxford, **funded by the European Research Council under Horizon 20
 - **Search by URL**: `invisible-east.org/corpus/?search=["term"]` (a JSON list), with `search_type` (general, exact, regex) and `search_operator` (or, and); subtype filter `filter_fk_document_subtype=N`, Partnership = 10. Searches metadata, summaries, transcriptions, translations and tags. Parameters read from the site's code at `github.com/invisibleeast/invisible-east-website` (`django/corpus/views.py`).
 - **Rate-limited** (HTTP 429): space the queries.
 
+## Khotan and Yarkand — added 2026-12-11
+
+Checked for the Muslim-merchants-in-China question. **Two parts of the corpus lie inside present-day China**: the two Judaeo-Persian letters of Jewish merchants from Dandan-Uiliq near Khotan, around 790 (BL Or.8212/166 and BH1-19; Zhang Zhan 2022–23, Zotero `6VA5GKS3`, with "his three shares" and "my profit and loss"), and the Yarkand legal documents in Arabic and Old Uyghur — [[Yarkand legal documents - Arabic and Old Uyghur deeds under the Qarakhanids]]. **Neither touches the Guangzhou–Quanzhou channel, and the corpus holds no partnership contract** (the check of 8 October 2026 stands).
+
 ## Links
 
 - [[MOC - Silk Road archives]]
@@ -33,6 +37,8 @@ University of Oxford, **funded by the European Research Council under Horizon 20
 - [[DHARMA - an ERC Synergy project that produced a TEI corpus of inscriptions]]
 - [[MOC - ERC Synergy Grant]]
 - [[The Afghan corpora show partnership as traces because their archives are a landlord's and a granary's]]
+- [[Yarkand legal documents - Arabic and Old Uyghur deeds under the Qarakhanids]]
+- [[The maritime Muslim channel can carry exposure but not the transmission test]]
 
 ## Source
 

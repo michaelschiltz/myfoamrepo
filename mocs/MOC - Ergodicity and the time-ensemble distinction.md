@@ -192,3 +192,7 @@ Hubbed at [[MOC - Defending the ergodicity claim]]; listed here because the sour
 - [[A common shock defeats the pool through its mean loading and the cross-section through its dispersion]] — stub; the Objective 1–3 link as a contrast, not a shared mechanism
 - [[Naming a partner pledges his wealth trajectory to the company's credit]] — the name rule as an allocation of ruin exposure, deal by deal; a stake cap facing creditors and a subsistence floor facing partners
 - [[The name rule sorts debtors and is not an early form of limited liability]] — no limited liability up to a stake: attribution of debt by the name, so ruin exposure is allocated per instrument, not by status
+
+## Added 2026-12-11 — Muslim merchants in China
+
+- [[Capping interest at the principal is a ruin-barrier device]] — a ceiling on multiplicative debt growth; the barrier route

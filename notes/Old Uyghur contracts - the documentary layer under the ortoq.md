@@ -26,6 +26,8 @@ status: seed
 
 **It also bears on the caravan row.** `caravan_partnership` is uncoded because its modern sources are unreadable; **this is a body of readable, edited, typed contracts from the trade's own region**, though from settled oasis society rather than from caravans. ⚠️ Whether any SUK type is a trading partnership was not established.
 
+**Added 11 December 2026.** Vér 2021 finds *ortok* in Turfan records of jointly held farmland and vineyards, with shares, and an *ortokluk* member as borrower in a Mongol-period ruby loan — [[Old Uyghur ortok also names co-owners with recorded shares]]. Also relevant from the same sweep: Huo Cunfu 2004 on Uyghur loan contracts from Turfan (`KS6FBZ65`), Keskin 2021 on eight loan-contract fragments (`VXBY56C9`), Matsui 2009 on Mongol globalism in the Uyghur and Mongol documents (`J4WJTQAL`).
+
 ## Links
 
 - [[MOC - Silk Road archives]]
@@ -35,6 +37,8 @@ status: seed
 - [[Ryukoku University and the Otani collection]]
 - [[The Afghan corpora show partnership as traces because their archives are a landlord's and a granary's]]
 - [[Uyghur leases were written either as a fixed rent or as a crop share]]
+- [[Old Uyghur ortok also names co-owners with recorded shares]]
+- [[Yarkand legal documents - Arabic and Old Uyghur deeds under the Qarakhanids]]
 
 ## Source
 

@@ -448,3 +448,16 @@ Project hub for the book. Atomic notes hang off both this project MOC and a them
 - [[The Anatomy five are descriptive categories of modern corporate law]]
 - [[The corporate components generalise expectations in time, socially and in substance]]
 - [[Coding categories and their legitimation literature]]
+
+## Notes — Muslim merchants in China sweep (2026-12-11)
+
+- [[Muslim merchants in China - the literature and where it is held]] — reference note; Zotero `3BPEC88F`, Undermind workspace
+- [[The maritime Muslim channel can carry exposure but not the transmission test]] — contact documented, contracts not; no row
+- [[The Yarkand deeds date a switch from a Chinese-model formulary to an Islamic one]] — transmission documented at the level of the deed
+- [[Narrative evidence of practice supports presence never absence]] — proposed evidence class, for MS to rule
+- [[The Yuan official-capital ship is a state commenda with an unrecorded loss rule]]
+- [[Capping interest at the principal is a ruin-barrier device]]
+- [[Old Uyghur ortok also names co-owners with recorded shares]]
+- [[A merchant's estate abroad is where the Geniza and Guangzhou can be compared]]
+- [[After 1400 Muslim China documents communal property not partnership]]
+- [[Yarkand legal documents - Arabic and Old Uyghur deeds under the Qarakhanids]] — reference note

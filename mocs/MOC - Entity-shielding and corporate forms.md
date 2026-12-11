@@ -166,3 +166,7 @@ Thematic hub for the corporate-form apparatus: asset-partitioning, identity-wrap
 
 - [[Suretyship alone separates the mufawada from the inan partnership]] — owner shielding produced by withholding a term: the *ʿinān* partner is no surety, so the creditor takes only the partner who contracted
 - [[Al-Sarakhsi's like one person is a unity of the partners not a legal person]] — the phrase is no evidence for juristic personality and none against it; the text does not reach entity shielding (`AP1` `.NR`)
+
+## Added 2026-12-11 — Muslim merchants in China
+
+- [[A merchant's estate abroad is where the Geniza and Guangzhou can be compared]] — partitioning against the sovereign's claim
