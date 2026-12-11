@@ -135,3 +135,4 @@ Regional hub, the fourth non-European pass, linked from the country table of [[M
 - [[Muslim merchants in China - the literature and where it is held]] — Zotero `3BPEC88F`
 - [[The maritime Muslim channel can carry exposure but not the transmission test]]
 - [[After 1400 Muslim China documents communal property not partnership]] — mosque congregations as property-holding bodies; candidate comparator for `shenhui_gu`
+- [[Kashgar Contractual Documents Collection - Xinjiang deeds with a merchant household's archive]] — 788 Xinjiang deeds; a partnership quittance; Jarring caravan contracts

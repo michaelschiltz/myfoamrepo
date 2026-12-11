@@ -296,6 +296,7 @@ digraph vault {
   "Kaijogin is one Nagasaki custom written in three formularies" [fillcolor="#e6ab02", fontcolor=white, shape=ellipse];
   "Kamer van Assurantie en Averij - Amsterdam" [fillcolor="#66a61e", fontcolor=white, shape=ellipse];
   "Kansallisarkisto - Finland" [fillcolor="#66a61e", fontcolor=white, shape=ellipse];
+  "Kashgar Contractual Documents Collection - Xinjiang deeds with a merchant household's archive" [fillcolor="#66a61e", fontcolor=white, shape=ellipse];
   "Kelly 2026 on the mechanisms of historical persistence" [fillcolor="#7570b3", fontcolor=white, shape=ellipse];
   "Kuran's brake is a refusal of immortal entities" [fillcolor="#e6ab02", fontcolor=white, shape=ellipse];
   "Kuyud-i Kadime Arsivi - Ankara" [fillcolor="#66a61e", fontcolor=white, shape=ellipse];
@@ -1077,6 +1078,7 @@ digraph vault {
   "Adamou Berman and Peters 2026 on the two growth rates" -> "The 2026 Phil Trans A theme issue on ergodicity breaking";
   "Adamou Berman and Peters 2026 on the two growth rates" -> "The ascent narrative is the Jensen error as historiography";
   "Adamou Berman and Peters 2026 on the two growth rates" -> "The time-average growth rate from cross-sections is a licensed space-for-time step";
+  "After 1400 Muslim China documents communal property not partnership" -> "Kashgar Contractual Documents Collection - Xinjiang deeds with a merchant household's archive";
   "After 1400 Muslim China documents communal property not partnership" -> "MOC - Chinese archives";
   "After 1400 Muslim China documents communal property not partnership" -> "MOC - HistorEE";
   "After 1400 Muslim China documents communal property not partnership" -> "MOC - Islamic contract doctrine";
@@ -3115,6 +3117,15 @@ digraph vault {
   "Kansallisarkisto - Finland" -> "MOC - Nordic archives";
   "Kansallisarkisto - Finland" -> "Nordic archives online - the access layers";
   "Kansallisarkisto - Finland" -> "Riksarkivet Sweden - the national archives and the AI lab";
+  "Kashgar Contractual Documents Collection - Xinjiang deeds with a merchant household's archive" -> "After 1400 Muslim China documents communal property not partnership";
+  "Kashgar Contractual Documents Collection - Xinjiang deeds with a merchant household's archive" -> "Doctrine, deed and conduct are three layers and the time-average test needs all three";
+  "Kashgar Contractual Documents Collection - Xinjiang deeds with a merchant household's archive" -> "MOC - Chinese archives";
+  "Kashgar Contractual Documents Collection - Xinjiang deeds with a merchant household's archive" -> "MOC - Silk Road archives";
+  "Kashgar Contractual Documents Collection - Xinjiang deeds with a merchant household's archive" -> "MOC - Source editions";
+  "Kashgar Contractual Documents Collection - Xinjiang deeds with a merchant household's archive" -> "Muslim merchants in China - the literature and where it is held";
+  "Kashgar Contractual Documents Collection - Xinjiang deeds with a merchant household's archive" -> "Old Uyghur contracts - the documentary layer under the ortoq";
+  "Kashgar Contractual Documents Collection - Xinjiang deeds with a merchant household's archive" -> "The Afghan corpora show partnership as traces because their archives are a landlord's and a granary's";
+  "Kashgar Contractual Documents Collection - Xinjiang deeds with a merchant household's archive" -> "The maritime Muslim channel can carry exposure but not the transmission test";
   "Kelly 2026 on the mechanisms of historical persistence" -> "A common shock defeats the pool through its mean loading and the cross-section through its dispersion";
   "Kelly 2026 on the mechanisms of historical persistence" -> "A long-horizon persistence coefficient bounds no relaxation time";
   "Kelly 2026 on the mechanisms of historical persistence" -> "Common shocks leave the cross-section a single realisation";
@@ -3338,6 +3349,7 @@ digraph vault {
   "MOC - Chinese archives" -> "Guild stele inscriptions - the huiguan's surviving record";
   "MOC - Chinese archives" -> "Handoff - the non-European archive survey";
   "MOC - Chinese archives" -> "Huizhou documents - the largest private contract corpus";
+  "MOC - Chinese archives" -> "Kashgar Contractual Documents Collection - Xinjiang deeds with a merchant household's archive";
   "MOC - Chinese archives" -> "Leiden University Library - the Kong Koan archive of Batavia";
   "MOC - Chinese archives" -> "MOC - Acquisitions and the antiquarian trade";
   "MOC - Chinese archives" -> "MOC - Digitisation and text recognition";
@@ -3990,6 +4002,7 @@ digraph vault {
   "MOC - HistorEE" -> "Isqa qirad and commenda are a liability-variable triad";
   "MOC - HistorEE" -> "Isqa reading list to acquire";
   "MOC - HistorEE" -> "Jensen gap";
+  "MOC - HistorEE" -> "Kashgar Contractual Documents Collection - Xinjiang deeds with a merchant household's archive";
   "MOC - HistorEE" -> "Le Bris Goetzmann Pouget 2023 on convergent evolution toward the joint-stock company";
   "MOC - HistorEE" -> "Legal scaffolding gives a pool collective properties it does not yet own";
   "MOC - HistorEE" -> "Legal violence is the weapon of the militarily insufficient";
@@ -4592,6 +4605,7 @@ digraph vault {
   "MOC - Silk Road archives" -> "IDP - the digital reunification of a dispersed archive";
   "MOC - Silk Road archives" -> "Institute of Oriental Manuscripts - St Petersburg";
   "MOC - Silk Road archives" -> "Invisible East - an open corpus for the eastern Islamicate documents";
+  "MOC - Silk Road archives" -> "Kashgar Contractual Documents Collection - Xinjiang deeds with a merchant household's archive";
   "MOC - Silk Road archives" -> "MOC - Acquisitions and the antiquarian trade";
   "MOC - Silk Road archives" -> "MOC - Chinese archives";
   "MOC - Silk Road archives" -> "MOC - Digitisation and text recognition";

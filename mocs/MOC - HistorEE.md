@@ -461,3 +461,4 @@ Project hub for the book. Atomic notes hang off both this project MOC and a them
 - [[A merchant's estate abroad is where the Geniza and Guangzhou can be compared]]
 - [[After 1400 Muslim China documents communal property not partnership]]
 - [[Yarkand legal documents - Arabic and Old Uyghur deeds under the Qarakhanids]] — reference note
+- [[Kashgar Contractual Documents Collection - Xinjiang deeds with a merchant household's archive]] — 788 Xinjiang deeds; a partnership quittance; Jarring caravan contracts

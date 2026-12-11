@@ -6,9 +6,9 @@
 
 |                                                    | count |
 |----------------------------------------------------|------:|
-| Notes in `notes/`                                  |   705 |
+| Notes in `notes/`                                  |   706 |
 | of which `permanent` (arguments)                   |   326 |
-| of which `reference` (archives, editions, tooling) |   328 |
+| of which `reference` (archives, editions, tooling) |   329 |
 | of which `source` (literature)                     |    51 |
 | Maps of Content in `mocs/`                         |    29 |
 

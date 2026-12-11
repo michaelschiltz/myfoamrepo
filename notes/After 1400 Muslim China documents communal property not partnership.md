@@ -25,8 +25,11 @@ status: seed
 - **Not a partnership row.** Shared ownership is not evidence of a particular Islamic partnership.
 - **Keep three things apart when coding**: a documented *waqf*, congregational property, and income set aside for a purpose whose legal status is unclear.
 
+**Added later the same day.** A partnership document does exist after all, in the Kashgar collection: a 1950s quittance closing a joint butchery business, inside a merchant household's archive of fifty documents — [[Kashgar Contractual Documents Collection - Xinjiang deeds with a merchant household's archive]]. The Jarring Collection holds caravan contracts. The headline holds for the literature, not for the archives.
+
 ## Links
 
+- [[Kashgar Contractual Documents Collection - Xinjiang deeds with a merchant household's archive]]
 - [[The waqf and the nación flamenca diverge only at legal personality]]
 - [[The waqf partition converts absence into refusal]]
 - [[Taiwan Shiho - the colonial survey of Chinese associations and shares]]

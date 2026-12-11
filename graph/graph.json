@@ -329,7 +329,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "After 1400 Muslim China documents communal property not partnership",
-      "value": 12,
+      "value": 15,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -1607,7 +1607,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Doctrine, deed and conduct are three layers and the time-average test needs all three",
-      "value": 31,
+      "value": 32,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -2656,6 +2656,15 @@
       "shape": "dot"
     },
     {
+      "id": "Kashgar Contractual Documents Collection - Xinjiang deeds with a merchant household's archive",
+      "type": "reference",
+      "group": "reference",
+      "label": "Kashgar Contractual Documents Collection - Xinjiang deeds with a merchant household's archive",
+      "value": 15,
+      "color": "#66a61e",
+      "shape": "dot"
+    },
+    {
       "id": "Kelly 2026 on the mechanisms of historical persistence",
       "type": "source",
       "group": "source",
@@ -3029,7 +3038,7 @@
       "type": "reference",
       "group": "reference",
       "label": "Muslim merchants in China - the literature and where it is held",
-      "value": 21,
+      "value": 22,
       "color": "#66a61e",
       "shape": "dot"
     },
@@ -3335,7 +3344,7 @@
       "type": "reference",
       "group": "reference",
       "label": "Old Uyghur contracts - the documentary layer under the ortoq",
-      "value": 27,
+      "value": 28,
       "color": "#66a61e",
       "shape": "dot"
     },
@@ -4685,7 +4694,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "The Afghan corpora show partnership as traces because their archives are a landlord's and a granary's",
-      "value": 24,
+      "value": 25,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -5531,7 +5540,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "The maritime Muslim channel can carry exposure but not the transmission test",
-      "value": 30,
+      "value": 31,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -6377,7 +6386,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - Chinese archives",
-      "value": 86,
+      "value": 88,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -6485,7 +6494,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - HistorEE",
-      "value": 716,
+      "value": 717,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -6566,7 +6575,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - Silk Road archives",
-      "value": 67,
+      "value": 69,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -6575,7 +6584,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - Source editions",
-      "value": 61,
+      "value": 62,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -7995,6 +8004,10 @@
     {
       "from": "Adamou Berman and Peters 2026 on the two growth rates",
       "to": "The time-average growth rate from cross-sections is a licensed space-for-time step"
+    },
+    {
+      "from": "After 1400 Muslim China documents communal property not partnership",
+      "to": "Kashgar Contractual Documents Collection - Xinjiang deeds with a merchant household's archive"
     },
     {
       "from": "After 1400 Muslim China documents communal property not partnership",
@@ -16149,6 +16162,42 @@
       "to": "Riksarkivet Sweden - the national archives and the AI lab"
     },
     {
+      "from": "Kashgar Contractual Documents Collection - Xinjiang deeds with a merchant household's archive",
+      "to": "After 1400 Muslim China documents communal property not partnership"
+    },
+    {
+      "from": "Kashgar Contractual Documents Collection - Xinjiang deeds with a merchant household's archive",
+      "to": "Doctrine, deed and conduct are three layers and the time-average test needs all three"
+    },
+    {
+      "from": "Kashgar Contractual Documents Collection - Xinjiang deeds with a merchant household's archive",
+      "to": "MOC - Chinese archives"
+    },
+    {
+      "from": "Kashgar Contractual Documents Collection - Xinjiang deeds with a merchant household's archive",
+      "to": "MOC - Silk Road archives"
+    },
+    {
+      "from": "Kashgar Contractual Documents Collection - Xinjiang deeds with a merchant household's archive",
+      "to": "MOC - Source editions"
+    },
+    {
+      "from": "Kashgar Contractual Documents Collection - Xinjiang deeds with a merchant household's archive",
+      "to": "Muslim merchants in China - the literature and where it is held"
+    },
+    {
+      "from": "Kashgar Contractual Documents Collection - Xinjiang deeds with a merchant household's archive",
+      "to": "Old Uyghur contracts - the documentary layer under the ortoq"
+    },
+    {
+      "from": "Kashgar Contractual Documents Collection - Xinjiang deeds with a merchant household's archive",
+      "to": "The Afghan corpora show partnership as traces because their archives are a landlord's and a granary's"
+    },
+    {
+      "from": "Kashgar Contractual Documents Collection - Xinjiang deeds with a merchant household's archive",
+      "to": "The maritime Muslim channel can carry exposure but not the transmission test"
+    },
+    {
       "from": "Kelly 2026 on the mechanisms of historical persistence",
       "to": "A common shock defeats the pool through its mean loading and the cross-section through its dispersion"
     },
@@ -17039,6 +17088,10 @@
     {
       "from": "MOC - Chinese archives",
       "to": "Huizhou documents - the largest private contract corpus"
+    },
+    {
+      "from": "MOC - Chinese archives",
+      "to": "Kashgar Contractual Documents Collection - Xinjiang deeds with a merchant household's archive"
     },
     {
       "from": "MOC - Chinese archives",
@@ -19650,6 +19703,10 @@
     },
     {
       "from": "MOC - HistorEE",
+      "to": "Kashgar Contractual Documents Collection - Xinjiang deeds with a merchant household's archive"
+    },
+    {
+      "from": "MOC - HistorEE",
       "to": "Le Bris Goetzmann Pouget 2023 on convergent evolution toward the joint-stock company"
     },
     {
@@ -22055,6 +22112,10 @@
     {
       "from": "MOC - Silk Road archives",
       "to": "Invisible East - an open corpus for the eastern Islamicate documents"
+    },
+    {
+      "from": "MOC - Silk Road archives",
+      "to": "Kashgar Contractual Documents Collection - Xinjiang deeds with a merchant household's archive"
     },
     {
       "from": "MOC - Silk Road archives",

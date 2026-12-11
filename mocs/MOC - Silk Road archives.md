@@ -112,3 +112,4 @@ Hub for the Inner Asian documentary material, linked from the country table of [
 - [[The Yarkand deeds date a switch from a Chinese-model formulary to an Islamic one]]
 - [[Old Uyghur ortok also names co-owners with recorded shares]] — bears on the open question whether any Uyghur contract is an *ortoq* contract
 - [[Muslim merchants in China - the literature and where it is held]]
+- [[Kashgar Contractual Documents Collection - Xinjiang deeds with a merchant household's archive]] — 788 Xinjiang deeds; a partnership quittance; Jarring caravan contracts
