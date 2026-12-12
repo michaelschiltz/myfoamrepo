@@ -471,3 +471,9 @@ Project hub for the book. Atomic notes hang off both this project MOC and a them
 ## Added 2026-12-12 (iii) — the Batavia ranking disputes read to their end
 
 - [[The insolvent Company servant's estate followed him to his home chamber]] — the 1764 and 1766 rulings; the Heren XVII's order still unread
+
+## Added 2026-12-13 — HistorEE_models: calibrated jumps and the literature check
+
+- [[Lumpy loss alone closes the labour partner's share of loss at sea]] — at equal mean, outright loss closes the agent-loss region at every σ tested
+- [[Premiums overstate the total-loss hazard about threefold]] — Antwerp 1562–63 claims against premiums
+- [[No prior work runs historical loss rules through simulated survival]] — the precedents, the rival account (Williamson), and the claim as it can be made

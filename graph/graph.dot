@@ -320,6 +320,7 @@ digraph vault {
   "Lloyd's and the marine insurance records" [fillcolor="#66a61e", fontcolor=white, shape=ellipse];
   "Lock-in and outcome-coupling are distinct bindings" [fillcolor="#e6ab02", fontcolor=white, shape=ellipse];
   "Loghi - the KNAW-Nationaal Archief HTR pipeline" [fillcolor="#66a61e", fontcolor=white, shape=ellipse];
+  "Lumpy loss alone closes the labour partner's share of loss at sea" [fillcolor="#e6ab02", fontcolor=white, shape=ellipse];
   "MICOLL - Padua ERC tracing commercial-law terms is a transmission control not a rival" [fillcolor="#66a61e", fontcolor=white, shape=ellipse];
   "Maharashtra State Archives - the Peshwa Daftar" [fillcolor="#66a61e", fontcolor=white, shape=ellipse];
   "Maimonides divides partnership loss by head and al-Sarakhsi by capital" [fillcolor="#e6ab02", fontcolor=white, shape=ellipse];
@@ -367,6 +368,7 @@ digraph vault {
   "Naviganti - Latin Christendom rejected the sea loan too" [fillcolor="#e6ab02", fontcolor=white, shape=ellipse];
   "Naviganti delayed the priced premium it is credited with dating" [fillcolor="#e6ab02", fontcolor=white, shape=ellipse];
   "Never let the units slide from instruments to populations" [fillcolor="#666666", fontcolor=white, shape=ellipse];
+  "No prior work runs historical loss rules through simulated survival" [fillcolor="#e6ab02", fontcolor=white, shape=ellipse];
   "No security secures against the peril" [fillcolor="#e6ab02", fontcolor=white, shape=ellipse];
   "Non-ergodicity collapses the likelihood ratio on outcomes" [fillcolor="#e6ab02", fontcolor=white, shape=ellipse];
   "Noord-Hollands Archief - Haarlem" [fillcolor="#66a61e", fontcolor=white, shape=ellipse];
@@ -406,6 +408,7 @@ digraph vault {
   "Pooling's sign is set by the correlation of its baskets" [fillcolor="#e6ab02", fontcolor=white, shape=ellipse];
   "Practice answers the problem as posed and the proof says which problem that was" [fillcolor="#e6ab02", fontcolor=white, shape=ellipse];
   "Prefectural and municipal archives - the monjokan network" [fillcolor="#66a61e", fontcolor=white, shape=ellipse];
+  "Premiums overstate the total-loss hazard about threefold" [fillcolor="#e6ab02", fontcolor=white, shape=ellipse];
   "Preservation-grade overhead scanners - Zeutschel and i2S" [fillcolor="#66a61e", fontcolor=white, shape=ellipse];
   "Pricing is orthogonal to mitigation mechanism not a stage of it" [fillcolor="#e6ab02", fontcolor=white, shape=ellipse];
   "Pricing risk does not remove it" [fillcolor="#e6ab02", fontcolor=white, shape=ellipse];
@@ -3300,6 +3303,16 @@ digraph vault {
   "Loghi - the KNAW-Nationaal Archief HTR pipeline" -> "Open-source HTR stack - eScriptorium Kraken Loghi";
   "Loghi - the KNAW-Nationaal Archief HTR pipeline" -> "Transkribus - managed HTR platform";
   "Loghi - the KNAW-Nationaal Archief HTR pipeline" -> "VOC digital corpus - what is online and on what terms";
+  "Lumpy loss alone closes the labour partner's share of loss at sea" -> "An absorbing barrier breaks ergodicity by construction";
+  "Lumpy loss alone closes the labour partner's share of loss at sea" -> "Isqa qirad and commenda are a liability-variable triad";
+  "Lumpy loss alone closes the labour partner's share of loss at sea" -> "MOC - Ergodicity and the time-ensemble distinction";
+  "Lumpy loss alone closes the labour partner's share of loss at sea" -> "MOC - HistorEE";
+  "Lumpy loss alone closes the labour partner's share of loss at sea" -> "MOC - Risk-sharing vs risk-pricing";
+  "Lumpy loss alone closes the labour partner's share of loss at sea" -> "No prior work runs historical loss rules through simulated survival";
+  "Lumpy loss alone closes the labour partner's share of loss at sea" -> "Pooling pays only where ventures grow on average";
+  "Lumpy loss alone closes the labour partner's share of loss at sea" -> "Pooling's sign is set by the correlation of its baskets";
+  "Lumpy loss alone closes the labour partner's share of loss at sea" -> "Premiums overstate the total-loss hazard about threefold";
+  "Lumpy loss alone closes the labour partner's share of loss at sea" -> "The isqa refuses the agent's shield";
   "MICOLL - Padua ERC tracing commercial-law terms is a transmission control not a rival" -> "Homoplasy is the finding not the noise";
   "MICOLL - Padua ERC tracing commercial-law terms is a transmission control not a rival" -> "MOC - ERC Synergy Grant";
   "MICOLL - Padua ERC tracing commercial-law terms is a transmission control not a rival" -> "MOC - Historiography and method";
@@ -4054,6 +4067,7 @@ digraph vault {
   "MOC - HistorEE" -> "Le Bris Goetzmann Pouget 2023 on convergent evolution toward the joint-stock company";
   "MOC - HistorEE" -> "Legal scaffolding gives a pool collective properties it does not yet own";
   "MOC - HistorEE" -> "Legal violence is the weapon of the militarily insufficient";
+  "MOC - HistorEE" -> "Lumpy loss alone closes the labour partner's share of loss at sea";
   "MOC - HistorEE" -> "MOC - Defending the ergodicity claim";
   "MOC - HistorEE" -> "MOC - Entity-shielding and corporate forms";
   "MOC - HistorEE" -> "MOC - Ergodicity and the time-ensemble distinction";
@@ -4076,6 +4090,7 @@ digraph vault {
   "MOC - HistorEE" -> "Natie and kabu-nakama are a convergence pair";
   "MOC - HistorEE" -> "Natie is a false cognate";
   "MOC - HistorEE" -> "Naviganti - Latin Christendom rejected the sea loan too";
+  "MOC - HistorEE" -> "No prior work runs historical loss rules through simulated survival";
   "MOC - HistorEE" -> "Non-ergodicity collapses the likelihood ratio on outcomes";
   "MOC - HistorEE" -> "Of Taleb's accounts of dietary law only the minority rule is a mechanism";
   "MOC - HistorEE" -> "Okurasho 1915 - a Finance Ministry survey of mujin with eleven rulebooks";
@@ -4093,6 +4108,7 @@ digraph vault {
   "MOC - HistorEE" -> "Pooling pays only where ventures grow on average";
   "MOC - HistorEE" -> "Pooling raises the rate and individuation draws the boundary";
   "MOC - HistorEE" -> "Practice answers the problem as posed and the proof says which problem that was";
+  "MOC - HistorEE" -> "Premiums overstate the total-loss hazard about threefold";
   "MOC - HistorEE" -> "Pricing risk does not remove it";
   "MOC - HistorEE" -> "Primary against secondary coding workflow - three arms, reveal, application";
   "MOC - HistorEE" -> "Pure multiplicative dynamics are permutation-invariant";
@@ -5114,6 +5130,12 @@ digraph vault {
   "Never let the units slide from instruments to populations" -> "The qirad's antecedents are Sasanian not Sogdian";
   "Never let the units slide from instruments to populations" -> "The theory predicts recurrence not independent origins";
   "Never let the units slide from instruments to populations" -> "The western family needs only plausible common descent not proven genealogy";
+  "No prior work runs historical loss rules through simulated survival" -> "Glaeser and Scheinkman 1998 on interest restrictions as social insurance";
+  "No prior work runs historical loss rules through simulated survival" -> "Lumpy loss alone closes the labour partner's share of loss at sea";
+  "No prior work runs historical loss rules through simulated survival" -> "MOC - Defending the ergodicity claim";
+  "No prior work runs historical loss rules through simulated survival" -> "MOC - HistorEE";
+  "No prior work runs historical loss rules through simulated survival" -> "MOC - Historiography and method";
+  "No prior work runs historical loss rules through simulated survival" -> "Rubin 2009 on the interest ban as a curb on overborrowing under Church insurance";
   "No security secures against the peril" -> "A difference between coded forms is a difference of evidence, vocabulary or form";
   "No security secures against the peril" -> "Bottomry separates from the sea loan on recourse not on collateral";
   "No security secures against the peril" -> "Genoese notaries drafted the commenda as equity and Catalan notaries as credit";
@@ -5462,6 +5484,11 @@ digraph vault {
   "Prefectural and municipal archives - the monjokan network" -> "Rijksarchief in Belgie - the state archives network";
   "Prefectural and municipal archives - the monjokan network" -> "Tokyo Metropolitan Archives - the Edo town office and the shichibu tsumikin";
   "Prefectural and municipal archives - the monjokan network" -> "Toyonaka City - the Chokoji-mura documents";
+  "Premiums overstate the total-loss hazard about threefold" -> "A concealed premium is evidence about the notary not about the price";
+  "Premiums overstate the total-loss hazard about threefold" -> "Insurance is a split-off from the sea loan not a coordinate mechanism";
+  "Premiums overstate the total-loss hazard about threefold" -> "Lumpy loss alone closes the labour partner's share of loss at sea";
+  "Premiums overstate the total-loss hazard about threefold" -> "MOC - HistorEE";
+  "Premiums overstate the total-loss hazard about threefold" -> "MOC - Risk-sharing vs risk-pricing";
   "Preservation-grade overhead scanners - Zeutschel and i2S" -> "Desktop and portable capture - CZUR and ScanTent";
   "Preservation-grade overhead scanners - Zeutschel and i2S" -> "MOC - Digitisation and text recognition";
   "Preservation-grade overhead scanners - Zeutschel and i2S" -> "Robotic V-cradle book scanners - Treventus and Qidenus";

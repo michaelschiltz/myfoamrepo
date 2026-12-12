@@ -41,7 +41,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "A concealed premium is evidence about the notary not about the price",
-      "value": 19,
+      "value": 20,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -392,7 +392,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "An absorbing barrier breaks ergodicity by construction",
-      "value": 73,
+      "value": 74,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -2111,7 +2111,7 @@
       "type": "source",
       "group": "source",
       "label": "Glaeser and Scheinkman 1998 on interest restrictions as social insurance",
-      "value": 23,
+      "value": 24,
       "color": "#7570b3",
       "shape": "dot"
     },
@@ -2489,7 +2489,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Insurance is a split-off from the sea loan not a coordinate mechanism",
-      "value": 17,
+      "value": 18,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -2516,7 +2516,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Isqa qirad and commenda are a liability-variable triad",
-      "value": 37,
+      "value": 38,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -2869,6 +2869,15 @@
       "label": "Loghi - the KNAW-Nationaal Archief HTR pipeline",
       "value": 17,
       "color": "#66a61e",
+      "shape": "dot"
+    },
+    {
+      "id": "Lumpy loss alone closes the labour partner's share of loss at sea",
+      "type": "permanent",
+      "group": "seed",
+      "label": "Lumpy loss alone closes the labour partner's share of loss at sea",
+      "value": 14,
+      "color": "#e6ab02",
       "shape": "dot"
     },
     {
@@ -3295,6 +3304,15 @@
       "shape": "dot"
     },
     {
+      "id": "No prior work runs historical loss rules through simulated survival",
+      "type": "permanent",
+      "group": "seed",
+      "label": "No prior work runs historical loss rules through simulated survival",
+      "value": 9,
+      "color": "#e6ab02",
+      "shape": "dot"
+    },
+    {
       "id": "No security secures against the peril",
       "type": "permanent",
       "group": "seed",
@@ -3605,7 +3623,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Pooling pays only where ventures grow on average",
-      "value": 18,
+      "value": 19,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -3623,7 +3641,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Pooling's sign is set by the correlation of its baskets",
-      "value": 70,
+      "value": 71,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -3643,6 +3661,15 @@
       "label": "Prefectural and municipal archives - the monjokan network",
       "value": 9,
       "color": "#66a61e",
+      "shape": "dot"
+    },
+    {
+      "id": "Premiums overstate the total-loss hazard about threefold",
+      "type": "permanent",
+      "group": "seed",
+      "label": "Premiums overstate the total-loss hazard about threefold",
+      "value": 8,
+      "color": "#e6ab02",
       "shape": "dot"
     },
     {
@@ -3983,7 +4010,7 @@
       "type": "source",
       "group": "source",
       "label": "Rubin 2009 on the interest ban as a curb on overborrowing under Church insurance",
-      "value": 25,
+      "value": 26,
       "color": "#7570b3",
       "shape": "dot"
     },
@@ -5522,7 +5549,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "The isqa refuses the agent's shield",
-      "value": 40,
+      "value": 41,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -6458,7 +6485,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - Defending the ergodicity claim",
-      "value": 153,
+      "value": 154,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -6503,7 +6530,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - Ergodicity and the time-ensemble distinction",
-      "value": 261,
+      "value": 262,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -6548,7 +6575,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - HistorEE",
-      "value": 726,
+      "value": 732,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -6557,7 +6584,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - Historiography and method",
-      "value": 301,
+      "value": 302,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -6620,7 +6647,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - Risk-sharing vs risk-pricing",
-      "value": 254,
+      "value": 256,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -16924,6 +16951,46 @@
       "to": "VOC digital corpus - what is online and on what terms"
     },
     {
+      "from": "Lumpy loss alone closes the labour partner's share of loss at sea",
+      "to": "An absorbing barrier breaks ergodicity by construction"
+    },
+    {
+      "from": "Lumpy loss alone closes the labour partner's share of loss at sea",
+      "to": "Isqa qirad and commenda are a liability-variable triad"
+    },
+    {
+      "from": "Lumpy loss alone closes the labour partner's share of loss at sea",
+      "to": "MOC - Ergodicity and the time-ensemble distinction"
+    },
+    {
+      "from": "Lumpy loss alone closes the labour partner's share of loss at sea",
+      "to": "MOC - HistorEE"
+    },
+    {
+      "from": "Lumpy loss alone closes the labour partner's share of loss at sea",
+      "to": "MOC - Risk-sharing vs risk-pricing"
+    },
+    {
+      "from": "Lumpy loss alone closes the labour partner's share of loss at sea",
+      "to": "No prior work runs historical loss rules through simulated survival"
+    },
+    {
+      "from": "Lumpy loss alone closes the labour partner's share of loss at sea",
+      "to": "Pooling pays only where ventures grow on average"
+    },
+    {
+      "from": "Lumpy loss alone closes the labour partner's share of loss at sea",
+      "to": "Pooling's sign is set by the correlation of its baskets"
+    },
+    {
+      "from": "Lumpy loss alone closes the labour partner's share of loss at sea",
+      "to": "Premiums overstate the total-loss hazard about threefold"
+    },
+    {
+      "from": "Lumpy loss alone closes the labour partner's share of loss at sea",
+      "to": "The isqa refuses the agent's shield"
+    },
+    {
       "from": "MICOLL - Padua ERC tracing commercial-law terms is a transmission control not a rival",
       "to": "Homoplasy is the finding not the noise"
     },
@@ -19941,6 +20008,10 @@
     },
     {
       "from": "MOC - HistorEE",
+      "to": "Lumpy loss alone closes the labour partner's share of loss at sea"
+    },
+    {
+      "from": "MOC - HistorEE",
       "to": "MOC - Defending the ergodicity claim"
     },
     {
@@ -20029,6 +20100,10 @@
     },
     {
       "from": "MOC - HistorEE",
+      "to": "No prior work runs historical loss rules through simulated survival"
+    },
+    {
+      "from": "MOC - HistorEE",
       "to": "Non-ergodicity collapses the likelihood ratio on outcomes"
     },
     {
@@ -20094,6 +20169,10 @@
     {
       "from": "MOC - HistorEE",
       "to": "Practice answers the problem as posed and the proof says which problem that was"
+    },
+    {
+      "from": "MOC - HistorEE",
+      "to": "Premiums overstate the total-loss hazard about threefold"
     },
     {
       "from": "MOC - HistorEE",
@@ -24180,6 +24259,30 @@
       "to": "The western family needs only plausible common descent not proven genealogy"
     },
     {
+      "from": "No prior work runs historical loss rules through simulated survival",
+      "to": "Glaeser and Scheinkman 1998 on interest restrictions as social insurance"
+    },
+    {
+      "from": "No prior work runs historical loss rules through simulated survival",
+      "to": "Lumpy loss alone closes the labour partner's share of loss at sea"
+    },
+    {
+      "from": "No prior work runs historical loss rules through simulated survival",
+      "to": "MOC - Defending the ergodicity claim"
+    },
+    {
+      "from": "No prior work runs historical loss rules through simulated survival",
+      "to": "MOC - HistorEE"
+    },
+    {
+      "from": "No prior work runs historical loss rules through simulated survival",
+      "to": "MOC - Historiography and method"
+    },
+    {
+      "from": "No prior work runs historical loss rules through simulated survival",
+      "to": "Rubin 2009 on the interest ban as a curb on overborrowing under Church insurance"
+    },
+    {
       "from": "No security secures against the peril",
       "to": "A difference between coded forms is a difference of evidence, vocabulary or form"
     },
@@ -25570,6 +25673,26 @@
     {
       "from": "Prefectural and municipal archives - the monjokan network",
       "to": "Toyonaka City - the Chokoji-mura documents"
+    },
+    {
+      "from": "Premiums overstate the total-loss hazard about threefold",
+      "to": "A concealed premium is evidence about the notary not about the price"
+    },
+    {
+      "from": "Premiums overstate the total-loss hazard about threefold",
+      "to": "Insurance is a split-off from the sea loan not a coordinate mechanism"
+    },
+    {
+      "from": "Premiums overstate the total-loss hazard about threefold",
+      "to": "Lumpy loss alone closes the labour partner's share of loss at sea"
+    },
+    {
+      "from": "Premiums overstate the total-loss hazard about threefold",
+      "to": "MOC - HistorEE"
+    },
+    {
+      "from": "Premiums overstate the total-loss hazard about threefold",
+      "to": "MOC - Risk-sharing vs risk-pricing"
     },
     {
       "from": "Preservation-grade overhead scanners - Zeutschel and i2S",
