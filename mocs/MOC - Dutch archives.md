@@ -64,3 +64,7 @@ The caution travels with the convenience. This material will be easier to work t
 - [[MOC - Spanish archives]]
 - [[MOC - Italian archives]]
 - [[VOC digital corpus - what is online and on what terms]]
+
+## Added 2026-12-12 — GLOBALISE
+
+- [[GLOBALISE sweep and VOC bodemerij readings 2026-12-12]] — the OBP through the MCP server; the Batavia civil rolls as a creditor-limb witness; weeskamer lending; a Batavian tontine

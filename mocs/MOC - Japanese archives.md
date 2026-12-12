@@ -143,3 +143,8 @@ The Japan Search count found what the placement pass could not: **kō rulebooks 
 - [[MOC - Digitisation and text recognition]]
 - [[MOC - Acquisitions and the antiquarian trade]]
 - [[MOC - ERC Synergy Grant]]
+
+## Added 2026-12-12 — the VOC's Japan letters
+
+- [[GLOBALISE sweep and VOC bodemerij readings 2026-12-12]] — sea loans at Hirado and Nagasaki in the Company's letters and daily registers, 1614–1683
+- [[The bakufu withdrew legal redress from sea loans to foreigners]]

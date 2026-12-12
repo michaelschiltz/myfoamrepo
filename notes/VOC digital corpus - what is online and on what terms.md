@@ -48,8 +48,20 @@ The transcription quality is HTR output on early modern Dutch hands, not a criti
 
 The corporate-constitutional record is thinner online than the operational one. The chamber archives, resolutions of the Heren XVII, and the Zeeland chamber material at the Zeeuws Archief are not part of the GLOBALISE corpus, which is an *incoming correspondence* series. ⚠️ Verify what of the Heren XVII resolutions is imaged. For the entity-form questions the corpus does not answer, [[Van Dam's Beschryvinge - the VOC described by its own advocaat]] remains the route in.
 
+
+## What shipped, checked 2026-12-12
+
+The two ⚠️ checks above are answered from the portal (<https://globalise.nl/>, v1.0.0-e).
+
+- **Licence.** Transcriptions and machine translations CC0 1.0; entity and event annotations and reference data CC BY 4.0; thesauri CC BY or CC BY-SA by dataset; scans CC0 from the Nationaal Archief, which serves them on its own IIIF server (`content/licences-and-reuse`).
+- **What shipped.** A public portal with search, catalogue and thesaurus; page-level transcriptions with English machine translations (made with claude-haiku-5-5); 131 million entity annotations in 15 categories and 51.7 million event mentions in 75 types; Linked Open Data at `id.globalise.nl` with IIIF manifests per inventory; DataverseNL deposits, among them the document segmentation (508,448 documents), transcriptions v1–v2, *Dutch-Asiatic Shipping* enriched, *Japanese Individuals relevant to the VOC Archives*, weights and measures, polities, places and organisations; and an **MCP server** (`https://mcp.globalise.nl/mcp`, prototype 0.1.0, read-only, no login, 60 requests a minute), a claude.ai custom connector for this project since 2026-12-12. No documented search API.
+- **Scope, corrected.** 6,914 inventories, about 4.4 million scans, 1605–1794, not 5 million. The OBP of 1.04.02 includes the **Zeeland Chamber's volumes** (inv. 9180–10405 and 10436–11024, where the segmentation model is least reliable) and among them the **copies of the civil rolls of the Raad van Justitie in Batavia** (inv. 9224–9282, 9329–9331), so the line above that the Zeeland material is outside the corpus holds only for the Zeeuws Archief, not for the Zeeland copies at The Hague. It also holds the Japan daily registers sent home.
+- **Quality.** Transcriptions are uncorrected; no error rate is published. See [[GLOBALISE moves the HTR question from transcription to reading]] and [[GLOBALISE sweep and VOC bodemerij readings 2026-12-12]].
+
 ## Links
 
+- [[GLOBALISE moves the HTR question from transcription to reading]]
+- [[GLOBALISE sweep and VOC bodemerij readings 2026-12-12]]
 - [[EIC digital corpus - what is online and on what terms]]
 - [[The VOC-EIC digital asymmetry is an access regime not a survival difference]]
 - [[GLOBALISE removes the HTR question for the VOC and leaves it standing for the EIC]]

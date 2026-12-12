@@ -57,6 +57,10 @@ Thematic hub for the instrument axis: risk-*sharing* forms that keep every party
 - [[MOC - Ergodicity and the time-ensemble distinction]]
 - [[MOC - HistorEE]]
 
+## Added 2026-12-12 — the VOC's letters on sea loans at Japan
+
+- [[The bakufu withdrew legal redress from sea loans to foreigners]] — Caron 1639: after a forced payment, no court for loans to foreigners; the lenders went back at 35–40 per cent and lost with the expulsion
+- [[GLOBALISE sweep and VOC bodemerij readings 2026-12-12]] — eleven documents, 1614–1683, read on the scans
 
 [Skin in the game]: <../notes/Skin in the game.md> "Skin in the game"
 [The sea loan is a contingent claim not a loan]: <../notes/The sea loan is a contingent claim not a loan.md> "The sea loan is a contingent claim not a loan"

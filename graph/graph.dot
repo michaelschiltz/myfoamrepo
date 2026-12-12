@@ -218,7 +218,9 @@ digraph vault {
   "Friedberg Genizah Project and Ktiv - the image union layer" [fillcolor="#66a61e", fontcolor=white, shape=ellipse];
   "Fuggerarchiv - Dillingen" [fillcolor="#66a61e", fontcolor=white, shape=ellipse];
   "Fynn-Paul 2017 on the land commenda of Manresa" [fillcolor="#7570b3", fontcolor=white, shape=ellipse];
+  "GLOBALISE moves the HTR question from transcription to reading" [fillcolor="#e6ab02", fontcolor=white, shape=ellipse];
   "GLOBALISE removes the HTR question for the VOC and leaves it standing for the EIC" [fillcolor="#e6ab02", fontcolor=white, shape=ellipse];
+  "GLOBALISE sweep and VOC bodemerij readings 2026-12-12" [fillcolor="#66a61e", fontcolor=white, shape=ellipse];
   "Gallica and RetroNews - the French full-text layer" [fillcolor="#66a61e", fontcolor=white, shape=ellipse];
   "Galton's problem applies to the apparatus not only to the institutions" [fillcolor="#e6ab02", fontcolor=white, shape=ellipse];
   "Galton's problem" [fillcolor="#e6ab02", fontcolor=white, shape=ellipse];
@@ -574,6 +576,7 @@ digraph vault {
   "The archives departementales system" [fillcolor="#66a61e", fontcolor=white, shape=ellipse];
   "The ascent narrative is the Jensen error as historiography" [fillcolor="#e6ab02", fontcolor=white, shape=ellipse];
   "The asiento de averia is the pooling-to-corporation hinge" [fillcolor="#e6ab02", fontcolor=white, shape=ellipse];
+  "The bakufu withdrew legal redress from sea loans to foreigners" [fillcolor="#e6ab02", fontcolor=white, shape=ellipse];
   "The bidding ko transfers from the liquidity-constrained to the liquid" [fillcolor="#e6ab02", fontcolor=white, shape=ellipse];
   "The clearing records dataset has no archive yet" [fillcolor="#66a61e", fontcolor=white, shape=ellipse];
   "The coding commons must record stated rationale not only component presence" [fillcolor="#e6ab02", fontcolor=white, shape=ellipse];
@@ -2502,7 +2505,14 @@ digraph vault {
   "Fynn-Paul 2017 on the land commenda of Manresa" -> "MOC - Risk-sharing vs risk-pricing";
   "Fynn-Paul 2017 on the land commenda of Manresa" -> "The comanda ad societatem shares losses in the proportion of profits";
   "Fynn-Paul 2017 on the land commenda of Manresa" -> "The land comanda gave way to the censal after 1348";
+  "GLOBALISE moves the HTR question from transcription to reading" -> "GLOBALISE removes the HTR question for the VOC and leaves it standing for the EIC";
+  "GLOBALISE moves the HTR question from transcription to reading" -> "GLOBALISE sweep and VOC bodemerij readings 2026-12-12";
+  "GLOBALISE moves the HTR question from transcription to reading" -> "MOC - Digitisation and text recognition";
+  "GLOBALISE moves the HTR question from transcription to reading" -> "MOC - HistorEE";
+  "GLOBALISE moves the HTR question from transcription to reading" -> "MOC - Historiography and method";
+  "GLOBALISE moves the HTR question from transcription to reading" -> "Open-source HTR stack - eScriptorium Kraken Loghi";
   "GLOBALISE removes the HTR question for the VOC and leaves it standing for the EIC" -> "EIC digital corpus - what is online and on what terms";
+  "GLOBALISE removes the HTR question for the VOC and leaves it standing for the EIC" -> "GLOBALISE moves the HTR question from transcription to reading";
   "GLOBALISE removes the HTR question for the VOC and leaves it standing for the EIC" -> "MOC - Digitisation and text recognition";
   "GLOBALISE removes the HTR question for the VOC and leaves it standing for the EIC" -> "MOC - HistorEE";
   "GLOBALISE removes the HTR question for the VOC and leaves it standing for the EIC" -> "MOC - Historiography and method";
@@ -2512,6 +2522,18 @@ digraph vault {
   "GLOBALISE removes the HTR question for the VOC and leaves it standing for the EIC" -> "Transkribus - managed HTR platform";
   "GLOBALISE removes the HTR question for the VOC and leaves it standing for the EIC" -> "VOC digital corpus - what is online and on what terms";
   "GLOBALISE removes the HTR question for the VOC and leaves it standing for the EIC" -> "Van Dam's Beschryvinge - the VOC described by its own advocaat";
+  "GLOBALISE sweep and VOC bodemerij readings 2026-12-12" -> "Amsterdam notaries drafted ship-pledged and goods-pledged bodemerij as one instrument";
+  "GLOBALISE sweep and VOC bodemerij readings 2026-12-12" -> "Desolate Boedelkamer - Amsterdam";
+  "GLOBALISE sweep and VOC bodemerij readings 2026-12-12" -> "Estado da India sweep and sea-loan sources 2026-12-06";
+  "GLOBALISE sweep and VOC bodemerij readings 2026-12-12" -> "GLOBALISE moves the HTR question from transcription to reading";
+  "GLOBALISE sweep and VOC bodemerij readings 2026-12-12" -> "GLOBALISE removes the HTR question for the VOC and leaves it standing for the EIC";
+  "GLOBALISE sweep and VOC bodemerij readings 2026-12-12" -> "MOC - Dutch archives";
+  "GLOBALISE sweep and VOC bodemerij readings 2026-12-12" -> "MOC - HistorEE";
+  "GLOBALISE sweep and VOC bodemerij readings 2026-12-12" -> "MOC - Japanese archives";
+  "GLOBALISE sweep and VOC bodemerij readings 2026-12-12" -> "MOC - Risk-sharing vs risk-pricing";
+  "GLOBALISE sweep and VOC bodemerij readings 2026-12-12" -> "The bakufu withdrew legal redress from sea loans to foreigners";
+  "GLOBALISE sweep and VOC bodemerij readings 2026-12-12" -> "VOC digital corpus - what is online and on what terms";
+  "GLOBALISE sweep and VOC bodemerij readings 2026-12-12" -> "loss_mitigation_forms";
   "Gallica and RetroNews - the French full-text layer" -> "BelgicaPress and KBR - the thin full-text layer";
   "Gallica and RetroNews - the French full-text layer" -> "Delpher - the full-text layer";
   "Gallica and RetroNews - the French full-text layer" -> "MOC - Acquisitions and the antiquarian trade";
@@ -3466,6 +3488,7 @@ digraph vault {
   "MOC - Defending the ergodicity claim" -> "Under absorption the time-average criterion is an ordering not a maximand";
   "MOC - Digitisation and text recognition" -> "Desktop and portable capture - CZUR and ScanTent";
   "MOC - Digitisation and text recognition" -> "EIC digital corpus - what is online and on what terms";
+  "MOC - Digitisation and text recognition" -> "GLOBALISE moves the HTR question from transcription to reading";
   "MOC - Digitisation and text recognition" -> "GLOBALISE removes the HTR question for the VOC and leaves it standing for the EIC";
   "MOC - Digitisation and text recognition" -> "Kuzushiji OCR - the NDL and CODH stack";
   "MOC - Digitisation and text recognition" -> "Loghi - the KNAW-Nationaal Archief HTR pipeline";
@@ -3481,6 +3504,7 @@ digraph vault {
   "MOC - Dutch archives" -> "Delpher - the full-text layer";
   "MOC - Dutch archives" -> "Desolate Boedelkamer - Amsterdam";
   "MOC - Dutch archives" -> "Dutch archives online - the access layers";
+  "MOC - Dutch archives" -> "GLOBALISE sweep and VOC bodemerij readings 2026-12-12";
   "MOC - Dutch archives" -> "Gemeentearchief Zaanstad - the partenrederij country";
   "MOC - Dutch archives" -> "Het Scheepvaartmuseum - Amsterdam";
   "MOC - Dutch archives" -> "Het Utrechts Archief";
@@ -4387,6 +4411,7 @@ digraph vault {
   "MOC - Japanese archives" -> "Books are imaged and documents are not - the Japanese digital split";
   "MOC - Japanese archives" -> "CODH datasets - the open machine-learning layer";
   "MOC - Japanese archives" -> "Echigo - the NIJL fonds behind the census's Echigo rows";
+  "MOC - Japanese archives" -> "GLOBALISE sweep and VOC bodemerij readings 2026-12-12";
   "MOC - Japanese archives" -> "Genchi hozon - keeping documents where they are";
   "MOC - Japanese archives" -> "Handoff - the non-European archive survey";
   "MOC - Japanese archives" -> "Historiographical Institute - the Shiryo Hensanjo and the Dai Nihon series";
@@ -4420,6 +4445,7 @@ digraph vault {
   "MOC - Japanese archives" -> "Shiho kenkyu 1928 - who answers for a ko and how it was defrauded";
   "MOC - Japanese archives" -> "Shiryo Net and the disaster survival rule";
   "MOC - Japanese archives" -> "Sumitomo Historical Archives - Kyoto";
+  "MOC - Japanese archives" -> "The bakufu withdrew legal redress from sea loans to foreigners";
   "MOC - Japanese archives" -> "The clearing records dataset has no archive yet";
   "MOC - Japanese archives" -> "Tokyo Metropolitan Archives - the Edo town office and the shichibu tsumikin";
   "MOC - Japanese archives" -> "Toyonaka City - the Chokoji-mura documents";
@@ -4521,6 +4547,7 @@ digraph vault {
   "MOC - Risk-sharing vs risk-pricing" -> "Formalism refuses evidence of results and of reasons because neither discriminates";
   "MOC - Risk-sharing vs risk-pricing" -> "Forms are not independent observations when a village runs a portfolio";
   "MOC - Risk-sharing vs risk-pricing" -> "Fynn-Paul 2017 on the land commenda of Manresa";
+  "MOC - Risk-sharing vs risk-pricing" -> "GLOBALISE sweep and VOC bodemerij readings 2026-12-12";
   "MOC - Risk-sharing vs risk-pricing" -> "Garcia Sanz on the Vic commendas of the thirteenth century";
   "MOC - Risk-sharing vs risk-pricing" -> "General average shares decisions where warichi shares hazards";
   "MOC - Risk-sharing vs risk-pricing" -> "Genoese notaries drafted the commenda as equity and Catalan notaries as credit";
@@ -4568,6 +4595,7 @@ digraph vault {
   "MOC - Risk-sharing vs risk-pricing" -> "The Consolat de Mar comanda chapters";
   "MOC - Risk-sharing vs risk-pricing" -> "The Fugger diversified activity while concentrating the barrier";
   "MOC - Risk-sharing vs risk-pricing" -> "The Yuan official-capital ship is a state commenda with an unrecorded loss rule";
+  "MOC - Risk-sharing vs risk-pricing" -> "The bakufu withdrew legal redress from sea loans to foreigners";
   "MOC - Risk-sharing vs risk-pricing" -> "The bidding ko transfers from the liquidity-constrained to the liquid";
   "MOC - Risk-sharing vs risk-pricing" -> "The comanda ad societatem shares losses in the proportion of profits";
   "MOC - Risk-sharing vs risk-pricing" -> "The comanda ad societatem shares the isqa's allocation but not its construction";
@@ -6780,6 +6808,14 @@ digraph vault {
   "The asiento de averia is the pooling-to-corporation hinge" -> "The depersonalised share was produced by honour not by pooling logic";
   "The asiento de averia is the pooling-to-corporation hinge" -> "The determinate-contingent typology carries the richness";
   "The asiento de averia is the pooling-to-corporation hinge" -> "limited-liability";
+  "The bakufu withdrew legal redress from sea loans to foreigners" -> "Estado da India sweep and sea-loan sources 2026-12-06";
+  "The bakufu withdrew legal redress from sea loans to foreigners" -> "GLOBALISE sweep and VOC bodemerij readings 2026-12-12";
+  "The bakufu withdrew legal redress from sea loans to foreigners" -> "Legal violence is the weapon of the militarily insufficient";
+  "The bakufu withdrew legal redress from sea loans to foreigners" -> "MOC - HistorEE";
+  "The bakufu withdrew legal redress from sea loans to foreigners" -> "MOC - Japanese archives";
+  "The bakufu withdrew legal redress from sea loans to foreigners" -> "MOC - Risk-sharing vs risk-pricing";
+  "The bakufu withdrew legal redress from sea loans to foreigners" -> "The sea loan is a contingent claim not a loan";
+  "The bakufu withdrew legal redress from sea loans to foreigners" -> "loss_mitigation_forms";
   "The bidding ko transfers from the liquidity-constrained to the liquid" -> "Absorbing barrier";
   "The bidding ko transfers from the liquidity-constrained to the liquid" -> "Endogenised absorption has a sign";
   "The bidding ko transfers from the liquidity-constrained to the liquid" -> "Guard against reverse-teleology";
@@ -7831,7 +7867,9 @@ digraph vault {
   "Uyghur leases were written either as a fixed rent or as a crop share" -> "The Afghan corpora offer loss allocation in tenancy not commenda";
   "Uyghur leases were written either as a fixed rent or as a crop share" -> "The Afghan corpora show partnership as traces because their archives are a landlord's and a granary's";
   "VOC digital corpus - what is online and on what terms" -> "EIC digital corpus - what is online and on what terms";
+  "VOC digital corpus - what is online and on what terms" -> "GLOBALISE moves the HTR question from transcription to reading";
   "VOC digital corpus - what is online and on what terms" -> "GLOBALISE removes the HTR question for the VOC and leaves it standing for the EIC";
+  "VOC digital corpus - what is online and on what terms" -> "GLOBALISE sweep and VOC bodemerij readings 2026-12-12";
   "VOC digital corpus - what is online and on what terms" -> "MOC - Digitisation and text recognition";
   "VOC digital corpus - what is online and on what terms" -> "MOC - HistorEE";
   "VOC digital corpus - what is online and on what terms" -> "MOC - Historiography and method";

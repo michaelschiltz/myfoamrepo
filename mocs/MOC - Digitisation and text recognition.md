@@ -72,3 +72,7 @@ The register of *which* repositories hold what, and at which of the three layers
 - **Permission, not equipment, is the real constraint in Japanese archives.** Self-photography rules vary by institution and are frequently the limiting factor. Nothing in these notes substitutes for asking the holding institution first.
 - Japanese distribution and service contracts for Treventus, Qidenus, Zeutschel and i2S are unresearched. For an actual purchase this dominates: a European robot with no service engineer in Hokkaido is a liability.
 - No note yet on the *downstream* pipeline — PAGE/ALTO XML into a searchable corpus into Zotero. That is where these tools break, and it is a separate question.
+
+## Added 2026-12-12 — GLOBALISE through its MCP server
+
+- [[GLOBALISE moves the HTR question from transcription to reading]] — snippets misassign lender and borrower; term counts on *respondentie* and *assurantie* are noise; numerals unread until read on the image

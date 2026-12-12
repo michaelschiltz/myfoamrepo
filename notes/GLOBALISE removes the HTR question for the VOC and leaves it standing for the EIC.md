@@ -35,6 +35,7 @@ The failure mode is the third path nobody chooses deliberately: running corpus-s
 
 ## Links
 
+- [[GLOBALISE moves the HTR question from transcription to reading]] — qualified 2026-12-12: the cost of transcription is gone, the cost of reading is not
 - [[VOC digital corpus - what is online and on what terms]]
 - [[EIC digital corpus - what is online and on what terms]]
 - [[The VOC-EIC digital asymmetry is an access regime not a survival difference]]
