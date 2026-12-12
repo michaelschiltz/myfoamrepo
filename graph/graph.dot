@@ -612,6 +612,7 @@ digraph vault {
   "The hexagon is optimal only among neighbours" [fillcolor="#e6ab02", fontcolor=white, shape=ellipse];
   "The hive models the corporation's emergent layer not the route by which it formed" [fillcolor="#e6ab02", fontcolor=white, shape=ellipse];
   "The ie as entity-shielding" [fillcolor="#666666", fontcolor=white, shape=ellipse];
+  "The insolvent Company servant's estate followed him to his home chamber" [fillcolor="#e6ab02", fontcolor=white, shape=ellipse];
   "The isqa is Lindy because captive not because robust" [fillcolor="#e6ab02", fontcolor=white, shape=ellipse];
   "The isqa refuses the agent's shield" [fillcolor="#e6ab02", fontcolor=white, shape=ellipse];
   "The isqa's bifurcation belongs to the Sasanian substrate question" [fillcolor="#e6ab02", fontcolor=white, shape=ellipse];
@@ -1527,6 +1528,7 @@ digraph vault {
   "Batavia civil rolls sample 2026-12-12" -> "MOC - HistorEE";
   "Batavia civil rolls sample 2026-12-12" -> "The Batavia court ranked creditors without giving reasons";
   "Batavia civil rolls sample 2026-12-12" -> "The creditor limb of entity shielding has no witness";
+  "Batavia civil rolls sample 2026-12-12" -> "The insolvent Company servant's estate followed him to his home chamber";
   "Batavia civil rolls sample 2026-12-12" -> "The sea loan is a contingent claim not a loan";
   "Batavia civil rolls sample 2026-12-12" -> "VOC digital corpus - what is online and on what terms";
   "Batavia civil rolls sample 2026-12-12" -> "loss_mitigation_forms";
@@ -3537,6 +3539,7 @@ digraph vault {
   "MOC - Dutch archives" -> "Stadsarchief Amsterdam - the notarial archive";
   "MOC - Dutch archives" -> "Stadsarchief Rotterdam - the notarial archive and scanning on demand";
   "MOC - Dutch archives" -> "The Batavia court ranked creditors without giving reasons";
+  "MOC - Dutch archives" -> "The insolvent Company servant's estate followed him to his home chamber";
   "MOC - Dutch archives" -> "VOC digital corpus - what is online and on what terms";
   "MOC - Dutch archives" -> "VOCdata.nl - Pepping's finding list of VOC datasets and tools";
   "MOC - Dutch archives" -> "Westfries Archief - the Hoorn and Enkhuizen chambers";
@@ -3660,6 +3663,7 @@ digraph vault {
   "MOC - Entity-shielding and corporate forms" -> "The four-step decoupling from participation to the veil";
   "MOC - Entity-shielding and corporate forms" -> "The hive models the corporation's emergent layer not the route by which it formed";
   "MOC - Entity-shielding and corporate forms" -> "The ie as entity-shielding";
+  "MOC - Entity-shielding and corporate forms" -> "The insolvent Company servant's estate followed him to his home chamber";
   "MOC - Entity-shielding and corporate forms" -> "The isqa is Lindy because captive not because robust";
   "MOC - Entity-shielding and corporate forms" -> "The isqa refuses the agent's shield";
   "MOC - Entity-shielding and corporate forms" -> "The liability characteristics cannot express what Harris found";
@@ -4177,6 +4181,7 @@ digraph vault {
   "MOC - HistorEE" -> "The hexagon is optimal only among neighbours";
   "MOC - HistorEE" -> "The hive models the corporation's emergent layer not the route by which it formed";
   "MOC - HistorEE" -> "The ie as entity-shielding";
+  "MOC - HistorEE" -> "The insolvent Company servant's estate followed him to his home chamber";
   "MOC - HistorEE" -> "The isqa is Lindy because captive not because robust";
   "MOC - HistorEE" -> "The isqa refuses the agent's shield";
   "MOC - HistorEE" -> "The isqa's bifurcation belongs to the Sasanian substrate question";
@@ -6479,6 +6484,7 @@ digraph vault {
   "The Batavia court ranked creditors without giving reasons" -> "MOC - HistorEE";
   "The Batavia court ranked creditors without giving reasons" -> "The coding commons must record stated rationale not only component presence";
   "The Batavia court ranked creditors without giving reasons" -> "The creditor limb of entity shielding has no witness";
+  "The Batavia court ranked creditors without giving reasons" -> "The insolvent Company servant's estate followed him to his home chamber";
   "The Batavia court ranked creditors without giving reasons" -> "organizational_forms";
   "The Bazacle records - a custody problem" -> "Archives departementales de la Haute-Garonne";
   "The Bazacle records - a custody problem" -> "FranceArchives and the French access layers";
@@ -7172,6 +7178,13 @@ digraph vault {
   "The ie as entity-shielding" -> "Natie and kabu-nakama are a convergence pair";
   "The ie as entity-shielding" -> "The naties are a six-century Lindy institution";
   "The ie as entity-shielding" -> "The real cut is shielded-and-pooled versus unshielded";
+  "The insolvent Company servant's estate followed him to his home chamber" -> "Batavia civil rolls sample 2026-12-12";
+  "The insolvent Company servant's estate followed him to his home chamber" -> "Desolate Boedelkamer - Amsterdam";
+  "The insolvent Company servant's estate followed him to his home chamber" -> "MOC - Entity-shielding and corporate forms";
+  "The insolvent Company servant's estate followed him to his home chamber" -> "MOC - HistorEE";
+  "The insolvent Company servant's estate followed him to his home chamber" -> "The Batavia court ranked creditors without giving reasons";
+  "The insolvent Company servant's estate followed him to his home chamber" -> "The creditor limb of entity shielding has no witness";
+  "The insolvent Company servant's estate followed him to his home chamber" -> "organizational_forms";
   "The isqa is Lindy because captive not because robust" -> "Guard against reverse-teleology";
   "The isqa is Lindy because captive not because robust" -> "MOC - Entity-shielding and corporate forms";
   "The isqa is Lindy because captive not because robust" -> "MOC - HistorEE";

@@ -186,3 +186,7 @@ Thematic hub for the instrument axis: risk-*sharing* forms that keep every party
 ## Added 2026-12-12 (ii) — bottomry in the Batavia court
 
 - [[Batavia civil rolls sample 2026-12-12]] — a surety's preference claim on a Chinese junk under a bottomry letter (1654–55); four months' sea-risk premium at six per cent a month (1658–59)
+
+## Added 2026-12-12 (iii) — a Batavia bottomry letter
+
+- [[Batavia civil rolls sample 2026-12-12]] — a bottomry letter of 1763 on the Company ship Enkhuizen, Batavia–Japan–Batavia, 25 per cent, claimed in court in 1765

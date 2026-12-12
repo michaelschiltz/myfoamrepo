@@ -905,7 +905,7 @@
       "type": "reference",
       "group": "reference",
       "label": "Batavia civil rolls sample 2026-12-12",
-      "value": 20,
+      "value": 25,
       "color": "#66a61e",
       "shape": "dot"
     },
@@ -1508,7 +1508,7 @@
       "type": "reference",
       "group": "reference",
       "label": "Desolate Boedelkamer - Amsterdam",
-      "value": 28,
+      "value": 29,
       "color": "#66a61e",
       "shape": "dot"
     },
@@ -4775,7 +4775,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "The Batavia court ranked creditors without giving reasons",
-      "value": 25,
+      "value": 29,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -5333,7 +5333,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "The creditor limb of entity shielding has no witness",
-      "value": 39,
+      "value": 41,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -5497,6 +5497,15 @@
       "label": "The ie as entity-shielding",
       "value": 28,
       "color": "#666666",
+      "shape": "dot"
+    },
+    {
+      "id": "The insolvent Company servant's estate followed him to his home chamber",
+      "type": "permanent",
+      "group": "seed",
+      "label": "The insolvent Company servant's estate followed him to his home chamber",
+      "value": 17,
+      "color": "#e6ab02",
       "shape": "dot"
     },
     {
@@ -5801,7 +5810,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "The sea loan is a contingent claim not a loan",
-      "value": 29,
+      "value": 30,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -6467,7 +6476,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - Dutch archives",
-      "value": 46,
+      "value": 47,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -6485,7 +6494,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - Entity-shielding and corporate forms",
-      "value": 235,
+      "value": 237,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -6539,7 +6548,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - HistorEE",
-      "value": 724,
+      "value": 726,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -6611,7 +6620,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - Risk-sharing vs risk-pricing",
-      "value": 253,
+      "value": 254,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -6674,7 +6683,7 @@
       "type": "database",
       "group": "database",
       "label": "organizational_forms",
-      "value": 58,
+      "value": 59,
       "color": "#a6761d",
       "shape": "database"
     },
@@ -9825,6 +9834,10 @@
     {
       "from": "Batavia civil rolls sample 2026-12-12",
       "to": "The creditor limb of entity shielding has no witness"
+    },
+    {
+      "from": "Batavia civil rolls sample 2026-12-12",
+      "to": "The insolvent Company servant's estate followed him to his home chamber"
     },
     {
       "from": "Batavia civil rolls sample 2026-12-12",
@@ -17868,6 +17881,10 @@
     },
     {
       "from": "MOC - Dutch archives",
+      "to": "The insolvent Company servant's estate followed him to his home chamber"
+    },
+    {
+      "from": "MOC - Dutch archives",
       "to": "VOC digital corpus - what is online and on what terms"
     },
     {
@@ -18357,6 +18374,10 @@
     {
       "from": "MOC - Entity-shielding and corporate forms",
       "to": "The ie as entity-shielding"
+    },
+    {
+      "from": "MOC - Entity-shielding and corporate forms",
+      "to": "The insolvent Company servant's estate followed him to his home chamber"
     },
     {
       "from": "MOC - Entity-shielding and corporate forms",
@@ -20425,6 +20446,10 @@
     {
       "from": "MOC - HistorEE",
       "to": "The ie as entity-shielding"
+    },
+    {
+      "from": "MOC - HistorEE",
+      "to": "The insolvent Company servant's estate followed him to his home chamber"
     },
     {
       "from": "MOC - HistorEE",
@@ -29636,6 +29661,10 @@
     },
     {
       "from": "The Batavia court ranked creditors without giving reasons",
+      "to": "The insolvent Company servant's estate followed him to his home chamber"
+    },
+    {
+      "from": "The Batavia court ranked creditors without giving reasons",
       "to": "organizational_forms"
     },
     {
@@ -32405,6 +32434,34 @@
     {
       "from": "The ie as entity-shielding",
       "to": "The real cut is shielded-and-pooled versus unshielded"
+    },
+    {
+      "from": "The insolvent Company servant's estate followed him to his home chamber",
+      "to": "Batavia civil rolls sample 2026-12-12"
+    },
+    {
+      "from": "The insolvent Company servant's estate followed him to his home chamber",
+      "to": "Desolate Boedelkamer - Amsterdam"
+    },
+    {
+      "from": "The insolvent Company servant's estate followed him to his home chamber",
+      "to": "MOC - Entity-shielding and corporate forms"
+    },
+    {
+      "from": "The insolvent Company servant's estate followed him to his home chamber",
+      "to": "MOC - HistorEE"
+    },
+    {
+      "from": "The insolvent Company servant's estate followed him to his home chamber",
+      "to": "The Batavia court ranked creditors without giving reasons"
+    },
+    {
+      "from": "The insolvent Company servant's estate followed him to his home chamber",
+      "to": "The creditor limb of entity shielding has no witness"
+    },
+    {
+      "from": "The insolvent Company servant's estate followed him to his home chamber",
+      "to": "organizational_forms"
     },
     {
       "from": "The isqa is Lindy because captive not because robust",

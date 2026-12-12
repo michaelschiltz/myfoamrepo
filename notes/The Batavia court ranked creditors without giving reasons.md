@@ -25,6 +25,13 @@ In the 1650s the clerk gives each party's plea in a clause: the bottomry letter 
 
 [[The creditor limb of entity shielding has no witness]] asks whether members' creditors can reach the fund. A court that ranks claimants answers that in every estate; this court answers it in outcomes. An outcome-only record meets the hazard [[Desolate Boedelkamer - Amsterdam]] named before any record was read: it ranks without saying on what ground, and [[The coding commons must record stated rationale not only component presence]] makes the difference count. Here the hazard is softened, not removed. The parties' grounds stand beside the outcome, so where one side alone pleaded a ground the outcome identifies the ground that won. That identification is the reader's inference. It may be recorded as one, never coded as the court's stated rationale.
 
+## What the later stages add
+
+Three 1760s disputes were then read to their end. Two findings sharpen the result without overturning it.
+
+- **The rule shows in the order of places.** The reformation sentence of 2 December 1765 in Beering v. Bergh alters the schepenen's judgment and ranks the curator's recovery first; then Bergh on the goods the absent Que Tjietko had «speciaal verbonden» to him by notarial act of 1762; then Beering by his obligation of 1759 on the rest; then Bergh's unsecured remainder. It gives no ground. Pledge first, then date, is legible from the disposition alone. Reading it so is the historian's reconstruction and is recorded as such.
+- **A ruling can adopt a party's ground by pointing at it.** On 17 September 1766 the Council, having «geresumeert het gedeclareerde door den Requirant», sends an insolvent Company servant's estate to the desolate-estates chamber of his home chamber. The curator's plea, resting on the Heren XVII's orders, was the only ground before it ([[The insolvent Company servant's estate followed him to his home chamber]]). That is the nearest the rolls come to a stated reason, and it is incorporation by reference, not motivation.
+
 ## Guards
 
 - ⚠️ **Copies.** The Zeeland chamber's copies, not the Jakarta originals; a copyist may have shortened entries. Whether the originals carry motivations the copies drop is unchecked.
@@ -40,6 +47,7 @@ In the 1650s the clerk gives each party's plea in a clause: the bottomry letter 
 - [[The coding commons must record stated rationale not only component presence]]
 - [[GLOBALISE sweep and VOC bodemerij readings 2026-12-12]]
 - [[GLOBALISE moves the HTR question from transcription to reading]]
+- [[The insolvent Company servant's estate followed him to his home chamber]]
 - [[MOC - Entity-shielding and corporate forms]]
 - [[MOC - Dutch archives]]
 - [[MOC - HistorEE]]

@@ -175,3 +175,7 @@ Thematic hub for the corporate-form apparatus: asset-partitioning, identity-wrap
 
 - [[The Batavia court ranked creditors without giving reasons]] — rulings give outcomes, pleadings give grounds: what a court record can and cannot testify to on the creditor limb
 - [[Batavia civil rolls sample 2026-12-12]] — reference note; 13 rule-drawn entries, 1651–1767
+
+## Added 2026-12-12 (iii) — the Batavia ranking disputes read to their end
+
+- [[The insolvent Company servant's estate followed him to his home chamber]] — partition of claims by jurisdiction, fixed by enlistment; not a creditor-limb witness

@@ -467,3 +467,7 @@ Project hub for the book. Atomic notes hang off both this project MOC and a them
 
 - [[The Batavia court ranked creditors without giving reasons]] — the creditor limb of `AP2` has a witness to outcomes, not to the court's grounds
 - [[Batavia civil rolls sample 2026-12-12]] — reference note
+
+## Added 2026-12-12 (iii) — the Batavia ranking disputes read to their end
+
+- [[The insolvent Company servant's estate followed him to his home chamber]] — the 1764 and 1766 rulings; the Heren XVII's order still unread

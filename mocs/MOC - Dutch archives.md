@@ -73,3 +73,7 @@ The caution travels with the convenience. This material will be easier to work t
 
 - [[Batavia civil rolls sample 2026-12-12]] — Zeeland copies of the Raad van Justitie's rolls (inv. 9224–9282, 9329–9331), sampled for creditor ranking
 - [[The Batavia court ranked creditors without giving reasons]]
+
+## Added 2026-12-12 (iii) — the Batavia ranking disputes read to their end
+
+- [[The insolvent Company servant's estate followed him to his home chamber]] — Raad van Justitie rulings of 1764 and 1766 (inv. 9270, 9273); leads in inv. 3069, 3221 and the *processtukken*
