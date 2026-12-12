@@ -170,3 +170,8 @@ Thematic hub for the corporate-form apparatus: asset-partitioning, identity-wrap
 ## Added 2026-12-11 — Muslim merchants in China
 
 - [[A merchant's estate abroad is where the Geniza and Guangzhou can be compared]] — partitioning against the sovereign's claim
+
+## Added 2026-12-12 — the Batavia civil rolls
+
+- [[The Batavia court ranked creditors without giving reasons]] — rulings give outcomes, pleadings give grounds: what a court record can and cannot testify to on the creditor limb
+- [[Batavia civil rolls sample 2026-12-12]] — reference note; 13 rule-drawn entries, 1651–1767

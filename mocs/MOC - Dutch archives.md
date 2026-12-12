@@ -68,3 +68,8 @@ The caution travels with the convenience. This material will be easier to work t
 ## Added 2026-12-12 — GLOBALISE
 
 - [[GLOBALISE sweep and VOC bodemerij readings 2026-12-12]] — the OBP through the MCP server; the Batavia civil rolls as a creditor-limb witness; weeskamer lending; a Batavian tontine
+
+## Added 2026-12-12 (ii) — the Batavia civil rolls
+
+- [[Batavia civil rolls sample 2026-12-12]] — Zeeland copies of the Raad van Justitie's rolls (inv. 9224–9282, 9329–9331), sampled for creditor ranking
+- [[The Batavia court ranked creditors without giving reasons]]

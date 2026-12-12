@@ -901,6 +901,15 @@
       "shape": "dot"
     },
     {
+      "id": "Batavia civil rolls sample 2026-12-12",
+      "type": "reference",
+      "group": "reference",
+      "label": "Batavia civil rolls sample 2026-12-12",
+      "value": 20,
+      "color": "#66a61e",
+      "shape": "dot"
+    },
+    {
       "id": "Bayerisches Hauptstaatsarchiv - Munchen",
       "type": "reference",
       "group": "reference",
@@ -1499,7 +1508,7 @@
       "type": "reference",
       "group": "reference",
       "label": "Desolate Boedelkamer - Amsterdam",
-      "value": 25,
+      "value": 28,
       "color": "#66a61e",
       "shape": "dot"
     },
@@ -1958,7 +1967,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "GLOBALISE moves the HTR question from transcription to reading",
-      "value": 13,
+      "value": 15,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -1976,7 +1985,7 @@
       "type": "reference",
       "group": "reference",
       "label": "GLOBALISE sweep and VOC bodemerij readings 2026-12-12",
-      "value": 21,
+      "value": 25,
       "color": "#66a61e",
       "shape": "dot"
     },
@@ -4762,6 +4771,15 @@
       "shape": "dot"
     },
     {
+      "id": "The Batavia court ranked creditors without giving reasons",
+      "type": "permanent",
+      "group": "seed",
+      "label": "The Batavia court ranked creditors without giving reasons",
+      "value": 25,
+      "color": "#e6ab02",
+      "shape": "dot"
+    },
+    {
       "id": "The Bazacle records - a custody problem",
       "type": "reference",
       "group": "reference",
@@ -5207,7 +5225,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "The coding commons must record stated rationale not only component presence",
-      "value": 56,
+      "value": 58,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -5315,7 +5333,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "The creditor limb of entity shielding has no witness",
-      "value": 33,
+      "value": 39,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -5783,7 +5801,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "The sea loan is a contingent claim not a loan",
-      "value": 28,
+      "value": 29,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -6179,7 +6197,7 @@
       "type": "reference",
       "group": "reference",
       "label": "VOC digital corpus - what is online and on what terms",
-      "value": 42,
+      "value": 43,
       "color": "#66a61e",
       "shape": "dot"
     },
@@ -6449,7 +6467,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - Dutch archives",
-      "value": 42,
+      "value": 46,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -6467,7 +6485,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - Entity-shielding and corporate forms",
-      "value": 231,
+      "value": 235,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -6521,7 +6539,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - HistorEE",
-      "value": 720,
+      "value": 724,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -6593,7 +6611,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - Risk-sharing vs risk-pricing",
-      "value": 252,
+      "value": 253,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -6656,7 +6674,7 @@
       "type": "database",
       "group": "database",
       "label": "organizational_forms",
-      "value": 56,
+      "value": 58,
       "color": "#a6761d",
       "shape": "database"
     },
@@ -6665,7 +6683,7 @@
       "type": "database",
       "group": "database",
       "label": "loss_mitigation_forms",
-      "value": 77,
+      "value": 78,
       "color": "#a6761d",
       "shape": "database"
     },
@@ -9785,6 +9803,46 @@
       "to": "organizational_forms"
     },
     {
+      "from": "Batavia civil rolls sample 2026-12-12",
+      "to": "GLOBALISE sweep and VOC bodemerij readings 2026-12-12"
+    },
+    {
+      "from": "Batavia civil rolls sample 2026-12-12",
+      "to": "MOC - Dutch archives"
+    },
+    {
+      "from": "Batavia civil rolls sample 2026-12-12",
+      "to": "MOC - Entity-shielding and corporate forms"
+    },
+    {
+      "from": "Batavia civil rolls sample 2026-12-12",
+      "to": "MOC - HistorEE"
+    },
+    {
+      "from": "Batavia civil rolls sample 2026-12-12",
+      "to": "The Batavia court ranked creditors without giving reasons"
+    },
+    {
+      "from": "Batavia civil rolls sample 2026-12-12",
+      "to": "The creditor limb of entity shielding has no witness"
+    },
+    {
+      "from": "Batavia civil rolls sample 2026-12-12",
+      "to": "The sea loan is a contingent claim not a loan"
+    },
+    {
+      "from": "Batavia civil rolls sample 2026-12-12",
+      "to": "VOC digital corpus - what is online and on what terms"
+    },
+    {
+      "from": "Batavia civil rolls sample 2026-12-12",
+      "to": "loss_mitigation_forms"
+    },
+    {
+      "from": "Batavia civil rolls sample 2026-12-12",
+      "to": "organizational_forms"
+    },
+    {
       "from": "Bayerisches Hauptstaatsarchiv - Munchen",
       "to": "Begijnhof archives - where the beguinages records are"
     },
@@ -11926,6 +11984,10 @@
     },
     {
       "from": "Desolate Boedelkamer - Amsterdam",
+      "to": "The Batavia court ranked creditors without giving reasons"
+    },
+    {
+      "from": "Desolate Boedelkamer - Amsterdam",
       "to": "The coding commons must record stated rationale not only component presence"
     },
     {
@@ -13802,6 +13864,10 @@
     },
     {
       "from": "GLOBALISE sweep and VOC bodemerij readings 2026-12-12",
+      "to": "Batavia civil rolls sample 2026-12-12"
+    },
+    {
+      "from": "GLOBALISE sweep and VOC bodemerij readings 2026-12-12",
       "to": "Desolate Boedelkamer - Amsterdam"
     },
     {
@@ -13831,6 +13897,10 @@
     {
       "from": "GLOBALISE sweep and VOC bodemerij readings 2026-12-12",
       "to": "MOC - Risk-sharing vs risk-pricing"
+    },
+    {
+      "from": "GLOBALISE sweep and VOC bodemerij readings 2026-12-12",
+      "to": "The Batavia court ranked creditors without giving reasons"
     },
     {
       "from": "GLOBALISE sweep and VOC bodemerij readings 2026-12-12",
@@ -17714,6 +17784,10 @@
     },
     {
       "from": "MOC - Dutch archives",
+      "to": "Batavia civil rolls sample 2026-12-12"
+    },
+    {
+      "from": "MOC - Dutch archives",
       "to": "Delpher - the full-text layer"
     },
     {
@@ -17787,6 +17861,10 @@
     {
       "from": "MOC - Dutch archives",
       "to": "Stadsarchief Rotterdam - the notarial archive and scanning on demand"
+    },
+    {
+      "from": "MOC - Dutch archives",
+      "to": "The Batavia court ranked creditors without giving reasons"
     },
     {
       "from": "MOC - Dutch archives",
@@ -17979,6 +18057,10 @@
     {
       "from": "MOC - Entity-shielding and corporate forms",
       "to": "Barcelona law kept the commendatary's creditors off the comanda goods"
+    },
+    {
+      "from": "MOC - Entity-shielding and corporate forms",
+      "to": "Batavia civil rolls sample 2026-12-12"
     },
     {
       "from": "MOC - Entity-shielding and corporate forms",
@@ -18195,6 +18277,10 @@
     {
       "from": "MOC - Entity-shielding and corporate forms",
       "to": "The Antwerp phases separate on two cells and the boundary is textual"
+    },
+    {
+      "from": "MOC - Entity-shielding and corporate forms",
+      "to": "The Batavia court ranked creditors without giving reasons"
     },
     {
       "from": "MOC - Entity-shielding and corporate forms",
@@ -19526,6 +19612,10 @@
     },
     {
       "from": "MOC - HistorEE",
+      "to": "Batavia civil rolls sample 2026-12-12"
+    },
+    {
+      "from": "MOC - HistorEE",
       "to": "Bernoulli split Sempronius's cargo by the logarithm and Roy by the probability of disaster"
     },
     {
@@ -20179,6 +20269,10 @@
     {
       "from": "MOC - HistorEE",
       "to": "The Bamiyan granary wrote the liability rule into the grain transfer"
+    },
+    {
+      "from": "MOC - HistorEE",
+      "to": "The Batavia court ranked creditors without giving reasons"
     },
     {
       "from": "MOC - HistorEE",
@@ -21819,6 +21913,10 @@
     {
       "from": "MOC - Risk-sharing vs risk-pricing",
       "to": "Amsterdam notaries drafted ship-pledged and goods-pledged bodemerij as one instrument"
+    },
+    {
+      "from": "MOC - Risk-sharing vs risk-pricing",
+      "to": "Batavia civil rolls sample 2026-12-12"
     },
     {
       "from": "MOC - Risk-sharing vs risk-pricing",
@@ -29501,6 +29599,46 @@
       "to": "Transferable claims reconcile lock-in with member exit"
     },
     {
+      "from": "The Batavia court ranked creditors without giving reasons",
+      "to": "Batavia civil rolls sample 2026-12-12"
+    },
+    {
+      "from": "The Batavia court ranked creditors without giving reasons",
+      "to": "Desolate Boedelkamer - Amsterdam"
+    },
+    {
+      "from": "The Batavia court ranked creditors without giving reasons",
+      "to": "GLOBALISE moves the HTR question from transcription to reading"
+    },
+    {
+      "from": "The Batavia court ranked creditors without giving reasons",
+      "to": "GLOBALISE sweep and VOC bodemerij readings 2026-12-12"
+    },
+    {
+      "from": "The Batavia court ranked creditors without giving reasons",
+      "to": "MOC - Dutch archives"
+    },
+    {
+      "from": "The Batavia court ranked creditors without giving reasons",
+      "to": "MOC - Entity-shielding and corporate forms"
+    },
+    {
+      "from": "The Batavia court ranked creditors without giving reasons",
+      "to": "MOC - HistorEE"
+    },
+    {
+      "from": "The Batavia court ranked creditors without giving reasons",
+      "to": "The coding commons must record stated rationale not only component presence"
+    },
+    {
+      "from": "The Batavia court ranked creditors without giving reasons",
+      "to": "The creditor limb of entity shielding has no witness"
+    },
+    {
+      "from": "The Batavia court ranked creditors without giving reasons",
+      "to": "organizational_forms"
+    },
+    {
       "from": "The Bazacle records - a custody problem",
       "to": "Archives departementales de la Haute-Garonne"
     },
@@ -31550,6 +31688,10 @@
     },
     {
       "from": "The creditor limb of entity shielding has no witness",
+      "to": "Batavia civil rolls sample 2026-12-12"
+    },
+    {
+      "from": "The creditor limb of entity shielding has no witness",
       "to": "Count degrees of freedom not cells"
     },
     {
@@ -31579,6 +31721,10 @@
     {
       "from": "The creditor limb of entity shielding has no witness",
       "to": "Refusals are observations of the filter not inferences from survivors"
+    },
+    {
+      "from": "The creditor limb of entity shielding has no witness",
+      "to": "The Batavia court ranked creditors without giving reasons"
     },
     {
       "from": "The creditor limb of entity shielding has no witness",

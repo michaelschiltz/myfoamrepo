@@ -101,6 +101,7 @@ digraph vault {
   "Bad luck is what the ensemble average calls the modal trajectory" [fillcolor="#e6ab02", fontcolor=white, shape=ellipse];
   "Bank of Japan Currency Museum - the Senpeikan documents" [fillcolor="#66a61e", fontcolor=white, shape=ellipse];
   "Barcelona law kept the commendatary's creditors off the comanda goods" [fillcolor="#e6ab02", fontcolor=white, shape=ellipse];
+  "Batavia civil rolls sample 2026-12-12" [fillcolor="#66a61e", fontcolor=white, shape=ellipse];
   "Bayerisches Hauptstaatsarchiv - Munchen" [fillcolor="#66a61e", fontcolor=white, shape=ellipse];
   "Begijnhof archives - where the beguinages records are" [fillcolor="#66a61e", fontcolor=white, shape=ellipse];
   "Belgian archives online - the access layers" [fillcolor="#66a61e", fontcolor=white, shape=ellipse];
@@ -530,6 +531,7 @@ digraph vault {
   "The Antwerp phases separate on two cells and the boundary is textual" [fillcolor="#e6ab02", fontcolor=white, shape=ellipse];
   "The Bamiyan granary wrote the liability rule into the grain transfer" [fillcolor="#e6ab02", fontcolor=white, shape=ellipse];
   "The Bank of England Archive" [fillcolor="#66a61e", fontcolor=white, shape=ellipse];
+  "The Batavia court ranked creditors without giving reasons" [fillcolor="#e6ab02", fontcolor=white, shape=ellipse];
   "The Bazacle records - a custody problem" [fillcolor="#66a61e", fontcolor=white, shape=ellipse];
   "The Bodmerei shield was a default rule and Amsterdam contracted out of it" [fillcolor="#e6ab02", fontcolor=white, shape=ellipse];
   "The British Newspaper Archive and the commercial full-text layer" [fillcolor="#66a61e", fontcolor=white, shape=ellipse];
@@ -1519,6 +1521,16 @@ digraph vault {
   "Barcelona law kept the commendatary's creditors off the comanda goods" -> "Martinez Gijon on the comenda in Spanish law";
   "Barcelona law kept the commendatary's creditors off the comanda goods" -> "The Consolat de Mar comanda chapters";
   "Barcelona law kept the commendatary's creditors off the comanda goods" -> "organizational_forms";
+  "Batavia civil rolls sample 2026-12-12" -> "GLOBALISE sweep and VOC bodemerij readings 2026-12-12";
+  "Batavia civil rolls sample 2026-12-12" -> "MOC - Dutch archives";
+  "Batavia civil rolls sample 2026-12-12" -> "MOC - Entity-shielding and corporate forms";
+  "Batavia civil rolls sample 2026-12-12" -> "MOC - HistorEE";
+  "Batavia civil rolls sample 2026-12-12" -> "The Batavia court ranked creditors without giving reasons";
+  "Batavia civil rolls sample 2026-12-12" -> "The creditor limb of entity shielding has no witness";
+  "Batavia civil rolls sample 2026-12-12" -> "The sea loan is a contingent claim not a loan";
+  "Batavia civil rolls sample 2026-12-12" -> "VOC digital corpus - what is online and on what terms";
+  "Batavia civil rolls sample 2026-12-12" -> "loss_mitigation_forms";
+  "Batavia civil rolls sample 2026-12-12" -> "organizational_forms";
   "Bayerisches Hauptstaatsarchiv - Munchen" -> "Begijnhof archives - where the beguinages records are";
   "Bayerisches Hauptstaatsarchiv - Munchen" -> "German archives online - the federal access layers";
   "Bayerisches Hauptstaatsarchiv - Munchen" -> "Landesarchiv Baden-Wurttemberg";
@@ -2054,6 +2066,7 @@ digraph vault {
   "Desolate Boedelkamer - Amsterdam" -> "MOC - European archives and digital collections";
   "Desolate Boedelkamer - Amsterdam" -> "Persistence samples are conditioned on non-absorption";
   "Desolate Boedelkamer - Amsterdam" -> "Stadsarchief Amsterdam - the notarial archive";
+  "Desolate Boedelkamer - Amsterdam" -> "The Batavia court ranked creditors without giving reasons";
   "Desolate Boedelkamer - Amsterdam" -> "The coding commons must record stated rationale not only component presence";
   "Desolate Boedelkamer - Amsterdam" -> "The creditor limb of entity shielding has no witness";
   "Desolate Boedelkamer - Amsterdam" -> "The record of non-survivors survives where failure was administered";
@@ -2523,6 +2536,7 @@ digraph vault {
   "GLOBALISE removes the HTR question for the VOC and leaves it standing for the EIC" -> "VOC digital corpus - what is online and on what terms";
   "GLOBALISE removes the HTR question for the VOC and leaves it standing for the EIC" -> "Van Dam's Beschryvinge - the VOC described by its own advocaat";
   "GLOBALISE sweep and VOC bodemerij readings 2026-12-12" -> "Amsterdam notaries drafted ship-pledged and goods-pledged bodemerij as one instrument";
+  "GLOBALISE sweep and VOC bodemerij readings 2026-12-12" -> "Batavia civil rolls sample 2026-12-12";
   "GLOBALISE sweep and VOC bodemerij readings 2026-12-12" -> "Desolate Boedelkamer - Amsterdam";
   "GLOBALISE sweep and VOC bodemerij readings 2026-12-12" -> "Estado da India sweep and sea-loan sources 2026-12-06";
   "GLOBALISE sweep and VOC bodemerij readings 2026-12-12" -> "GLOBALISE moves the HTR question from transcription to reading";
@@ -2531,6 +2545,7 @@ digraph vault {
   "GLOBALISE sweep and VOC bodemerij readings 2026-12-12" -> "MOC - HistorEE";
   "GLOBALISE sweep and VOC bodemerij readings 2026-12-12" -> "MOC - Japanese archives";
   "GLOBALISE sweep and VOC bodemerij readings 2026-12-12" -> "MOC - Risk-sharing vs risk-pricing";
+  "GLOBALISE sweep and VOC bodemerij readings 2026-12-12" -> "The Batavia court ranked creditors without giving reasons";
   "GLOBALISE sweep and VOC bodemerij readings 2026-12-12" -> "The bakufu withdrew legal redress from sea loans to foreigners";
   "GLOBALISE sweep and VOC bodemerij readings 2026-12-12" -> "VOC digital corpus - what is online and on what terms";
   "GLOBALISE sweep and VOC bodemerij readings 2026-12-12" -> "loss_mitigation_forms";
@@ -3501,6 +3516,7 @@ digraph vault {
   "MOC - Digitisation and text recognition" -> "VOC digital corpus - what is online and on what terms";
   "MOC - Digitisation and text recognition" -> "Zeutschel book-scanning range - the cradle decides not the camera";
   "MOC - Dutch archives" -> "Averijgrossen - the general average adjudications";
+  "MOC - Dutch archives" -> "Batavia civil rolls sample 2026-12-12";
   "MOC - Dutch archives" -> "Delpher - the full-text layer";
   "MOC - Dutch archives" -> "Desolate Boedelkamer - Amsterdam";
   "MOC - Dutch archives" -> "Dutch archives online - the access layers";
@@ -3520,6 +3536,7 @@ digraph vault {
   "MOC - Dutch archives" -> "Noord-Hollands Archief - Haarlem";
   "MOC - Dutch archives" -> "Stadsarchief Amsterdam - the notarial archive";
   "MOC - Dutch archives" -> "Stadsarchief Rotterdam - the notarial archive and scanning on demand";
+  "MOC - Dutch archives" -> "The Batavia court ranked creditors without giving reasons";
   "MOC - Dutch archives" -> "VOC digital corpus - what is online and on what terms";
   "MOC - Dutch archives" -> "VOCdata.nl - Pepping's finding list of VOC datasets and tools";
   "MOC - Dutch archives" -> "Westfries Archief - the Hoorn and Enkhuizen chambers";
@@ -3568,6 +3585,7 @@ digraph vault {
   "MOC - Entity-shielding and corporate forms" -> "Antipater sorts communities by the Stoic theory of mixture";
   "MOC - Entity-shielding and corporate forms" -> "Arthur's lock-in and capital lock-in are different objects";
   "MOC - Entity-shielding and corporate forms" -> "Barcelona law kept the commendatary's creditors off the comanda goods";
+  "MOC - Entity-shielding and corporate forms" -> "Batavia civil rolls sample 2026-12-12";
   "MOC - Entity-shielding and corporate forms" -> "Castilian compania coding and application 2026-12-01";
   "MOC - Entity-shielding and corporate forms" -> "Castilian doctrine bars transfer of a share and succession by heirs";
   "MOC - Entity-shielding and corporate forms" -> "Castilian doctrine leaves the lost capital with its owner unless a pact shifts it";
@@ -3622,6 +3640,7 @@ digraph vault {
   "MOC - Entity-shielding and corporate forms" -> "Taleb specifies the firewall in chapter 4 and condemns it in chapter 23";
   "MOC - Entity-shielding and corporate forms" -> "The Anatomy five are descriptive categories of modern corporate law";
   "MOC - Entity-shielding and corporate forms" -> "The Antwerp phases separate on two cells and the boundary is textual";
+  "MOC - Entity-shielding and corporate forms" -> "The Batavia court ranked creditors without giving reasons";
   "MOC - Entity-shielding and corporate forms" -> "The Bodmerei shield was a default rule and Amsterdam contracted out of it";
   "MOC - Entity-shielding and corporate forms" -> "The Genoese Rota absolved the unnamed participants of the papal alum appalto";
   "MOC - Entity-shielding and corporate forms" -> "The Genoese Rota binds to creditors only the partners whose names are expressed";
@@ -3954,6 +3973,7 @@ digraph vault {
   "MOC - HistorEE" -> "Arthur's lock-in and capital lock-in are different objects";
   "MOC - HistorEE" -> "Attractor selection bounds what a persistence design can resolve";
   "MOC - HistorEE" -> "Bad luck is what the ensemble average calls the modal trajectory";
+  "MOC - HistorEE" -> "Batavia civil rolls sample 2026-12-12";
   "MOC - HistorEE" -> "Bernoulli split Sempronius's cargo by the logarithm and Roy by the probability of disaster";
   "MOC - HistorEE" -> "Bilateral names two different loss rules in Genoa and Catalonia";
   "MOC - HistorEE" -> "Blind re-coding workflow - operator, coder, application";
@@ -4118,6 +4138,7 @@ digraph vault {
   "MOC - HistorEE" -> "The Anatomy five are descriptive categories of modern corporate law";
   "MOC - HistorEE" -> "The Antwerp phases separate on two cells and the boundary is textual";
   "MOC - HistorEE" -> "The Bamiyan granary wrote the liability rule into the grain transfer";
+  "MOC - HistorEE" -> "The Batavia court ranked creditors without giving reasons";
   "MOC - HistorEE" -> "The Brussels experiment - Vanhoyweghen et al 2022 and its sequels";
   "MOC - HistorEE" -> "The Copenhagen experiment - Meder et al 2021 and its pre-registered successor";
   "MOC - HistorEE" -> "The Genoese Rota absolved the unnamed participants of the papal alum appalto";
@@ -4528,6 +4549,7 @@ digraph vault {
   "MOC - Risk-sharing vs risk-pricing" -> "Agent-borne capital loss clusters in local contracts";
   "MOC - Risk-sharing vs risk-pricing" -> "Aktipis and Cronk on need-based transfers and herd survival";
   "MOC - Risk-sharing vs risk-pricing" -> "Amsterdam notaries drafted ship-pledged and goods-pledged bodemerij as one instrument";
+  "MOC - Risk-sharing vs risk-pricing" -> "Batavia civil rolls sample 2026-12-12";
   "MOC - Risk-sharing vs risk-pricing" -> "Bernoulli split Sempronius's cargo by the logarithm and Roy by the probability of disaster";
   "MOC - Risk-sharing vs risk-pricing" -> "Bilateral names two different loss rules in Genoa and Catalonia";
   "MOC - Risk-sharing vs risk-pricing" -> "Bottomry and respondentia are one institution named twice in English";
@@ -6448,6 +6470,16 @@ digraph vault {
   "The Bank of England Archive" -> "Le Bris Goetzmann Pouget 2023 on convergent evolution toward the joint-stock company";
   "The Bank of England Archive" -> "MOC - British archives";
   "The Bank of England Archive" -> "Transferable claims reconcile lock-in with member exit";
+  "The Batavia court ranked creditors without giving reasons" -> "Batavia civil rolls sample 2026-12-12";
+  "The Batavia court ranked creditors without giving reasons" -> "Desolate Boedelkamer - Amsterdam";
+  "The Batavia court ranked creditors without giving reasons" -> "GLOBALISE moves the HTR question from transcription to reading";
+  "The Batavia court ranked creditors without giving reasons" -> "GLOBALISE sweep and VOC bodemerij readings 2026-12-12";
+  "The Batavia court ranked creditors without giving reasons" -> "MOC - Dutch archives";
+  "The Batavia court ranked creditors without giving reasons" -> "MOC - Entity-shielding and corporate forms";
+  "The Batavia court ranked creditors without giving reasons" -> "MOC - HistorEE";
+  "The Batavia court ranked creditors without giving reasons" -> "The coding commons must record stated rationale not only component presence";
+  "The Batavia court ranked creditors without giving reasons" -> "The creditor limb of entity shielding has no witness";
+  "The Batavia court ranked creditors without giving reasons" -> "organizational_forms";
   "The Bazacle records - a custody problem" -> "Archives departementales de la Haute-Garonne";
   "The Bazacle records - a custody problem" -> "FranceArchives and the French access layers";
   "The Bazacle records - a custody problem" -> "Le Bris Goetzmann Pouget 2023 on convergent evolution toward the joint-stock company";
@@ -6960,6 +6992,7 @@ digraph vault {
   "The corporation is not the omega - the naties are an undisplaced niche" -> "The alleenrecht is monopoly held as tradable property";
   "The corporation is not the omega - the naties are an undisplaced niche" -> "The deficit reading of absence is the scalar ranking in evidentiary form";
   "The corporation is not the omega - the naties are an undisplaced niche" -> "The naties are a six-century Lindy institution";
+  "The creditor limb of entity shielding has no witness" -> "Batavia civil rolls sample 2026-12-12";
   "The creditor limb of entity shielding has no witness" -> "Count degrees of freedom not cells";
   "The creditor limb of entity shielding has no witness" -> "Entity shielding and owner shielding protect different trajectories";
   "The creditor limb of entity shielding has no witness" -> "Entity-shielding";
@@ -6968,6 +7001,7 @@ digraph vault {
   "The creditor limb of entity shielding has no witness" -> "MOC - Entity-shielding and corporate forms";
   "The creditor limb of entity shielding has no witness" -> "MOC - HistorEE";
   "The creditor limb of entity shielding has no witness" -> "Refusals are observations of the filter not inferences from survivors";
+  "The creditor limb of entity shielding has no witness" -> "The Batavia court ranked creditors without giving reasons";
   "The creditor limb of entity shielding has no witness" -> "The deficit reading of absence is the scalar ranking in evidentiary form";
   "The creditor limb of entity shielding has no witness" -> "The waqf partition converts absence into refusal";
   "The creditor limb of entity shielding has no witness" -> "organizational_forms";

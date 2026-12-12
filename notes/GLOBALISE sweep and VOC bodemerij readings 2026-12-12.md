@@ -38,6 +38,8 @@ This session read the `kaijogin` records and the GLOBALISE readings after the ba
 
 ## Links
 
+- [[Batavia civil rolls sample 2026-12-12]] — the creditor-limb sample (recommendation 3), done the same day
+- [[The Batavia court ranked creditors without giving reasons]]
 - [[Estado da India sweep and sea-loan sources 2026-12-06]]
 - [[GLOBALISE removes the HTR question for the VOC and leaves it standing for the EIC]]
 - [[VOC digital corpus - what is online and on what terms]]

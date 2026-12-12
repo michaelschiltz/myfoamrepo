@@ -462,3 +462,8 @@ Project hub for the book. Atomic notes hang off both this project MOC and a them
 - [[After 1400 Muslim China documents communal property not partnership]]
 - [[Yarkand legal documents - Arabic and Old Uyghur deeds under the Qarakhanids]] — reference note
 - [[Kashgar Contractual Documents Collection - Xinjiang deeds with a merchant household's archive]] — 788 Xinjiang deeds; a partnership quittance; Jarring caravan contracts
+
+## Added 2026-12-12 — the Batavia civil rolls
+
+- [[The Batavia court ranked creditors without giving reasons]] — the creditor limb of `AP2` has a witness to outcomes, not to the court's grounds
+- [[Batavia civil rolls sample 2026-12-12]] — reference note

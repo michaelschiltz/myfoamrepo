@@ -52,8 +52,13 @@ known to be **differently evidenced**, which is an argument for keeping them apa
 whether they are conceptually distinct: merging them would let the well-attested limb supply a value
 for the unattested one.
 
+## 2026-12-12: a court record that answers in outcomes
+
+The Batavia civil rolls (Zeeland copies, in GLOBALISE) rank claimants estate by estate, so they answer this limb wherever an estate holds a share or a partner's interest. A rule-drawn sample found the court's rulings give no grounds; the parties' pleadings do ([[The Batavia court ranked creditors without giving reasons]], [[Batavia civil rolls sample 2026-12-12]]). That makes the rolls a witness to outcomes and to argued grounds. A cell may cite an outcome; a ground can be cited only as a party's, or as the reader's inference where one side alone pleaded one. No entry in the sample yet puts a member's creditor against a partnership or company fund: that is the case still to find.
+
 ## Links
 
+- [[The Batavia court ranked creditors without giving reasons]]
 - [[Entity shielding and owner shielding protect different trajectories]]
 - [[Entity-shielding]]
 - [[The waqf partition converts absence into refusal]]

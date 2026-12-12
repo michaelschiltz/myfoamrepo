@@ -182,3 +182,7 @@ Thematic hub for the instrument axis: risk-*sharing* forms that keep every party
 
 - [[The Yuan official-capital ship is a state commenda with an unrecorded loss rule]] — 70:30, normative only
 - [[Capping interest at the principal is a ruin-barrier device]] — bounds compounding at double the principal
+
+## Added 2026-12-12 (ii) — bottomry in the Batavia court
+
+- [[Batavia civil rolls sample 2026-12-12]] — a surety's preference claim on a Chinese junk under a bottomry letter (1654–55); four months' sea-risk premium at six per cent a month (1658–59)
