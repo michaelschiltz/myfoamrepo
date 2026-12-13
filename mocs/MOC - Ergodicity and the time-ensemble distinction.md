@@ -196,3 +196,7 @@ Hubbed at [[MOC - Defending the ergodicity claim]]; listed here because the sour
 ## Added 2026-12-11 — Muslim merchants in China
 
 - [[Capping interest at the principal is a ruin-barrier device]] — a ceiling on multiplicative debt growth; the barrier route
+
+## Added 2026-12-13 — the reversal at the scale of a career
+
+- [[Carrying one's own goods pays over a working life and loses over a century]] — HistorEE_models: the working partner's own goods aboard, 25 against 100 years

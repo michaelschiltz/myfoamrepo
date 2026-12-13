@@ -129,6 +129,7 @@ digraph vault {
   "Cairo Geniza - the deposit and its survival rule" [fillcolor="#66a61e", fontcolor=white, shape=ellipse];
   "Cambridge University Library - the Taylor-Schechter Genizah Collection" [fillcolor="#66a61e", fontcolor=white, shape=ellipse];
   "Capping interest at the principal is a ruin-barrier device" [fillcolor="#e6ab02", fontcolor=white, shape=ellipse];
+  "Carrying one's own goods pays over a working life and loses over a century" [fillcolor="#e6ab02", fontcolor=white, shape=ellipse];
   "Casa di San Giorgio - the Genoese public debt archive" [fillcolor="#66a61e", fontcolor=white, shape=ellipse];
   "Castilian compania coding and application 2026-12-01" [fillcolor="#66a61e", fontcolor=white, shape=ellipse];
   "Castilian doctrine bars transfer of a share and succession by heirs" [fillcolor="#e6ab02", fontcolor=white, shape=ellipse];
@@ -1751,6 +1752,14 @@ digraph vault {
   "Capping interest at the principal is a ruin-barrier device" -> "Ribbit mandates exposure rather than forbidding gain";
   "Capping interest at the principal is a ruin-barrier device" -> "The Yuan official-capital ship is a state commenda with an unrecorded loss rule";
   "Capping interest at the principal is a ruin-barrier device" -> "The ortoq is the discriminating instrument";
+  "Carrying one's own goods pays over a working life and loses over a century" -> "A forecast from the record pitted against a forecast from the code locates where model and history part";
+  "Carrying one's own goods pays over a working life and loses over a century" -> "Conditioning on survival is an ensemble operation";
+  "Carrying one's own goods pays over a working life and loses over a century" -> "Goods aboard and a share of loss are survivable apart and lethal together";
+  "Carrying one's own goods pays over a working life and loses over a century" -> "MOC - Ergodicity and the time-ensemble distinction";
+  "Carrying one's own goods pays over a working life and loses over a century" -> "MOC - HistorEE";
+  "Carrying one's own goods pays over a working life and loses over a century" -> "Outright loss narrows the share of loss a labour partner can survive at sea";
+  "Carrying one's own goods pays over a working life and loses over a century" -> "Persistence samples are conditioned on non-absorption";
+  "Carrying one's own goods pays over a working life and loses over a century" -> "Time-average optimization is a survivorship property not an intention";
   "Casa di San Giorgio - the Genoese public debt archive" -> "Archivio di Stato di Genova";
   "Casa di San Giorgio - the Genoese public debt archive" -> "Archivio di Stato di Roma - the luoghi di monte";
   "Casa di San Giorgio - the Genoese public debt archive" -> "MOC - Entity-shielding and corporate forms";
@@ -2694,6 +2703,7 @@ digraph vault {
   "Glaeser and Scheinkman 1998 on interest restrictions as social insurance" -> "Rubin 2009 on the interest ban as a curb on overborrowing under Church insurance";
   "Glaeser and Scheinkman 1998 on interest restrictions as social insurance" -> "Temin and Voth 2008 test predictions Glaeser and Scheinkman did not make";
   "Goods aboard and a share of loss are survivable apart and lethal together" -> "A forecast from the record pitted against a forecast from the code locates where model and history part";
+  "Goods aboard and a share of loss are survivable apart and lethal together" -> "Carrying one's own goods pays over a working life and loses over a century";
   "Goods aboard and a share of loss are survivable apart and lethal together" -> "MOC - HistorEE";
   "Goods aboard and a share of loss are survivable apart and lethal together" -> "MOC - Risk-sharing vs risk-pricing";
   "Goods aboard and a share of loss are survivable apart and lethal together" -> "Naviganti - Latin Christendom rejected the sea loan too";
@@ -3740,6 +3750,7 @@ digraph vault {
   "MOC - Ergodicity and the time-ensemble distinction" -> "Bad luck is what the ensemble average calls the modal trajectory";
   "MOC - Ergodicity and the time-ensemble distinction" -> "Bernoulli split Sempronius's cargo by the logarithm and Roy by the probability of disaster";
   "MOC - Ergodicity and the time-ensemble distinction" -> "Capping interest at the principal is a ruin-barrier device";
+  "MOC - Ergodicity and the time-ensemble distinction" -> "Carrying one's own goods pays over a working life and loses over a century";
   "MOC - Ergodicity and the time-ensemble distinction" -> "Common shocks leave the cross-section a single realisation";
   "MOC - Ergodicity and the time-ensemble distinction" -> "Conditioning on survival is an ensemble operation";
   "MOC - Ergodicity and the time-ensemble distinction" -> "Connaughton Lamb and Paillusson 2026 on what ergodicity is";
@@ -4020,6 +4031,7 @@ digraph vault {
   "MOC - HistorEE" -> "Bilateral names two different loss rules in Genoa and Catalonia";
   "MOC - HistorEE" -> "Blind re-coding workflow - operator, coder, application";
   "MOC - HistorEE" -> "Capping interest at the principal is a ruin-barrier device";
+  "MOC - HistorEE" -> "Carrying one's own goods pays over a working life and loses over a century";
   "MOC - HistorEE" -> "Castilian compania coding and application 2026-12-01";
   "MOC - HistorEE" -> "Castilian doctrine bars transfer of a share and succession by heirs";
   "MOC - HistorEE" -> "Castilian doctrine leaves the lost capital with its owner unless a pact shifts it";

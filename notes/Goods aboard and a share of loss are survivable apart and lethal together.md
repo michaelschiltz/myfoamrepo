@@ -31,6 +31,14 @@ Both are combinations the model finds survivable. This is a reading beside the m
 
 With a sea loan at the fair premium (about 3 % a year), the lender bears the wreck, and a share of loss stays survivable, up to 0.16–0.32. At three times the fair premium no share is survivable, because the premium drains savings that a small profit share cannot rebuild. Historical sea-loan premiums were far above the fair rate (25–33 % for western Mediterranean round trips, with interest; Harris 2023, page not read). So the remedy cost most where it was needed most. *Naviganti* then took it away in the Latin West ([[Naviganti - Latin Christendom rejected the sea loan too]]).
 
+## His capital in the venture instead (sixth round)
+
+The record has a third place for the agent's capital: committed to the joint venture beside the investor's (the Venetian *societas maris*; the Catalan *ad societatem*). In the model that placing escapes the double blow. At a tenth of the loss under the Catalan rule, his survival is 1.000 with half his savings in the venture, against 0.572 with half aboard. Two loss rules then part sharply:
+- **Loss following contribution** (the Venetian "remainder shared as contributed") makes his capital safe at every profit share from 0.10 to 0.50.
+- **Loss following the profit share, out of his estate** (the Catalan rule) stays as narrow as at home, up to 0.17–0.21.
+
+The record has the first in number (32 of 121 Venetian instances are *societas maris*) and the second rarely (2 of 118 Madurell instances). That is a reading beside the model, not a test.
+
 ## Weak points
 
 - **The riding share is assumed.** The sources do not give the share of an agent's wealth that travelled with a comanda.
@@ -40,6 +48,7 @@ With a sea loan at the fair premium (about 3 % a year), the lender bears the wre
 ## Links
 
 - [[Outright loss narrows the share of loss a labour partner can survive at sea]]
+- [[Carrying one's own goods pays over a working life and loses over a century]]
 - [[A forecast from the record pitted against a forecast from the code locates where model and history part]]
 - [[The sea loan is a contingent claim not a loan]]
 - [[MOC - Risk-sharing vs risk-pricing]]

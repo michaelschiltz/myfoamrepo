@@ -95,7 +95,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "A forecast from the record pitted against a forecast from the code locates where model and history part",
-      "value": 18,
+      "value": 19,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -1153,6 +1153,15 @@
       "shape": "dot"
     },
     {
+      "id": "Carrying one's own goods pays over a working life and loses over a century",
+      "type": "permanent",
+      "group": "seed",
+      "label": "Carrying one's own goods pays over a working life and loses over a century",
+      "value": 12,
+      "color": "#e6ab02",
+      "shape": "dot"
+    },
+    {
       "id": "Casa di San Giorgio - the Genoese public debt archive",
       "type": "reference",
       "group": "reference",
@@ -1382,7 +1391,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Conditioning on survival is an ensemble operation",
-      "value": 29,
+      "value": 30,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -2129,7 +2138,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Goods aboard and a share of loss are survivable apart and lethal together",
-      "value": 10,
+      "value": 12,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -3497,7 +3506,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Outright loss narrows the share of loss a labour partner can survive at sea",
-      "value": 15,
+      "value": 16,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -3578,7 +3587,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Persistence samples are conditioned on non-absorption",
-      "value": 74,
+      "value": 75,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -6071,7 +6080,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Time-average optimization is a survivorship property not an intention",
-      "value": 72,
+      "value": 73,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -6557,7 +6566,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - Ergodicity and the time-ensemble distinction",
-      "value": 263,
+      "value": 265,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -6602,7 +6611,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - HistorEE",
-      "value": 738,
+      "value": 740,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -10758,6 +10767,38 @@
       "to": "The ortoq is the discriminating instrument"
     },
     {
+      "from": "Carrying one's own goods pays over a working life and loses over a century",
+      "to": "A forecast from the record pitted against a forecast from the code locates where model and history part"
+    },
+    {
+      "from": "Carrying one's own goods pays over a working life and loses over a century",
+      "to": "Conditioning on survival is an ensemble operation"
+    },
+    {
+      "from": "Carrying one's own goods pays over a working life and loses over a century",
+      "to": "Goods aboard and a share of loss are survivable apart and lethal together"
+    },
+    {
+      "from": "Carrying one's own goods pays over a working life and loses over a century",
+      "to": "MOC - Ergodicity and the time-ensemble distinction"
+    },
+    {
+      "from": "Carrying one's own goods pays over a working life and loses over a century",
+      "to": "MOC - HistorEE"
+    },
+    {
+      "from": "Carrying one's own goods pays over a working life and loses over a century",
+      "to": "Outright loss narrows the share of loss a labour partner can survive at sea"
+    },
+    {
+      "from": "Carrying one's own goods pays over a working life and loses over a century",
+      "to": "Persistence samples are conditioned on non-absorption"
+    },
+    {
+      "from": "Carrying one's own goods pays over a working life and loses over a century",
+      "to": "Time-average optimization is a survivorship property not an intention"
+    },
+    {
       "from": "Casa di San Giorgio - the Genoese public debt archive",
       "to": "Archivio di Stato di Genova"
     },
@@ -14528,6 +14569,10 @@
     {
       "from": "Goods aboard and a share of loss are survivable apart and lethal together",
       "to": "A forecast from the record pitted against a forecast from the code locates where model and history part"
+    },
+    {
+      "from": "Goods aboard and a share of loss are survivable apart and lethal together",
+      "to": "Carrying one's own goods pays over a working life and loses over a century"
     },
     {
       "from": "Goods aboard and a share of loss are survivable apart and lethal together",
@@ -18715,6 +18760,10 @@
     },
     {
       "from": "MOC - Ergodicity and the time-ensemble distinction",
+      "to": "Carrying one's own goods pays over a working life and loses over a century"
+    },
+    {
+      "from": "MOC - Ergodicity and the time-ensemble distinction",
       "to": "Common shocks leave the cross-section a single realisation"
     },
     {
@@ -19832,6 +19881,10 @@
     {
       "from": "MOC - HistorEE",
       "to": "Capping interest at the principal is a ruin-barrier device"
+    },
+    {
+      "from": "MOC - HistorEE",
+      "to": "Carrying one's own goods pays over a working life and loses over a century"
     },
     {
       "from": "MOC - HistorEE",
