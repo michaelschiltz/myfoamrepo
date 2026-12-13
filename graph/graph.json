@@ -95,7 +95,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "A forecast from the record pitted against a forecast from the code locates where model and history part",
-      "value": 16,
+      "value": 17,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -2885,7 +2885,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Lumpy loss alone closes the labour partner's share of loss at sea",
-      "value": 15,
+      "value": 18,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -3317,7 +3317,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "No prior work runs historical loss rules through simulated survival",
-      "value": 10,
+      "value": 11,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -3480,6 +3480,15 @@
       "group": "seed",
       "label": "Outcome-coupling is the condition of legibility",
       "value": 25,
+      "color": "#e6ab02",
+      "shape": "dot"
+    },
+    {
+      "id": "Outright loss narrows the share of loss a labour partner can survive at sea",
+      "type": "permanent",
+      "group": "seed",
+      "label": "Outright loss narrows the share of loss a labour partner can survive at sea",
+      "value": 13,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -3677,7 +3686,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Premiums overstate the total-loss hazard about threefold",
-      "value": 8,
+      "value": 9,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -5558,7 +5567,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "The isqa refuses the agent's shield",
-      "value": 41,
+      "value": 42,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -6053,7 +6062,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Time-average optimization is a survivorship property not an intention",
-      "value": 71,
+      "value": 72,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -6539,7 +6548,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - Ergodicity and the time-ensemble distinction",
-      "value": 262,
+      "value": 263,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -6584,7 +6593,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - HistorEE",
-      "value": 734,
+      "value": 736,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -6656,7 +6665,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - Risk-sharing vs risk-pricing",
-      "value": 256,
+      "value": 257,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -17037,6 +17046,10 @@
     },
     {
       "from": "Lumpy loss alone closes the labour partner's share of loss at sea",
+      "to": "Outright loss narrows the share of loss a labour partner can survive at sea"
+    },
+    {
+      "from": "Lumpy loss alone closes the labour partner's share of loss at sea",
       "to": "Pooling pays only where ventures grow on average"
     },
     {
@@ -20186,6 +20199,10 @@
     {
       "from": "MOC - HistorEE",
       "to": "Olivares's junta coded the asiento as a privileged company"
+    },
+    {
+      "from": "MOC - HistorEE",
+      "to": "Outright loss narrows the share of loss a labour partner can survive at sea"
     },
     {
       "from": "MOC - HistorEE",
@@ -24926,6 +24943,42 @@
     {
       "from": "Outcome-coupling is the condition of legibility",
       "to": "Selection frequency trades against organizational memory"
+    },
+    {
+      "from": "Outright loss narrows the share of loss a labour partner can survive at sea",
+      "to": "A forecast from the record pitted against a forecast from the code locates where model and history part"
+    },
+    {
+      "from": "Outright loss narrows the share of loss a labour partner can survive at sea",
+      "to": "Lumpy loss alone closes the labour partner's share of loss at sea"
+    },
+    {
+      "from": "Outright loss narrows the share of loss a labour partner can survive at sea",
+      "to": "MOC - Ergodicity and the time-ensemble distinction"
+    },
+    {
+      "from": "Outright loss narrows the share of loss a labour partner can survive at sea",
+      "to": "MOC - HistorEE"
+    },
+    {
+      "from": "Outright loss narrows the share of loss a labour partner can survive at sea",
+      "to": "MOC - Risk-sharing vs risk-pricing"
+    },
+    {
+      "from": "Outright loss narrows the share of loss a labour partner can survive at sea",
+      "to": "No prior work runs historical loss rules through simulated survival"
+    },
+    {
+      "from": "Outright loss narrows the share of loss a labour partner can survive at sea",
+      "to": "Premiums overstate the total-loss hazard about threefold"
+    },
+    {
+      "from": "Outright loss narrows the share of loss a labour partner can survive at sea",
+      "to": "The isqa refuses the agent's shield"
+    },
+    {
+      "from": "Outright loss narrows the share of loss a labour partner can survive at sea",
+      "to": "Time-average optimization is a survivorship property not an intention"
     },
     {
       "from": "PARES - the access layer for the Spanish state archives",

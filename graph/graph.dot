@@ -388,6 +388,7 @@ digraph vault {
   "Osaka University of Commerce - the Museum of Commercial History" [fillcolor="#66a61e", fontcolor=white, shape=ellipse];
   "Osmanli Arsivi - Istanbul" [fillcolor="#66a61e", fontcolor=white, shape=ellipse];
   "Outcome-coupling is the condition of legibility" [fillcolor="#e6ab02", fontcolor=white, shape=ellipse];
+  "Outright loss narrows the share of loss a labour partner can survive at sea" [fillcolor="#e6ab02", fontcolor=white, shape=ellipse];
   "PARES - the access layer for the Spanish state archives" [fillcolor="#66a61e", fontcolor=white, shape=ellipse];
   "PRC archival access - photography forbidden and catalogues curated" [fillcolor="#66a61e", fontcolor=white, shape=ellipse];
   "Parlement de Paris - serie X" [fillcolor="#66a61e", fontcolor=white, shape=ellipse];
@@ -3323,6 +3324,7 @@ digraph vault {
   "Lumpy loss alone closes the labour partner's share of loss at sea" -> "MOC - HistorEE";
   "Lumpy loss alone closes the labour partner's share of loss at sea" -> "MOC - Risk-sharing vs risk-pricing";
   "Lumpy loss alone closes the labour partner's share of loss at sea" -> "No prior work runs historical loss rules through simulated survival";
+  "Lumpy loss alone closes the labour partner's share of loss at sea" -> "Outright loss narrows the share of loss a labour partner can survive at sea";
   "Lumpy loss alone closes the labour partner's share of loss at sea" -> "Pooling pays only where ventures grow on average";
   "Lumpy loss alone closes the labour partner's share of loss at sea" -> "Pooling's sign is set by the correlation of its baskets";
   "Lumpy loss alone closes the labour partner's share of loss at sea" -> "Premiums overstate the total-loss hazard about threefold";
@@ -4111,6 +4113,7 @@ digraph vault {
   "MOC - HistorEE" -> "Okurasho 1915 - a Finance Ministry survey of mujin with eleven rulebooks";
   "MOC - HistorEE" -> "Old Uyghur ortok also names co-owners with recorded shares";
   "MOC - HistorEE" -> "Olivares's junta coded the asiento as a privileged company";
+  "MOC - HistorEE" -> "Outright loss narrows the share of loss a labour partner can survive at sea";
   "MOC - HistorEE" -> "Path dependence literature";
   "MOC - HistorEE" -> "Path dependence requires naming the non-commuting operation";
   "MOC - HistorEE" -> "Permanent capital pools across voyages as well as across partners";
@@ -5296,6 +5299,15 @@ digraph vault {
   "Outcome-coupling is the condition of legibility" -> "MOC - Risk-sharing vs risk-pricing";
   "Outcome-coupling is the condition of legibility" -> "Pricing risk does not remove it";
   "Outcome-coupling is the condition of legibility" -> "Selection frequency trades against organizational memory";
+  "Outright loss narrows the share of loss a labour partner can survive at sea" -> "A forecast from the record pitted against a forecast from the code locates where model and history part";
+  "Outright loss narrows the share of loss a labour partner can survive at sea" -> "Lumpy loss alone closes the labour partner's share of loss at sea";
+  "Outright loss narrows the share of loss a labour partner can survive at sea" -> "MOC - Ergodicity and the time-ensemble distinction";
+  "Outright loss narrows the share of loss a labour partner can survive at sea" -> "MOC - HistorEE";
+  "Outright loss narrows the share of loss a labour partner can survive at sea" -> "MOC - Risk-sharing vs risk-pricing";
+  "Outright loss narrows the share of loss a labour partner can survive at sea" -> "No prior work runs historical loss rules through simulated survival";
+  "Outright loss narrows the share of loss a labour partner can survive at sea" -> "Premiums overstate the total-loss hazard about threefold";
+  "Outright loss narrows the share of loss a labour partner can survive at sea" -> "The isqa refuses the agent's shield";
+  "Outright loss narrows the share of loss a labour partner can survive at sea" -> "Time-average optimization is a survivorship property not an intention";
   "PARES - the access layer for the Spanish state archives" -> "Archivo Foral de Bizkaia - the Consulado de Bilbao";
   "PARES - the access layer for the Spanish state archives" -> "Archivo General de Indias - Sevilla";
   "PARES - the access layer for the Spanish state archives" -> "Archivo General de Simancas";

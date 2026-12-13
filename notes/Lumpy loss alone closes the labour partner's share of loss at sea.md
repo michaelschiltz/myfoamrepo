@@ -31,6 +31,8 @@ The investor's break-even shares are affected too. When the partner is ruined th
 
 The rerun holds his savings idle during the partnership. It is the fourth pre-registered round of HistorEE_models, and its readings replace this note's. The errata are in `predictions/2026-12-13-calibrated-jumps-SCORED.md` and `-recalibrated-hazard-SCORED.md`.
 
+**Replaced by [[Outright loss narrows the share of loss a labour partner can survive at sea]]** (the rerun with his savings held at home or spread by capital).
+
 The original text follows unchanged.
 
 In the commenda setting of HistorEE_models (investor 1, labour partner 0.2 and unable to trade alone, ruin absorbing at a tenth of each start, a century of annual ventures), adding the outright loss of a venture at a hazard of 0.05–0.20 a year, with no salvage, makes every contract in which the labour partner bears loss in proportion to his profit share non-survivable for him. This holds at every diffusion tested (σ 0.10–0.30). The comparison is held at **equal ensemble mean**: the drift is raised so that a venture's expected return is the same with jumps as without. The jump changes only the shape of the risk, and every effect it has is a gap between the time average and the ensemble average.
