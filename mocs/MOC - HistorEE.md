@@ -477,3 +477,4 @@ Project hub for the book. Atomic notes hang off both this project MOC and a them
 - [[Lumpy loss alone closes the labour partner's share of loss at sea]] — at equal mean, outright loss closes the agent-loss region at every σ tested
 - [[Premiums overstate the total-loss hazard about threefold]] — Antwerp 1562–63 claims against premiums
 - [[No prior work runs historical loss rules through simulated survival]] — the precedents, the rival account (Williamson), and the claim as it can be made
+- [[A forecast from the record pitted against a forecast from the code locates where model and history part]] — the forecasting method from the fourth round on: MS from the record, the assistant from the code

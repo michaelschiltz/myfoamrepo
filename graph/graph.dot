@@ -11,6 +11,7 @@ digraph vault {
   "A decaying surname mean cannot separate one process from a mixture of lineages" [fillcolor="#e6ab02", fontcolor=white, shape=ellipse];
   "A difference between coded forms is a difference of evidence, vocabulary or form" [fillcolor="#e6ab02", fontcolor=white, shape=ellipse];
   "A fair wager lowers both trajectories which maysir forbids and skin in the game permits" [fillcolor="#e6ab02", fontcolor=white, shape=ellipse];
+  "A forecast from the record pitted against a forecast from the code locates where model and history part" [fillcolor="#e6ab02", fontcolor=white, shape=ellipse];
   "A heuristic is defended by its error distribution not by its accuracy" [fillcolor="#e6ab02", fontcolor=white, shape=ellipse];
   "A long-horizon persistence coefficient bounds no relaxation time" [fillcolor="#e6ab02", fontcolor=white, shape=ellipse];
   "A merchant's estate abroad is where the Geniza and Guangzhou can be compared" [fillcolor="#e6ab02", fontcolor=white, shape=ellipse];
@@ -840,6 +841,19 @@ digraph vault {
   "A fair wager lowers both trajectories which maysir forbids and skin in the game permits" -> "MOC - Risk-sharing vs risk-pricing";
   "A fair wager lowers both trajectories which maysir forbids and skin in the game permits" -> "Skin in the game";
   "A fair wager lowers both trajectories which maysir forbids and skin in the game permits" -> "Taleb 2012 on antifragility - loci for the time-ensemble distinction";
+  "A forecast from the record pitted against a forecast from the code locates where model and history part" -> "A prediction is evidence only if its priority is committed";
+  "A forecast from the record pitted against a forecast from the code locates where model and history part" -> "Conditioning on survival is an ensemble operation";
+  "A forecast from the record pitted against a forecast from the code locates where model and history part" -> "Doctrine, deed and conduct are three layers and the time-average test needs all three";
+  "A forecast from the record pitted against a forecast from the code locates where model and history part" -> "Lumpy loss alone closes the labour partner's share of loss at sea";
+  "A forecast from the record pitted against a forecast from the code locates where model and history part" -> "MOC - HistorEE";
+  "A forecast from the record pitted against a forecast from the code locates where model and history part" -> "MOC - Historiography and method";
+  "A forecast from the record pitted against a forecast from the code locates where model and history part" -> "No prior work runs historical loss rules through simulated survival";
+  "A forecast from the record pitted against a forecast from the code locates where model and history part" -> "Persistence samples are conditioned on non-absorption";
+  "A forecast from the record pitted against a forecast from the code locates where model and history part" -> "Taleb reads survival as evidence about the survivor and we read it as evidence about the filter";
+  "A forecast from the record pitted against a forecast from the code locates where model and history part" -> "The isqa is Lindy because captive not because robust";
+  "A forecast from the record pitted against a forecast from the code locates where model and history part" -> "The laboratory tests the choice and the archive tests the pool";
+  "A forecast from the record pitted against a forecast from the code locates where model and history part" -> "The record of non-survivors survives where failure was administered";
+  "A forecast from the record pitted against a forecast from the code locates where model and history part" -> "Time-average optimization is a survivorship property not an intention";
   "A heuristic is defended by its error distribution not by its accuracy" -> "Antifragility is defined by an ensemble Jensen gap";
   "A heuristic is defended by its error distribution not by its accuracy" -> "Harmless irrationality and costly ritual are licensed on opposite grounds";
   "A heuristic is defended by its error distribution not by its accuracy" -> "MOC - Defending the ergodicity claim";
@@ -3960,6 +3974,7 @@ digraph vault {
   "MOC - HistorEE" -> "A decaying surname mean cannot separate one process from a mixture of lineages";
   "MOC - HistorEE" -> "A difference between coded forms is a difference of evidence, vocabulary or form";
   "MOC - HistorEE" -> "A fair wager lowers both trajectories which maysir forbids and skin in the game permits";
+  "MOC - HistorEE" -> "A forecast from the record pitted against a forecast from the code locates where model and history part";
   "MOC - HistorEE" -> "A heuristic is defended by its error distribution not by its accuracy";
   "MOC - HistorEE" -> "A merchant's estate abroad is where the Geniza and Guangzhou can be compared";
   "MOC - HistorEE" -> "A migrated institution collects local names not local forms";
@@ -4260,6 +4275,7 @@ digraph vault {
   "MOC - Historiography and method" -> "A claim set chosen after the coding reports the analyst";
   "MOC - Historiography and method" -> "A decaying surname mean cannot separate one process from a mixture of lineages";
   "MOC - Historiography and method" -> "A difference between coded forms is a difference of evidence, vocabulary or form";
+  "MOC - Historiography and method" -> "A forecast from the record pitted against a forecast from the code locates where model and history part";
   "MOC - Historiography and method" -> "A long-horizon persistence coefficient bounds no relaxation time";
   "MOC - Historiography and method" -> "A migrated institution collects local names not local forms";
   "MOC - Historiography and method" -> "A persistence parameter stable across regime change indicts the measure";

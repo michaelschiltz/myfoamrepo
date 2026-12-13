@@ -91,6 +91,15 @@
       "shape": "dot"
     },
     {
+      "id": "A forecast from the record pitted against a forecast from the code locates where model and history part",
+      "type": "permanent",
+      "group": "seed",
+      "label": "A forecast from the record pitted against a forecast from the code locates where model and history part",
+      "value": 16,
+      "color": "#e6ab02",
+      "shape": "dot"
+    },
+    {
       "id": "A heuristic is defended by its error distribution not by its accuracy",
       "type": "permanent",
       "group": "seed",
@@ -176,7 +185,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "A prediction is evidence only if its priority is committed",
-      "value": 19,
+      "value": 20,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -1373,7 +1382,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Conditioning on survival is an ensemble operation",
-      "value": 28,
+      "value": 29,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -1616,7 +1625,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Doctrine, deed and conduct are three layers and the time-average test needs all three",
-      "value": 32,
+      "value": 33,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -2876,7 +2885,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Lumpy loss alone closes the labour partner's share of loss at sea",
-      "value": 14,
+      "value": 15,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -3308,7 +3317,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "No prior work runs historical loss rules through simulated survival",
-      "value": 9,
+      "value": 10,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -3551,7 +3560,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Persistence samples are conditioned on non-absorption",
-      "value": 73,
+      "value": 74,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -4649,7 +4658,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Taleb reads survival as evidence about the survivor and we read it as evidence about the filter",
-      "value": 56,
+      "value": 57,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -5540,7 +5549,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "The isqa is Lindy because captive not because robust",
-      "value": 29,
+      "value": 30,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -5585,7 +5594,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "The laboratory tests the choice and the archive tests the pool",
-      "value": 31,
+      "value": 32,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -5819,7 +5828,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "The record of non-survivors survives where failure was administered",
-      "value": 44,
+      "value": 45,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -6044,7 +6053,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Time-average optimization is a survivorship property not an intention",
-      "value": 70,
+      "value": 71,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -6575,7 +6584,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - HistorEE",
-      "value": 732,
+      "value": 734,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -6584,7 +6593,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - Historiography and method",
-      "value": 302,
+      "value": 304,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -7097,6 +7106,58 @@
     {
       "from": "A fair wager lowers both trajectories which maysir forbids and skin in the game permits",
       "to": "Taleb 2012 on antifragility - loci for the time-ensemble distinction"
+    },
+    {
+      "from": "A forecast from the record pitted against a forecast from the code locates where model and history part",
+      "to": "A prediction is evidence only if its priority is committed"
+    },
+    {
+      "from": "A forecast from the record pitted against a forecast from the code locates where model and history part",
+      "to": "Conditioning on survival is an ensemble operation"
+    },
+    {
+      "from": "A forecast from the record pitted against a forecast from the code locates where model and history part",
+      "to": "Doctrine, deed and conduct are three layers and the time-average test needs all three"
+    },
+    {
+      "from": "A forecast from the record pitted against a forecast from the code locates where model and history part",
+      "to": "Lumpy loss alone closes the labour partner's share of loss at sea"
+    },
+    {
+      "from": "A forecast from the record pitted against a forecast from the code locates where model and history part",
+      "to": "MOC - HistorEE"
+    },
+    {
+      "from": "A forecast from the record pitted against a forecast from the code locates where model and history part",
+      "to": "MOC - Historiography and method"
+    },
+    {
+      "from": "A forecast from the record pitted against a forecast from the code locates where model and history part",
+      "to": "No prior work runs historical loss rules through simulated survival"
+    },
+    {
+      "from": "A forecast from the record pitted against a forecast from the code locates where model and history part",
+      "to": "Persistence samples are conditioned on non-absorption"
+    },
+    {
+      "from": "A forecast from the record pitted against a forecast from the code locates where model and history part",
+      "to": "Taleb reads survival as evidence about the survivor and we read it as evidence about the filter"
+    },
+    {
+      "from": "A forecast from the record pitted against a forecast from the code locates where model and history part",
+      "to": "The isqa is Lindy because captive not because robust"
+    },
+    {
+      "from": "A forecast from the record pitted against a forecast from the code locates where model and history part",
+      "to": "The laboratory tests the choice and the archive tests the pool"
+    },
+    {
+      "from": "A forecast from the record pitted against a forecast from the code locates where model and history part",
+      "to": "The record of non-survivors survives where failure was administered"
+    },
+    {
+      "from": "A forecast from the record pitted against a forecast from the code locates where model and history part",
+      "to": "Time-average optimization is a survivorship property not an intention"
     },
     {
       "from": "A heuristic is defended by its error distribution not by its accuracy",
@@ -19580,6 +19641,10 @@
     },
     {
       "from": "MOC - HistorEE",
+      "to": "A forecast from the record pitted against a forecast from the code locates where model and history part"
+    },
+    {
+      "from": "MOC - HistorEE",
       "to": "A heuristic is defended by its error distribution not by its accuracy"
     },
     {
@@ -20777,6 +20842,10 @@
     {
       "from": "MOC - Historiography and method",
       "to": "A difference between coded forms is a difference of evidence, vocabulary or form"
+    },
+    {
+      "from": "MOC - Historiography and method",
+      "to": "A forecast from the record pitted against a forecast from the code locates where model and history part"
     },
     {
       "from": "MOC - Historiography and method",
