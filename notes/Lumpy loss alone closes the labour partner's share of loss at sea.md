@@ -10,6 +10,29 @@ status: seed
 
 # Lumpy loss alone closes the labour partner's share of loss at sea
 
+## Withdrawn 2026-12-13, pending the rerun
+
+**The claim in the title is withdrawn.** The closing is produced by how the model invests the labour partner's savings, not by the loss rule. In `settle(::Contract)` his wealth outside the partnership runs with `alone`. Once it reaches `kmin` = 0.5, it is a single venture of his own each year, exposed to the same outright loss, and with nothing salvaged one loss ruins him.
+
+Under the *Consolat* rule he bears no loss at all, so that venture is his only route to ruin, and his survival still falls with the hazard. At σ = 0.20, two ventures, a tenth of the profit, it is:
+
+| Hazard | *Consolat* rule | Loss as profit share |
+|---|---|---|
+| 0 | 1.00 | 0.99 |
+| 0.005 | 0.85 | 0.82 |
+| 0.03 | 0.45 | 0.42 |
+| 0.05 | 0.37 | 0.36 |
+
+With half salvaged it is 1.00 at every hazard. No contract tested keeps him alive at sea, the *Consolat* comanda included. The sentence below that "only the zero-agent-loss contracts keep him alive" is withdrawn with the title.
+
+**What survives is narrower.** Above a tenth of the profit, a loss share still costs him survival beyond that ceiling. At a quarter share and a hazard of 0.03, his survival is 0.19 against 0.38 without a loss share. The Roman default gives 0.12 against 0.33 at the same profit share.
+
+The investor's break-even shares are affected too. When the partner is ruined the partnership dissolves, and the investor's capital sits idle, so the diversification figures below are also withdrawn pending the rerun. The single-venture result is not: there the investor's own capital is lost outright.
+
+The rerun holds his savings idle during the partnership. It is the fourth pre-registered round of HistorEE_models, and its readings replace this note's. The errata are in `predictions/2026-12-13-calibrated-jumps-SCORED.md` and `-recalibrated-hazard-SCORED.md`.
+
+The original text follows unchanged.
+
 In the commenda setting of HistorEE_models (investor 1, labour partner 0.2 and unable to trade alone, ruin absorbing at a tenth of each start, a century of annual ventures), adding the outright loss of a venture at a hazard of 0.05–0.20 a year, with no salvage, makes every contract in which the labour partner bears loss in proportion to his profit share non-survivable for him. This holds at every diffusion tested (σ 0.10–0.30). The comparison is held at **equal ensemble mean**: the drift is raised so that a venture's expected return is the same with jumps as without. The jump changes only the shape of the risk, and every effect it has is a gap between the time average and the ensemble average.
 
 On land (no jumps, σ = 0.15) the same contracts are survivable across profit shares of 0.10–0.50. The terrain pattern — agent-borne loss tolerated on land, shed at sea — therefore does not need the sea to be more volatile, only lumpier. The 2026-12-12 run had needed σ above 0.2–0.3 to produce it.

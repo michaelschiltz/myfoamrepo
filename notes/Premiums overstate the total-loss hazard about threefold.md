@@ -26,7 +26,7 @@ Two other sources agree in direction:
 
 ## Consequence
 
-Reading Heers' 1485 hull rates (8–12 % a year for large ships) as total-loss probabilities, as the first calibration of HistorEE_models did, gives a hazard of about 0.10 a year. That figure is an upper bound. A central value of 0.03–0.05 is better supported. The finding in [[Lumpy loss alone closes the labour partner's share of loss at sea]] holds at 0.05.
+Reading Heers' 1485 hull rates (8–12 % a year for large ships) as total-loss probabilities, as the first calibration of HistorEE_models did, gives a hazard of about 0.10 a year. That figure is an upper bound. A central value of 0.03–0.05 is better supported. The finding in [[Lumpy loss alone closes the labour partner's share of loss at sea]] holds at 0.05. (That finding was withdrawn on 2026-12-13: the closing comes from how the model invests the partner's savings; see that note.)
 
 ## Weak points
 
