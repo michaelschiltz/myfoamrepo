@@ -48,6 +48,7 @@ Access to diversification is set by capital. That asymmetry is what an ergodicit
 ## Links
 
 - [[A forecast from the record pitted against a forecast from the code locates where model and history part]]
+- [[Goods aboard and a share of loss are survivable apart and lethal together]]
 - [[Lumpy loss alone closes the labour partner's share of loss at sea]]
 - [[Premiums overstate the total-loss hazard about threefold]]
 - [[No prior work runs historical loss rules through simulated survival]]

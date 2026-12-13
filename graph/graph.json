@@ -95,7 +95,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "A forecast from the record pitted against a forecast from the code locates where model and history part",
-      "value": 17,
+      "value": 18,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -2125,6 +2125,15 @@
       "shape": "dot"
     },
     {
+      "id": "Goods aboard and a share of loss are survivable apart and lethal together",
+      "type": "permanent",
+      "group": "seed",
+      "label": "Goods aboard and a share of loss are survivable apart and lethal together",
+      "value": 10,
+      "color": "#e6ab02",
+      "shape": "dot"
+    },
+    {
       "id": "Google Deep Review - checks the derivation not the archive",
       "type": "reference",
       "group": "reference",
@@ -3290,7 +3299,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Naviganti - Latin Christendom rejected the sea loan too",
-      "value": 28,
+      "value": 29,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -3488,7 +3497,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Outright loss narrows the share of loss a labour partner can survive at sea",
-      "value": 13,
+      "value": 15,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -4244,7 +4253,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Skin in the game is asymmetric in the mudaraba",
-      "value": 37,
+      "value": 38,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -5855,7 +5864,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "The sea loan is a contingent claim not a loan",
-      "value": 30,
+      "value": 31,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -6593,7 +6602,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - HistorEE",
-      "value": 736,
+      "value": 738,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -6665,7 +6674,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - Risk-sharing vs risk-pricing",
-      "value": 257,
+      "value": 258,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -14517,6 +14526,34 @@
       "to": "Temin and Voth 2008 test predictions Glaeser and Scheinkman did not make"
     },
     {
+      "from": "Goods aboard and a share of loss are survivable apart and lethal together",
+      "to": "A forecast from the record pitted against a forecast from the code locates where model and history part"
+    },
+    {
+      "from": "Goods aboard and a share of loss are survivable apart and lethal together",
+      "to": "MOC - HistorEE"
+    },
+    {
+      "from": "Goods aboard and a share of loss are survivable apart and lethal together",
+      "to": "MOC - Risk-sharing vs risk-pricing"
+    },
+    {
+      "from": "Goods aboard and a share of loss are survivable apart and lethal together",
+      "to": "Naviganti - Latin Christendom rejected the sea loan too"
+    },
+    {
+      "from": "Goods aboard and a share of loss are survivable apart and lethal together",
+      "to": "Outright loss narrows the share of loss a labour partner can survive at sea"
+    },
+    {
+      "from": "Goods aboard and a share of loss are survivable apart and lethal together",
+      "to": "Skin in the game is asymmetric in the mudaraba"
+    },
+    {
+      "from": "Goods aboard and a share of loss are survivable apart and lethal together",
+      "to": "The sea loan is a contingent claim not a loan"
+    },
+    {
       "from": "Google Deep Review - checks the derivation not the archive",
       "to": "Blind re-coding workflow - operator, coder, application"
     },
@@ -19994,6 +20031,10 @@
     },
     {
       "from": "MOC - HistorEE",
+      "to": "Goods aboard and a share of loss are survivable apart and lethal together"
+    },
+    {
+      "from": "MOC - HistorEE",
       "to": "Greif Mokyr and Tabellini 2025 on the clan and the corporation - loci for strand 3"
     },
     {
@@ -24947,6 +24988,10 @@
     {
       "from": "Outright loss narrows the share of loss a labour partner can survive at sea",
       "to": "A forecast from the record pitted against a forecast from the code locates where model and history part"
+    },
+    {
+      "from": "Outright loss narrows the share of loss a labour partner can survive at sea",
+      "to": "Goods aboard and a share of loss are survivable apart and lethal together"
     },
     {
       "from": "Outright loss narrows the share of loss a labour partner can survive at sea",
