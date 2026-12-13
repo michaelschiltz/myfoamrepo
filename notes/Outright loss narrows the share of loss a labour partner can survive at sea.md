@@ -23,7 +23,14 @@ With half the cargo salvaged, the largest survivable share at the Antwerp hazard
 
 ## What replaced what
 
-This note replaces [[Lumpy loss alone closes the labour partner's share of loss at sea]], withdrawn the same day. That result was produced by the model putting all of the partner's savings on one ship of his own each year. Traded as before but spread over ships as his capital allows, his savings recover 87 % of the survival that keeping them at home recovers. So the one-ship rule did most of the damage, and too little capital to spread did the rest.
+This note replaces [[Lumpy loss alone closes the labour partner's share of loss at sea]], withdrawn the same day. That result was produced by the model putting all of the partner's savings on one ship of his own each year.
+
+In the model, if he could spread his savings over ships as his capital allows, he would win back 87 % of the survival that keeping them at home wins back. **That is a counterfactual without a historical counterpart**, corrected the same day. In the record:
+- the working partner's own goods travel with the comanda, on the same ship and in the same goods (Madurell docs. 203, 222);
+- spreading over ships appears for men with capital (Cisa, docs. 132, 133, 139; doc. 204);
+- the alternatives open to the working partner were to carry nothing (*Consolat* cap. 211), to commit his goods to the joint venture, or to shift the peril by sea loan or, later, insurance.
+
+Access to diversification is set by capital. That asymmetry is what an ergodicity reading expects, and it makes the partnership's pool the one diversified position open to a man without capital. The reading is still to be tested.
 
 ## What else the run showed
 
