@@ -481,3 +481,4 @@ Project hub for the book. Atomic notes hang off both this project MOC and a them
 - [[Outright loss narrows the share of loss a labour partner can survive at sea]] — the rerun: with the partner's savings safe, outright loss narrows the survivable share of loss (up to 0.19–0.25 at sea against 0.45–0.50 on land)
 - [[Goods aboard and a share of loss are survivable apart and lethal together]] — the fifth round: goods on the comanda's ship cost a loss-free partner nothing, and with a share of loss they are lethal
 - [[Carrying one's own goods pays over a working life and loses over a century]] — the sixth round: over 25 years the gamble pays the typical agent, and over a century it ruins two in five (MS's conjecture)
+- [[Where the working partner bears the loss the venture stays on land]] — the seventh round, the first against the record: the test failed for want of loss acts at sea; loss on the agent sits with shops and fixed premises (exploratory)

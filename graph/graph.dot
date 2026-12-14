@@ -708,6 +708,7 @@ digraph vault {
   "Warichi re-randomises after absorption rather than diversifying" [fillcolor="#e6ab02", fontcolor=white, shape=ellipse];
   "Westfries Archief - the Hoorn and Enkhuizen chambers" [fillcolor="#66a61e", fontcolor=white, shape=ellipse];
   "Where ko rules name a bearer beyond the drawer's security it follows the drafting regime" [fillcolor="#e6ab02", fontcolor=white, shape=ellipse];
+  "Where the working partner bears the loss the venture stays on land" [fillcolor="#e6ab02", fontcolor=white, shape=ellipse];
   "Which peril gets a clause is set by the tradition's doctrinal problem" [fillcolor="#e6ab02", fontcolor=white, shape=ellipse];
   "Whiggish history of finance names the ascent narrative" [fillcolor="#e6ab02", fontcolor=white, shape=ellipse];
   "Who answers for a ko member's default was drafted not given" [fillcolor="#e6ab02", fontcolor=white, shape=ellipse];
@@ -3847,6 +3848,7 @@ digraph vault {
   "MOC - Ergodicity and the time-ensemble distinction" -> "Under absorption the time-average criterion is an ordering not a maximand";
   "MOC - Ergodicity and the time-ensemble distinction" -> "Under multiplicative dynamics the restoring force is an institutional achievement";
   "MOC - Ergodicity and the time-ensemble distinction" -> "Underwood and Paillusson 2026 on the ergodicity spectrum";
+  "MOC - Ergodicity and the time-ensemble distinction" -> "Where the working partner bears the loss the venture stays on land";
   "MOC - European archives and digital collections" -> "Archivio di Stato di Genova";
   "MOC - European archives and digital collections" -> "Archivio di Stato di Venezia";
   "MOC - European archives and digital collections" -> "Archivo General de Indias - Sevilla";
@@ -4290,6 +4292,7 @@ digraph vault {
   "MOC - HistorEE" -> "Van Dam's Beschryvinge - the VOC described by its own advocaat";
   "MOC - HistorEE" -> "Vanhoyweghen Verbeken and Ginis 2026 on absorbing boundaries";
   "MOC - HistorEE" -> "Where ko rules name a bearer beyond the drawer's security it follows the drafting regime";
+  "MOC - HistorEE" -> "Where the working partner bears the loss the venture stays on land";
   "MOC - HistorEE" -> "Which peril gets a clause is set by the tradition's doctrinal problem";
   "MOC - HistorEE" -> "Whiggish history of finance names the ascent narrative";
   "MOC - HistorEE" -> "Yarkand legal documents - Arabic and Old Uyghur deeds under the Qarakhanids";
@@ -8096,6 +8099,15 @@ digraph vault {
   "Where ko rules name a bearer beyond the drawer's security it follows the drafting regime" -> "Who answers for a ko member's default was drafted not given";
   "Where ko rules name a bearer beyond the drawer's security it follows the drafting regime" -> "Yui 1934 - the law of ko and who bears a member's default";
   "Where ko rules name a bearer beyond the drawer's security it follows the drafting regime" -> "loss_mitigation_forms";
+  "Where the working partner bears the loss the venture stays on land" -> "A forecast from the record pitted against a forecast from the code locates where model and history part";
+  "Where the working partner bears the loss the venture stays on land" -> "Carrying one's own goods pays over a working life and loses over a century";
+  "Where the working partner bears the loss the venture stays on land" -> "Goods aboard and a share of loss are survivable apart and lethal together";
+  "Where the working partner bears the loss the venture stays on land" -> "MOC - Ergodicity and the time-ensemble distinction";
+  "Where the working partner bears the loss the venture stays on land" -> "MOC - HistorEE";
+  "Where the working partner bears the loss the venture stays on land" -> "Outright loss narrows the share of loss a labour partner can survive at sea";
+  "Where the working partner bears the loss the venture stays on land" -> "Persistence samples are conditioned on non-absorption";
+  "Where the working partner bears the loss the venture stays on land" -> "The amana-daman structure refuses to infer fault from loss";
+  "Where the working partner bears the loss the venture stays on land" -> "Time-average optimization is a survivorship property not an intention";
   "Which peril gets a clause is set by the tradition's doctrinal problem" -> "A route clause conditions the investor's peril in three traditions";
   "Which peril gets a clause is set by the tradition's doctrinal problem" -> "MOC - HistorEE";
   "Which peril gets a clause is set by the tradition's doctrinal problem" -> "MOC - Historiography and method";

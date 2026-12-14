@@ -95,7 +95,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "A forecast from the record pitted against a forecast from the code locates where model and history part",
-      "value": 19,
+      "value": 20,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -1157,7 +1157,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Carrying one's own goods pays over a working life and loses over a century",
-      "value": 12,
+      "value": 13,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -2138,7 +2138,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Goods aboard and a share of loss are survivable apart and lethal together",
-      "value": 12,
+      "value": 13,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -3506,7 +3506,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Outright loss narrows the share of loss a labour partner can survive at sea",
-      "value": 16,
+      "value": 17,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -3587,7 +3587,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Persistence samples are conditioned on non-absorption",
-      "value": 75,
+      "value": 76,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -5216,7 +5216,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "The amana-daman structure refuses to infer fault from loss",
-      "value": 36,
+      "value": 37,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -6080,7 +6080,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Time-average optimization is a survivorship property not an intention",
-      "value": 73,
+      "value": 74,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -6364,6 +6364,15 @@
       "shape": "dot"
     },
     {
+      "id": "Where the working partner bears the loss the venture stays on land",
+      "type": "permanent",
+      "group": "seed",
+      "label": "Where the working partner bears the loss the venture stays on land",
+      "value": 12,
+      "color": "#e6ab02",
+      "shape": "dot"
+    },
+    {
       "id": "Which peril gets a clause is set by the tradition's doctrinal problem",
       "type": "permanent",
       "group": "seed",
@@ -6566,7 +6575,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - Ergodicity and the time-ensemble distinction",
-      "value": 265,
+      "value": 267,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -6611,7 +6620,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - HistorEE",
-      "value": 740,
+      "value": 742,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -19147,6 +19156,10 @@
       "to": "Underwood and Paillusson 2026 on the ergodicity spectrum"
     },
     {
+      "from": "MOC - Ergodicity and the time-ensemble distinction",
+      "to": "Where the working partner bears the loss the venture stays on land"
+    },
+    {
       "from": "MOC - European archives and digital collections",
       "to": "Archivio di Stato di Genova"
     },
@@ -20917,6 +20930,10 @@
     {
       "from": "MOC - HistorEE",
       "to": "Where ko rules name a bearer beyond the drawer's security it follows the drafting regime"
+    },
+    {
+      "from": "MOC - HistorEE",
+      "to": "Where the working partner bears the loss the venture stays on land"
     },
     {
       "from": "MOC - HistorEE",
@@ -36141,6 +36158,42 @@
     {
       "from": "Where ko rules name a bearer beyond the drawer's security it follows the drafting regime",
       "to": "loss_mitigation_forms"
+    },
+    {
+      "from": "Where the working partner bears the loss the venture stays on land",
+      "to": "A forecast from the record pitted against a forecast from the code locates where model and history part"
+    },
+    {
+      "from": "Where the working partner bears the loss the venture stays on land",
+      "to": "Carrying one's own goods pays over a working life and loses over a century"
+    },
+    {
+      "from": "Where the working partner bears the loss the venture stays on land",
+      "to": "Goods aboard and a share of loss are survivable apart and lethal together"
+    },
+    {
+      "from": "Where the working partner bears the loss the venture stays on land",
+      "to": "MOC - Ergodicity and the time-ensemble distinction"
+    },
+    {
+      "from": "Where the working partner bears the loss the venture stays on land",
+      "to": "MOC - HistorEE"
+    },
+    {
+      "from": "Where the working partner bears the loss the venture stays on land",
+      "to": "Outright loss narrows the share of loss a labour partner can survive at sea"
+    },
+    {
+      "from": "Where the working partner bears the loss the venture stays on land",
+      "to": "Persistence samples are conditioned on non-absorption"
+    },
+    {
+      "from": "Where the working partner bears the loss the venture stays on land",
+      "to": "The amana-daman structure refuses to infer fault from loss"
+    },
+    {
+      "from": "Where the working partner bears the loss the venture stays on land",
+      "to": "Time-average optimization is a survivorship property not an intention"
     },
     {
       "from": "Which peril gets a clause is set by the tradition's doctrinal problem",
