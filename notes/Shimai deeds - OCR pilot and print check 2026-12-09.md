@@ -48,6 +48,13 @@ The six Japanese Shimai deeds of the `kaijogin` pass were run through NDL古典�
 - **2003B00132:** 丸 against 尾.
 - **2003B00124:** the first glyph of 「?さ付」, and 御朱印〔船〕, which the image shows and Matsutake's print omits.
 - **All of these need a larger museum image**, under its image-use procedure.
+- **2026-12-14: the museum published high-resolution scans** (4254–8915 px wide, from film) in its database, at MS's request. Read on screen, not downloaded:
+  - 御朱印船 confirmed in 2003B00124;
+  - 2003B00132 leans 力尾 (medium);
+  - 2003B00122 leans 又左衛門 (medium-low; no separate 右), reversing the lean of 2026-12-08;
+  - the first glyph of 「?さ付」 reads つ as written.
+  
+  None of these readings is independent. The records now carry NoC-CR. The museum's own terms: research is viewing in its database; publishing an image needs an application. HistorEE_codebooks `records/COLLATION-kaijogin-fukuoka-hires-2026-12-14.md`.
 
 ## Links
 
