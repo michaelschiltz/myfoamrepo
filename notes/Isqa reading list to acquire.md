@@ -37,7 +37,7 @@ Filed to the Zotero collection **HistorEE — partnership forms**. ✅ = added.
 
 ## Ribbit and the isqa
 
-- ✅ **Gamoran, Hillel.** *Jewish Law in Transition: How Economic Forces Overcame the Prohibition against Lending on Interest.* HUC Press, 2008. Added via the Pittsburgh imprint ISBN 9780822963721; JSTOR `j.ctt16rpqsn`. Zotero key `ZTXHWGKN`. **Metadata came from Open Library — check publisher and date against the HUC imprint before citing.** Strong thesis — economic pressure overcoming doctrine — that [[The heter iska restores the fixed return by evidentiary barrier]] flags as contestable rather than assumable.
+- ✅ **Gamoran, Hillel.** *Jewish Law in Transition: How Economic Forces Overcame the Prohibition against Lending on Interest.* HUC Press, 2008. Added via the Pittsburgh imprint ISBN 9780822963721; JSTOR `j.ctt16rpqsn`. Zotero key `TT8QVQIP` (merged 2026-12-16 with `T2Z5JFQ6` and `ZTXHWGKN`; HUC Press, Cincinnati, 2008). Strong thesis — economic pressure overcoming doctrine — that [[The heter iska restores the fixed return by evidentiary barrier]] flags as contestable rather than assumable.
 - **Elon, Menachem.** *Jewish Law: History, Sources, Principles.* JPS, 1994 — on legal fictions and the *heter ʿisqa*.
 - **Soloveitchik, Haym.** 'Pawnbroking: A Study in Ribbit and of the Halakhah in Exile.' *PAAJR*, c. 1970–71. **Volume and year unverified.**
 - **Stein, Siegfried.** On the development of Jewish interest law, *Historia Judaica* 17 (1955). **Citation unverified — I am working from memory here; confirm or drop.**
