@@ -5,7 +5,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "A blind is a property of the channel not of the dataset",
-      "value": 25,
+      "value": 27,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -24,6 +24,24 @@
       "group": "seed",
       "label": "A claim set chosen after the coding reports the analyst",
       "value": 19,
+      "color": "#e6ab02",
+      "shape": "dot"
+    },
+    {
+      "id": "A coder's claim to have read a source in full is a self-report until a page count backs it",
+      "type": "permanent",
+      "group": "seed",
+      "label": "A coder's claim to have read a source in full is a self-report until a page count backs it",
+      "value": 19,
+      "color": "#e6ab02",
+      "shape": "dot"
+    },
+    {
+      "id": "A coder's confidence is its opinion of its own reading - it tracks agreement not correctness",
+      "type": "permanent",
+      "group": "seed",
+      "label": "A coder's confidence is its opinion of its own reading - it tracks agreement not correctness",
+      "value": 14,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -1355,7 +1373,7 @@
       "type": "reference",
       "group": "reference",
       "label": "Comanda record eyeball check against the print 2026-11-20",
-      "value": 10,
+      "value": 13,
       "color": "#66a61e",
       "shape": "dot"
     },
@@ -3038,7 +3056,7 @@
       "type": "reference",
       "group": "reference",
       "label": "Model-read mathematical manuscripts - Godel had a proof checker, Lighthouse a false-positive protocol",
-      "value": 19,
+      "value": 25,
       "color": "#66a61e",
       "shape": "dot"
     },
@@ -5054,7 +5072,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "The OCR text layer evidences a clause's presence, not its absence",
-      "value": 16,
+      "value": 18,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -6197,7 +6215,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Two blind model transcribers agree where both are wrong - agreement is not a reference",
-      "value": 15,
+      "value": 19,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -6557,7 +6575,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - ERC Synergy Grant",
-      "value": 98,
+      "value": 100,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -6620,7 +6638,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - HistorEE",
-      "value": 742,
+      "value": 744,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -6629,7 +6647,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - Historiography and method",
-      "value": 304,
+      "value": 306,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -6755,7 +6773,7 @@
       "type": "database",
       "group": "database",
       "label": "organizational_forms",
-      "value": 59,
+      "value": 61,
       "color": "#a6761d",
       "shape": "database"
     },
@@ -6764,7 +6782,7 @@
       "type": "database",
       "group": "database",
       "label": "loss_mitigation_forms",
-      "value": 78,
+      "value": 80,
       "color": "#a6761d",
       "shape": "database"
     },
@@ -6881,6 +6899,86 @@
     },
     {
       "from": "A claim set chosen after the coding reports the analyst",
+      "to": "organizational_forms"
+    },
+    {
+      "from": "A coder's claim to have read a source in full is a self-report until a page count backs it",
+      "to": "A blind is a property of the channel not of the dataset"
+    },
+    {
+      "from": "A coder's claim to have read a source in full is a self-report until a page count backs it",
+      "to": "A coder's confidence is its opinion of its own reading - it tracks agreement not correctness"
+    },
+    {
+      "from": "A coder's claim to have read a source in full is a self-report until a page count backs it",
+      "to": "Comanda record eyeball check against the print 2026-11-20"
+    },
+    {
+      "from": "A coder's claim to have read a source in full is a self-report until a page count backs it",
+      "to": "MOC - ERC Synergy Grant"
+    },
+    {
+      "from": "A coder's claim to have read a source in full is a self-report until a page count backs it",
+      "to": "MOC - HistorEE"
+    },
+    {
+      "from": "A coder's claim to have read a source in full is a self-report until a page count backs it",
+      "to": "MOC - Historiography and method"
+    },
+    {
+      "from": "A coder's claim to have read a source in full is a self-report until a page count backs it",
+      "to": "Model-read mathematical manuscripts - Godel had a proof checker, Lighthouse a false-positive protocol"
+    },
+    {
+      "from": "A coder's claim to have read a source in full is a self-report until a page count backs it",
+      "to": "The OCR text layer evidences a clause's presence, not its absence"
+    },
+    {
+      "from": "A coder's claim to have read a source in full is a self-report until a page count backs it",
+      "to": "Two blind model transcribers agree where both are wrong - agreement is not a reference"
+    },
+    {
+      "from": "A coder's claim to have read a source in full is a self-report until a page count backs it",
+      "to": "loss_mitigation_forms"
+    },
+    {
+      "from": "A coder's claim to have read a source in full is a self-report until a page count backs it",
+      "to": "organizational_forms"
+    },
+    {
+      "from": "A coder's confidence is its opinion of its own reading - it tracks agreement not correctness",
+      "to": "A blind is a property of the channel not of the dataset"
+    },
+    {
+      "from": "A coder's confidence is its opinion of its own reading - it tracks agreement not correctness",
+      "to": "A coder's claim to have read a source in full is a self-report until a page count backs it"
+    },
+    {
+      "from": "A coder's confidence is its opinion of its own reading - it tracks agreement not correctness",
+      "to": "MOC - ERC Synergy Grant"
+    },
+    {
+      "from": "A coder's confidence is its opinion of its own reading - it tracks agreement not correctness",
+      "to": "MOC - HistorEE"
+    },
+    {
+      "from": "A coder's confidence is its opinion of its own reading - it tracks agreement not correctness",
+      "to": "MOC - Historiography and method"
+    },
+    {
+      "from": "A coder's confidence is its opinion of its own reading - it tracks agreement not correctness",
+      "to": "Model-read mathematical manuscripts - Godel had a proof checker, Lighthouse a false-positive protocol"
+    },
+    {
+      "from": "A coder's confidence is its opinion of its own reading - it tracks agreement not correctness",
+      "to": "Two blind model transcribers agree where both are wrong - agreement is not a reference"
+    },
+    {
+      "from": "A coder's confidence is its opinion of its own reading - it tracks agreement not correctness",
+      "to": "loss_mitigation_forms"
+    },
+    {
+      "from": "A coder's confidence is its opinion of its own reading - it tracks agreement not correctness",
       "to": "organizational_forms"
     },
     {
@@ -11450,6 +11548,10 @@
     {
       "from": "Comanda primary pass coding and adjudication 2026-10-27",
       "to": "organizational_forms"
+    },
+    {
+      "from": "Comanda record eyeball check against the print 2026-11-20",
+      "to": "A coder's claim to have read a source in full is a self-report until a page count backs it"
     },
     {
       "from": "Comanda record eyeball check against the print 2026-11-20",
@@ -23502,6 +23604,14 @@
     {
       "from": "Model-read mathematical manuscripts - Godel had a proof checker, Lighthouse a false-positive protocol",
       "to": "A blind is a property of the channel not of the dataset"
+    },
+    {
+      "from": "Model-read mathematical manuscripts - Godel had a proof checker, Lighthouse a false-positive protocol",
+      "to": "A coder's claim to have read a source in full is a self-report until a page count backs it"
+    },
+    {
+      "from": "Model-read mathematical manuscripts - Godel had a proof checker, Lighthouse a false-positive protocol",
+      "to": "A coder's confidence is its opinion of its own reading - it tracks agreement not correctness"
     },
     {
       "from": "Model-read mathematical manuscripts - Godel had a proof checker, Lighthouse a false-positive protocol",

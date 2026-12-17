@@ -44,8 +44,8 @@ status: seed
 | 7. Anchoring | The coder told what the form is supposed to show | [[A blind is a property of the channel not of the dataset]] |
 | 8. Hand and date assumed | Formulary against executed deed; register copy against original | [[Doctrine, deed and conduct are three layers and the time-average test needs all three]] |
 | 9. "Not found" means "didn't look well" | Absence claims from a search or a text layer | [[The OCR text layer evidences a clause's presence, not its absence]] |
-| 10. "Fully read" when pages were skipped | Batch OCR and batch coding runs | none ⚠️ |
-| 11. The surprise score is a model opinion | Model confidence entering a coded value | none ⚠️ |
+| 10. "Fully read" when pages were skipped | Batch OCR and batch coding runs; `source_read = full` | [[A coder's claim to have read a source in full is a self-report until a page count backs it]] |
+| 11. The surprise score is a model opinion | Model confidence entering a coded value | [[A coder's confidence is its opinion of its own reading - it tracks agreement not correctness]] |
 | 12. Modern restatement imports structure not on the page | Reading entity shielding or risk pooling into a contract | [[Typology and character coding literature]] (`comparative-concept`) |
 
 The wording rule worth adopting as it stands: "the Nachlass contains" is allowed; "the author wrote" waits for the palaeographer. Every rating carries its conditions.
@@ -57,7 +57,14 @@ The wording rule worth adopting as it stands: "the Nachlass contains" is allowed
 
 ## Flags
 
-- ⚠️ The Guardian article of 2026-11-13 was not read; the fetch was blocked. All Gödel figures come from secondary reports of it. 400 + 200 + 50 does not add up to 663. Read the original before citing any figure.
+- ⚠️ The Guardian article of 2026-11-13 was not read; the fetch was blocked on 2026-11-15 and again on 2026-12-18. All Gödel figures come from secondary reports of it. Checked on 2026-12-18 against three reports that quote it (fourweekmba.com, magica.com, aiweekly.co) and its Spanish version in *elDiario.es* (2026-11-30, credited to Bellos and The Guardian):
+  - The Coq counts are von Plato's approximations, "about" 400, 200 and 50. They add to about 650, so the shortfall against 663 is rounding, not a lost category.
+  - The article does not say who put the 663 statements into Coq. One case is attributed: von Plato ran Claude's axiom-of-choice reconstruction through Coq himself.
+  - Von Plato: the output "had to be controlled page for page".
+  - Funding as reported: a €2.5m ERC grant.
+  - Hamkins had not seen the reconstruction when he commented.
+  - Penrose's reported scepticism comes from a blog (kunalganglani.com), not from the Guardian article. Not verified.
+  - Still: read the original before citing any figure.
 - ⚠️ The X post (`x.com/Salim_AIi/status/2119447102958752038`) was not read; the fetch was blocked.
 - ⚠️ Lighthouse is run by an anonymous handle, has had no review, and reports no error rate for transcription or screening. Cite it as practice, not as evidence that the method works. The repo had 52 stars and 2 forks when read.
 

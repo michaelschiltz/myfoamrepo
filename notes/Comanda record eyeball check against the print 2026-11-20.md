@@ -21,7 +21,7 @@ The first error rate in the project that a referee can cite: the comanda instanc
 - **Dates, 4 of 10.** Three dating clauses cut at a printed line break before the year (docs. 15, 84, 162), one dated act coded `.NR` (doc. 16). An extraction failure, not a misreading: no date element was read wrong.
 - **Parties, 1 of 10.** Doc. 193 lists 55 investors and omits the two agents they address.
 - **Amounts, destinations, clause quotations and coded absences: 0 of 10 each.** The fields the cells rest on most directly, the risk and obligation clauses and their absence, held in every sampled line.
-- **Escalation.** The protocol fixed before the draw sends a stratum with two or more content errors to a full census, so the dating clause of all 118 instances is being read. The record is corrected in one successor after the census.
+- **Escalation.** The protocol fixed before the draw sends a stratum with two or more content errors to a full census, so the dating clause of all 118 instances is being read. The record is corrected in one successor after the census. **Done 2026-12-18:** 27 content errors in the 108 census lines (ER-0026), 31 in 118 with the sample's four; none a misread date element. Not one of the 19 instances from docs. 1–45 had its date right. Corrected in `records/instances-2026-12-18.csv` (`HistorEE_codebooks`, `records/RULINGS-date-census-madurell-2026-12-18.md`). See [[A coder's claim to have read a source in full is a self-report until a page count backs it]].
 
 ## The reader is not a reference either
 

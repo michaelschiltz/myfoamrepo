@@ -6,8 +6,8 @@
 
 |                                                    | count |
 |----------------------------------------------------|------:|
-| Notes in `notes/`                                  |   720 |
-| of which `permanent` (arguments)                   |   338 |
+| Notes in `notes/`                                  |   722 |
+| of which `permanent` (arguments)                   |   340 |
 | of which `reference` (archives, editions, tooling) |   331 |
 | of which `source` (literature)                     |    51 |
 | Maps of Content in `mocs/`                         |    29 |
@@ -16,7 +16,7 @@
 
 | status       | count |
 |--------------|------:|
-| `seed`       |   327 |
+| `seed`       |   329 |
 | `stub`       |    10 |
 | `superseded` |     1 |
 
@@ -25,6 +25,6 @@
 | dataset                                 | notes |
 |-----------------------------------------|------:|
 | `clearing_records`                      |     1 |
-| `loss_mitigation_forms`                 |    77 |
-| `organizational_forms`                  |    58 |
-| Notes and MOCs with a `database:` field |   114 |
+| `loss_mitigation_forms`                 |    79 |
+| `organizational_forms`                  |    60 |
+| Notes and MOCs with a `database:` field |   116 |
