@@ -57,14 +57,14 @@ The wording rule worth adopting as it stands: "the Nachlass contains" is allowed
 
 ## Flags
 
-- ⚠️ The Guardian article of 2026-11-13 was not read; the fetch was blocked on 2026-11-15 and again on 2026-12-18. All Gödel figures come from secondary reports of it. Checked on 2026-12-18 against three reports that quote it (fourweekmba.com, magica.com, aiweekly.co) and its Spanish version in *elDiario.es* (2026-11-30, credited to Bellos and The Guardian):
-  - The Coq counts are von Plato's approximations, "about" 400, 200 and 50. They add to about 650, so the shortfall against 663 is rounding, not a lost category.
-  - The article does not say who put the 663 statements into Coq. One case is attributed: von Plato ran Claude's axiom-of-choice reconstruction through Coq himself.
-  - Von Plato: the output "had to be controlled page for page".
-  - Funding as reported: a €2.5m ERC grant.
-  - Hamkins had not seen the reconstruction when he commented.
-  - Penrose's reported scepticism comes from a blog (kunalganglani.com), not from the Guardian article. Not verified.
-  - Still: read the original before citing any figure.
+- The Guardian article of 2026-11-13 was read on 2026-12-18 from MS's Zotero snapshot (`FXTKKJE8`); the web fetch is blocked. Every figure above stands, with these precisions:
+  - The Coq counts are von Plato's approximations, "about" 400, 200 and 50. They add to about 650: the shortfall against 663 is rounding, not a missing category.
+  - The article does not say who entered the 663 statements into Coq ("when these results were put into Coq"). It attributes one run: von Plato put Claude's axiom-of-choice reconstruction through Coq himself, and it passed.
+  - The 663 came "in further discussions" after the first digest, which arrived "within a couple of days".
+  - Von Plato: the 650 pages "had to be controlled page for page".
+  - Funding as reported: a €2.5m ERC grant. Von Plato taught himself Gabelsberger and assembled a small team; the transcriptions Claude worked from are the project's.
+  - Hamkins had not seen the reconstruction; his point is that resembling Cohen's proof is not having it.
+  - Not in the article: Penrose, and any earlier hand transcription by John Dawson. Both circulate in blog accounts (kunalganglani.com) and are unverified.
 - ⚠️ The X post (`x.com/Salim_AIi/status/2119447102958752038`) was not read; the fetch was blocked.
 - ⚠️ Lighthouse is run by an anonymous handle, has had no review, and reports no error rate for transcription or screening. Cite it as practice, not as evidence that the method works. The repo had 52 stars and 2 forks when read.
 
@@ -79,6 +79,6 @@ The wording rule worth adopting as it stands: "the Nachlass contains" is allowed
 
 ## Source
 
-- *The Guardian*, 2026-11-13, "Kurt Gödel notebooks: AI helps unlock hidden discoveries" (theguardian.com/science/2026/nov/13/…), not read. Reported via newsbytesapp.com, mezha.net, archyde.com, mlq.ai, explainx.ai, positron.today, themyersreport.substack.com, read 2026-11-15.
+- Bellos, Alex. 2026. "'Ahead of His Time': AI Helps Unlock Discoveries Hidden in Notebooks of Man Who Transformed Maths." *The Guardian*, 13 November. https://www.theguardian.com/science/2026/nov/13/kurt-godel-notebooks-ai-helps-unlock-hidden-discoveries-man-who-transformed-maths. Zotero `FXTKKJE8`, read 2026-12-18. First reported via newsbytesapp.com, mezha.net, archyde.com, mlq.ai, explainx.ai, positron.today, themyersreport.substack.com, read 2026-11-15.
 - cordis.europa.eu/project/id/787758; lme.tf.fau.de/?p=26985 (HAVI award), read 2026-11-15.
 - github.com/professorsolderin/project-lighthouse at commit `c65be885` (2026-11-10). Read: README, `docs/FALSE_POSITIVES.md`, `docs/WRITER_ID_RESULTS.md`, 2026-11-15.
