@@ -15,10 +15,10 @@ authors:
     # orcid: "https://orcid.org/XXXX-XXXX-XXXX-XXXX"   # verify / add your ORCID
 repository-code: "https://github.com/michaelschiltz/myfoamrepo"
 url: "https://github.com/michaelschiltz/myfoamrepo"
-doi: "10.5281/zenodo.21615890"
+doi: "10.5281/zenodo.21615889"
 identifiers:
   - type: doi
-    value: "10.5281/zenodo.21615890"
+    value: "10.5281/zenodo.21615889"
     description: "Concept DOI — resolves to the latest version"
 keywords:
   - ergodicity economics
@@ -29,5 +29,5 @@ keywords:
 license:
   - CC-BY-4.0
   - MIT
-version: 0.1.0
-date-released: "2026-07-27"
+version: 0.2.0
+date-released: "2026-12-19"
