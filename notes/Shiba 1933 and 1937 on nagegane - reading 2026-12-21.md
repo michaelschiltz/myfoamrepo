@@ -28,6 +28,7 @@ They were read on 2026-12-21 through a Tesseract `jpn_vert` layer added that day
   - The premium he says is missing sits in the rate, which he himself shows graded by the borrower's risk.
   - What is commenda-like is the lenders' side (pooling), not the contract.
   - The census codes `kaijogin` in the sea-loan family on exactly this ground; see [[Kaijogin is one Nagasaki custom written in three formularies]].
+  - **Ruled by MS, 2026-12-21:** `kaijogin` stays in the sea-loan family (`records/RULINGS-kaijogin-shiba-2026-12-21.md` in HistorEE_codebooks).
 
 ## What he adds
 
