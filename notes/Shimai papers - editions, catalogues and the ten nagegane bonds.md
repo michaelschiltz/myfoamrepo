@@ -32,7 +32,7 @@ The 嶋井家文書 are at the Fukuoka City Museum: 878 items (984 pieces) of do
   - a bond of 元和7年正月25日 (1621) written in Japanese by a Portuguese, «ニコラオ»;
   - the Barbosa Pereira letter of 1631.
 - **The tenth is unnamed;** probably the 1628 note Shiba prints.
-- **The Nicolao bond bears the date of Matsutake's doc. 10 (MT-10)**, whose borrower Shiba took for a Japanese of 今町. If they are one document, a Portuguese borrowed on the Japanese formulary and its sea clause. That would bear on [[Kaijogin is one Nagasaki custom written in three formularies]]. Unread; a request to the museum is drafted.
+- **The Nicolao bond bears the date of Matsutake's doc. 10 (MT-10)**, whose borrower Shiba took for a Japanese of 今町. If they are one document, a Portuguese borrowed on the Japanese formulary and its sea clause. That would bear on [[Kaijogin is one Nagasaki custom written in three formularies]]. Unread; a request to the museum was sent on 2026-12-21.
 
 ## Links
 
