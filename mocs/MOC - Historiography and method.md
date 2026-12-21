@@ -229,3 +229,7 @@ Where the sources for the European companies are and are not machine-readable is
 ## Added 2026-12-13 — forecasting from the record
 
 - [[A forecast from the record pitted against a forecast from the code locates where model and history part]] — two forecasts per pre-registered item, from the record and from the code; survival read as evidence about the filter, with guardrails
+
+## Added 2026-12-21 — which deeds survive
+
+- [[A lender's archive keeps the bonds that were not repaid]] — the Shimai and Suetsugu bonds license clauses and rates, not frequencies of default

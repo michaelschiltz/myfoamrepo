@@ -81,12 +81,13 @@ Canonical rather than medieval, but transmitted with Buddhaghosa's fifth-century
 2. **A recurring structure: the fractional rule with a reserve tranche.** Bava Metzia (thirds), the *Qābus-nāma* (sixths in three pairs, surplus to land) and the Sigālovāda (quarters) each prescribe fixed shares, and each fences one share off as reserve. The reserve is distance from the barrier, held by rule rather than by judgement. Whether the Persian and Jewish rules are connected is open: both sit in Sasanian and post-Sasanian Iraq and Iran, so transmission cannot be excluded on the face of it (cf. [[Transmission versus independent recurrence is the load-bearing test]]).
 3. **The egg-basket attribution is settled in outline.** It is not Cervantes; it is Motteux in 1700, and Torriano in 1666 if the EEBO check holds. Both subject to the two flags above.
 4. **The counter-maxim is medieval.** Morelli's "fewer trades, but safe ones", made alone and with one's own money, is the Twain position in 1400s Florence. It should sort with controllable peril and close monitoring, as the bottoms note predicts.
-5. **The Japanese hypothesis is weakened, not refuted**, pending the Shimai text.
+5. **The Japanese hypothesis is weakened, not refuted**, pending the Shimai text. *Update 2026-12-21:* the text of art. 4 is read in Shiba's print of 『大日本史料』 12編22巻 459頁. It states both terms, but for voyage lending, not for businesses: no ship of one's own, small stakes inside another's venture, two or three places for 2 貫目, never one, and conduct held to half one's means. See [[Shimai Soshitsu's testament splits a voyage stake across two or three ventures]].
 6. **The silence on correlation persists.** No passage found warns that spreading across ventures struck by one storm buys nothing. Jacob's two camps come nearest: they work only if the attacker cannot reach both, and one commentator noticed that this required distance.
 
 ## Links
 
 - [[The proverbs of diversification state the rule and omit its conditions]]
+- [[Shimai Soshitsu's testament splits a voyage stake across two or three ventures]]
 - [[Diversification runs across bottoms not across partners]]
 - [[Under absorption pooling raises the probability of ruin to the power of the pool]]
 - [[Institutions substitute state-verification for outcome-inference as ruin exposure rises]]

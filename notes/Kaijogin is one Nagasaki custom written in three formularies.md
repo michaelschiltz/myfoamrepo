@@ -37,6 +37,7 @@ status: seed
 - **The deeds' own words are *kaijōgin* and *kotozutegin*.**
   - *Nagegane* (投銀) does not occur in the Shimai or Suetsugu bonds.
   - It is attested from the 1670s, in a 1676 record of the fourth Suetsugu Heizō, and in Saikaku's fiction, always for money sent out in ships at Nagasaki (Oka 2021, 89–90).
+  - Shiba 1933 (下 pp. 6–8, text layer) has an earlier documentary witness: an undated letter to 角屋七郎次郎, which he places c. 1666, recalling silver given 「なげかね」 in 1631 to 角屋七郎兵衛, who sailed for Cochinchina as a travelling merchant. Shiba also says the deeds' word is 海上銀, the lender's 投銀, the Chinese borrower's 借銀 ([[Shiba 1933 and 1937 on nagegane - reading 2026-12-21]]).
   - Oka suspects the word first meant something closer to entrusted silver. 投 can mean 'entrust' in Chinese, and the word is commoner in the later Chinese trade at Nagasaki (90). The literature's name for the form is therefore a later word, possibly coloured by Chinese usage, and the contemporary one is Japanese.
 - **航海借貸 and 海上借貸 are not period terms.** They are the modern Chinese translator's renderings, in Oka 2024.
 
@@ -58,7 +59,7 @@ status: seed
   - Kawashima Motojirō, «日本に於ける冒険貸借の起源に就きて», treats the sea loan's legal knowledge as imported from the Portuguese, «needless to say».
   - Matsutake 1989 rejects Portuguese origin. He points to an exemption for natural disaster already in medieval Japanese maritime law.
   - Neither claim was tested in the coding. Both are reported here from Matsutake's text layer.
-  - Shiba 1933 likened the bonds to the commenda and found a joint investment association among Hakata merchants. Yamawaki answered that *nagegane* was a special loan agreement, not a commenda (both as reported by Oka 2021, 141 and n. 102).
+  - Shiba 1933 likened the bonds to the commenda and found a joint investment association among Hakata merchants. Yamawaki answered that *nagegane* was a special loan agreement, not a commenda (both as reported by Oka 2021, 141 and n. 102). Read directly on 2026-12-21: Shiba concedes that the return is reckoned as so many per cent of the capital, not as a share of the profit (1937 下 p. 8), which is the sea-loan structure; his commenda is the lenders' pooling, not the contract ([[Shiba 1933 and 1937 on nagegane - reading 2026-12-21]]).
   - **Oka 2021 holds both views at once.**
     - *Kaijōgin* "seems to derive" from the Mediterranean maritime loan (91 n. 27), and the method "may have been transmitted to Japan via Macao merchants" (144).
     - Yet the Japanese "independently developed an investment structure for *respondência*" at Hakata and Nagasaki (144–145).
@@ -73,7 +74,7 @@ status: seed
   - The contracts went on because Japanese lenders and Macao merchants both wanted them. In 1626 the Nagasaki lenders formally protested when a governor's ban stopped a debtor repaying (Oka 2021, ch. 4; in Chinese as Oka 2024, a translation of ch. 5 of her 2010 book).
   - That does not establish a Japanese origin, but it weakens the picture of Portuguese contracts adopted wholesale: on the Portuguese side the money and the pressure came from Japan.
 - **What would test it:**
-  - Shiba 1937, which prints the Suetsugu bonds in Portuguese;
+  - Shiba 1937, which prints the Suetsugu bonds in Portuguese (read 2026-12-21; it rejects Portuguese origin on Shimai Sōshitsu's testament of 1610, which does not name 投銀: [[Shimai Soshitsu's testament splits a voyage stake across two or three ventures]]);
   - ordinary Hakata and Nagasaki loan deeds of 1610–1640, to show whether the bare Japanese formulary existed apart from voyage lending;
   - the earliest dated Portuguese *respondência* bonds in Japan, set against 1614.
 
@@ -83,6 +84,8 @@ status: seed
 - [[The sea loan is a contingent claim not a loan]]
 - [[Bottomry and respondentia are one institution named twice in English]]
 - [[Estado da India sweep and sea-loan sources 2026-12-06]]
+- [[Shiba 1933 and 1937 on nagegane - reading 2026-12-21]]
+- [[A lender's archive keeps the bonds that were not repaid]]
 - [[MOC - Risk-sharing vs risk-pricing]]
 - [[MOC - Japanese archives]]
 - [[MOC - HistorEE]]

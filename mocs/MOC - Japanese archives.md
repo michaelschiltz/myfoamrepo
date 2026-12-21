@@ -148,3 +148,9 @@ The Japan Search count found what the placement pass could not: **kō rulebooks 
 
 - [[GLOBALISE sweep and VOC bodemerij readings 2026-12-12]] — sea loans at Hirado and Nagasaki in the Company's letters and daily registers, 1614–1683
 - [[The bakufu withdrew legal redress from sea loans to foreigners]]
+
+## Added 2026-12-21 — Shiba on nagegane
+
+- [[Shiba 1933 and 1937 on nagegane - reading 2026-12-21]] — the first study of the Shimai and Suetsugu deeds, collated against the `kaijogin` instances; his Shimai texts are Kawashima's prints
+- [[A lender's archive keeps the bonds that were not repaid]]
+- [[Shimai Soshitsu's testament splits a voyage stake across two or three ventures]]

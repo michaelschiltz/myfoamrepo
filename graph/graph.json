@@ -127,6 +127,15 @@
       "shape": "dot"
     },
     {
+      "id": "A lender's archive keeps the bonds that were not repaid",
+      "type": "permanent",
+      "group": "seed",
+      "label": "A lender's archive keeps the bonds that were not repaid",
+      "value": 13,
+      "color": "#e6ab02",
+      "shape": "dot"
+    },
+    {
       "id": "A long-horizon persistence coefficient bounds no relaxation time",
       "type": "permanent",
       "group": "seed",
@@ -725,7 +734,7 @@
       "type": "reference",
       "group": "reference",
       "label": "Archivio di Stato di Prato - the Datini archive",
-      "value": 13,
+      "value": 14,
       "color": "#66a61e",
       "shape": "dot"
     },
@@ -1607,7 +1616,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Diversification runs across bottoms not across partners",
-      "value": 28,
+      "value": 29,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -1841,7 +1850,7 @@
       "type": "reference",
       "group": "reference",
       "label": "Estado da India sweep and sea-loan sources 2026-12-06",
-      "value": 22,
+      "value": 23,
       "color": "#66a61e",
       "shape": "dot"
     },
@@ -2021,7 +2030,7 @@
       "type": "reference",
       "group": "reference",
       "label": "GLOBALISE sweep and VOC bodemerij readings 2026-12-12",
-      "value": 25,
+      "value": 26,
       "color": "#66a61e",
       "shape": "dot"
     },
@@ -2696,7 +2705,7 @@
       "type": "reference",
       "group": "reference",
       "label": "Kaijogin coding and application 2026-12-08",
-      "value": 13,
+      "value": 15,
       "color": "#66a61e",
       "shape": "dot"
     },
@@ -2705,7 +2714,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Kaijogin is one Nagasaki custom written in three formularies",
-      "value": 11,
+      "value": 18,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -4186,6 +4195,15 @@
       "shape": "dot"
     },
     {
+      "id": "Shiba 1933 and 1937 on nagegane - reading 2026-12-21",
+      "type": "reference",
+      "group": "reference",
+      "label": "Shiba 1933 and 1937 on nagegane - reading 2026-12-21",
+      "value": 22,
+      "color": "#66a61e",
+      "shape": "dot"
+    },
+    {
       "id": "Shielding raises the variance an entity can carry",
       "type": "permanent",
       "group": "seed",
@@ -4213,11 +4231,20 @@
       "shape": "dot"
     },
     {
+      "id": "Shimai Soshitsu's testament splits a voyage stake across two or three ventures",
+      "type": "permanent",
+      "group": "seed",
+      "label": "Shimai Soshitsu's testament splits a voyage stake across two or three ventures",
+      "value": 17,
+      "color": "#e6ab02",
+      "shape": "dot"
+    },
+    {
       "id": "Shimai deeds - OCR pilot and print check 2026-12-09",
       "type": "reference",
       "group": "reference",
       "label": "Shimai deeds - OCR pilot and print check 2026-12-09",
-      "value": 14,
+      "value": 15,
       "color": "#66a61e",
       "shape": "dot"
     },
@@ -4658,7 +4685,7 @@
       "type": "reference",
       "group": "reference",
       "label": "Sweep 2026-11-24 - medieval and early modern statements of diversification",
-      "value": 15,
+      "value": 19,
       "color": "#66a61e",
       "shape": "dot"
     },
@@ -5279,7 +5306,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "The bakufu withdrew legal redress from sea loans to foreigners",
-      "value": 14,
+      "value": 15,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -5828,7 +5855,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "The proverbs of diversification state the rule and omit its conditions",
-      "value": 27,
+      "value": 28,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -5891,7 +5918,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "The sea loan is a contingent claim not a loan",
-      "value": 31,
+      "value": 32,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -6098,7 +6125,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Time-average optimization is a survivorship property not an intention",
-      "value": 74,
+      "value": 75,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -6197,7 +6224,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Transmission versus independent recurrence is the load-bearing test",
-      "value": 59,
+      "value": 60,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -6233,7 +6260,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Under absorption pooling raises the probability of ruin to the power of the pool",
-      "value": 63,
+      "value": 64,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -6638,7 +6665,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - HistorEE",
-      "value": 744,
+      "value": 747,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -6647,7 +6674,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - Historiography and method",
-      "value": 306,
+      "value": 308,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -6674,7 +6701,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - Japanese archives",
-      "value": 114,
+      "value": 120,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -6710,7 +6737,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - Risk-sharing vs risk-pricing",
-      "value": 258,
+      "value": 262,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -6782,7 +6809,7 @@
       "type": "database",
       "group": "database",
       "label": "loss_mitigation_forms",
-      "value": 80,
+      "value": 82,
       "color": "#a6761d",
       "shape": "database"
     },
@@ -7340,6 +7367,38 @@
     {
       "from": "A heuristic is defended by its error distribution not by its accuracy",
       "to": "Time-average optimization is a survivorship property not an intention"
+    },
+    {
+      "from": "A lender's archive keeps the bonds that were not repaid",
+      "to": "Archivio di Stato di Prato - the Datini archive"
+    },
+    {
+      "from": "A lender's archive keeps the bonds that were not repaid",
+      "to": "Kaijogin coding and application 2026-12-08"
+    },
+    {
+      "from": "A lender's archive keeps the bonds that were not repaid",
+      "to": "MOC - HistorEE"
+    },
+    {
+      "from": "A lender's archive keeps the bonds that were not repaid",
+      "to": "MOC - Historiography and method"
+    },
+    {
+      "from": "A lender's archive keeps the bonds that were not repaid",
+      "to": "MOC - Japanese archives"
+    },
+    {
+      "from": "A lender's archive keeps the bonds that were not repaid",
+      "to": "Shiba 1933 and 1937 on nagegane - reading 2026-12-21"
+    },
+    {
+      "from": "A lender's archive keeps the bonds that were not repaid",
+      "to": "Time-average optimization is a survivorship property not an intention"
+    },
+    {
+      "from": "A lender's archive keeps the bonds that were not repaid",
+      "to": "loss_mitigation_forms"
     },
     {
       "from": "A long-horizon persistence coefficient bounds no relaxation time",
@@ -16567,6 +16626,10 @@
     },
     {
       "from": "Kaijogin is one Nagasaki custom written in three formularies",
+      "to": "A lender's archive keeps the bonds that were not repaid"
+    },
+    {
+      "from": "Kaijogin is one Nagasaki custom written in three formularies",
       "to": "Bottomry and respondentia are one institution named twice in English"
     },
     {
@@ -16592,6 +16655,14 @@
     {
       "from": "Kaijogin is one Nagasaki custom written in three formularies",
       "to": "MOC - Risk-sharing vs risk-pricing"
+    },
+    {
+      "from": "Kaijogin is one Nagasaki custom written in three formularies",
+      "to": "Shiba 1933 and 1937 on nagegane - reading 2026-12-21"
+    },
+    {
+      "from": "Kaijogin is one Nagasaki custom written in three formularies",
+      "to": "Shimai Soshitsu's testament splits a voyage stake across two or three ventures"
     },
     {
       "from": "Kaijogin is one Nagasaki custom written in three formularies",
@@ -21079,6 +21150,10 @@
     },
     {
       "from": "MOC - Historiography and method",
+      "to": "A lender's archive keeps the bonds that were not repaid"
+    },
+    {
+      "from": "MOC - Historiography and method",
       "to": "A long-horizon persistence coefficient bounds no relaxation time"
     },
     {
@@ -21835,6 +21910,10 @@
     },
     {
       "from": "MOC - Japanese archives",
+      "to": "A lender's archive keeps the bonds that were not repaid"
+    },
+    {
+      "from": "MOC - Japanese archives",
       "to": "Bank of Japan Currency Museum - the Senpeikan documents"
     },
     {
@@ -21971,11 +22050,19 @@
     },
     {
       "from": "MOC - Japanese archives",
+      "to": "Shiba 1933 and 1937 on nagegane - reading 2026-12-21"
+    },
+    {
+      "from": "MOC - Japanese archives",
       "to": "Shiga University - the Omi merchant archives"
     },
     {
       "from": "MOC - Japanese archives",
       "to": "Shiho kenkyu 1928 - who answers for a ko and how it was defrauded"
+    },
+    {
+      "from": "MOC - Japanese archives",
+      "to": "Shimai Soshitsu's testament splits a voyage stake across two or three ventures"
     },
     {
       "from": "MOC - Japanese archives",
@@ -22540,6 +22627,14 @@
     {
       "from": "MOC - Risk-sharing vs risk-pricing",
       "to": "Scott 1976 on the subsistence ethic as safety-first"
+    },
+    {
+      "from": "MOC - Risk-sharing vs risk-pricing",
+      "to": "Shiba 1933 and 1937 on nagegane - reading 2026-12-21"
+    },
+    {
+      "from": "MOC - Risk-sharing vs risk-pricing",
+      "to": "Shimai Soshitsu's testament splits a voyage stake across two or three ventures"
     },
     {
       "from": "MOC - Risk-sharing vs risk-pricing",
@@ -27694,6 +27789,58 @@
       "to": "Zhang Chuanxi 1995 - the contract compilation behind the census's Chinese rows"
     },
     {
+      "from": "Shiba 1933 and 1937 on nagegane - reading 2026-12-21",
+      "to": "A lender's archive keeps the bonds that were not repaid"
+    },
+    {
+      "from": "Shiba 1933 and 1937 on nagegane - reading 2026-12-21",
+      "to": "Estado da India sweep and sea-loan sources 2026-12-06"
+    },
+    {
+      "from": "Shiba 1933 and 1937 on nagegane - reading 2026-12-21",
+      "to": "GLOBALISE sweep and VOC bodemerij readings 2026-12-12"
+    },
+    {
+      "from": "Shiba 1933 and 1937 on nagegane - reading 2026-12-21",
+      "to": "Kaijogin coding and application 2026-12-08"
+    },
+    {
+      "from": "Shiba 1933 and 1937 on nagegane - reading 2026-12-21",
+      "to": "Kaijogin is one Nagasaki custom written in three formularies"
+    },
+    {
+      "from": "Shiba 1933 and 1937 on nagegane - reading 2026-12-21",
+      "to": "MOC - HistorEE"
+    },
+    {
+      "from": "Shiba 1933 and 1937 on nagegane - reading 2026-12-21",
+      "to": "MOC - Japanese archives"
+    },
+    {
+      "from": "Shiba 1933 and 1937 on nagegane - reading 2026-12-21",
+      "to": "MOC - Risk-sharing vs risk-pricing"
+    },
+    {
+      "from": "Shiba 1933 and 1937 on nagegane - reading 2026-12-21",
+      "to": "Shimai Soshitsu's testament splits a voyage stake across two or three ventures"
+    },
+    {
+      "from": "Shiba 1933 and 1937 on nagegane - reading 2026-12-21",
+      "to": "Shimai deeds - OCR pilot and print check 2026-12-09"
+    },
+    {
+      "from": "Shiba 1933 and 1937 on nagegane - reading 2026-12-21",
+      "to": "The bakufu withdrew legal redress from sea loans to foreigners"
+    },
+    {
+      "from": "Shiba 1933 and 1937 on nagegane - reading 2026-12-21",
+      "to": "The sea loan is a contingent claim not a loan"
+    },
+    {
+      "from": "Shiba 1933 and 1937 on nagegane - reading 2026-12-21",
+      "to": "loss_mitigation_forms"
+    },
+    {
       "from": "Shielding raises the variance an entity can carry",
       "to": "Individuation moves the absorbing barrier from the member to the unit"
     },
@@ -27776,6 +27923,42 @@
     {
       "from": "Shiho kenkyu 1928 - who answers for a ko and how it was defrauded",
       "to": "loss_mitigation_forms"
+    },
+    {
+      "from": "Shimai Soshitsu's testament splits a voyage stake across two or three ventures",
+      "to": "Diversification runs across bottoms not across partners"
+    },
+    {
+      "from": "Shimai Soshitsu's testament splits a voyage stake across two or three ventures",
+      "to": "MOC - HistorEE"
+    },
+    {
+      "from": "Shimai Soshitsu's testament splits a voyage stake across two or three ventures",
+      "to": "MOC - Japanese archives"
+    },
+    {
+      "from": "Shimai Soshitsu's testament splits a voyage stake across two or three ventures",
+      "to": "MOC - Risk-sharing vs risk-pricing"
+    },
+    {
+      "from": "Shimai Soshitsu's testament splits a voyage stake across two or three ventures",
+      "to": "Shiba 1933 and 1937 on nagegane - reading 2026-12-21"
+    },
+    {
+      "from": "Shimai Soshitsu's testament splits a voyage stake across two or three ventures",
+      "to": "Sweep 2026-11-24 - medieval and early modern statements of diversification"
+    },
+    {
+      "from": "Shimai Soshitsu's testament splits a voyage stake across two or three ventures",
+      "to": "The proverbs of diversification state the rule and omit its conditions"
+    },
+    {
+      "from": "Shimai Soshitsu's testament splits a voyage stake across two or three ventures",
+      "to": "Transmission versus independent recurrence is the load-bearing test"
+    },
+    {
+      "from": "Shimai Soshitsu's testament splits a voyage stake across two or three ventures",
+      "to": "Under absorption pooling raises the probability of ruin to the power of the pool"
     },
     {
       "from": "Shimai deeds - OCR pilot and print check 2026-12-09",
@@ -29288,6 +29471,10 @@
     {
       "from": "Sweep 2026-11-24 - medieval and early modern statements of diversification",
       "to": "MOC - Risk-sharing vs risk-pricing"
+    },
+    {
+      "from": "Sweep 2026-11-24 - medieval and early modern statements of diversification",
+      "to": "Shimai Soshitsu's testament splits a voyage stake across two or three ventures"
     },
     {
       "from": "Sweep 2026-11-24 - medieval and early modern statements of diversification",

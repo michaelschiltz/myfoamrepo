@@ -190,3 +190,8 @@ Thematic hub for the instrument axis: risk-*sharing* forms that keep every party
 ## Added 2026-12-12 (iii) — a Batavia bottomry letter
 
 - [[Batavia civil rolls sample 2026-12-12]] — a bottomry letter of 1763 on the Company ship Enkhuizen, Batavia–Japan–Batavia, 25 per cent, claimed in court in 1765
+
+## Added 2026-12-21 — Shiba on nagegane
+
+- [[Shiba 1933 and 1937 on nagegane - reading 2026-12-21]] — the commenda reading, and why a fixed premium on principal keeps `kaijogin` in the sea-loan family
+- [[Shimai Soshitsu's testament splits a voyage stake across two or three ventures]] — a cap, company, two or three places, and a reserve of half one's means, in Hakata in 1610
