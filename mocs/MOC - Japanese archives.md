@@ -154,3 +154,4 @@ The Japan Search count found what the placement pass could not: **kō rulebooks 
 - [[Shiba 1933 and 1937 on nagegane - reading 2026-12-21]] — the first study of the Shimai and Suetsugu deeds, collated against the `kaijogin` instances; his Shimai texts are Kawashima's prints
 - [[A lender's archive keeps the bonds that were not repaid]]
 - [[Shimai Soshitsu's testament splits a voyage stake across two or three ventures]]
+- [[Shimai papers - editions, catalogues and the ten nagegane bonds]] — no complete edition; ten bonds at the museum, seven online; a 1621 bond in Japanese by a Portuguese, dated as MT-10

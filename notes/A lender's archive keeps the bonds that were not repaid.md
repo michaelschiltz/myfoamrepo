@@ -19,6 +19,8 @@ A bond is returned to the debtor or cancelled when it is paid, and kept by the c
 - a Chinese loan of 1638 returned 30 taels of principal eight years late (MT-33);
 - the Carvalho debt of 1633 is a rescheduling after default (FK-2003B00139a).
 
+**The holder says so too.** The Fukuoka City Museum, which holds the Shimai papers, introduces its ten bonds as surviving because repayment fell into arrears (exhibition 「嶋井家文書の世界」, 2023; [[Shimai papers - editions, catalogues and the ten nagegane bonds]]).
+
 **The limit, also Shiba's.** He would not say every surviving bond was unsettled. Survival is partly chance; partners may have settled on deeds now lost; and no account book survives to give the denominator.
 
 **What follows for the census.**

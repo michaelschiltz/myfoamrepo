@@ -131,7 +131,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "A lender's archive keeps the bonds that were not repaid",
-      "value": 13,
+      "value": 15,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -1850,7 +1850,7 @@
       "type": "reference",
       "group": "reference",
       "label": "Estado da India sweep and sea-loan sources 2026-12-06",
-      "value": 23,
+      "value": 24,
       "color": "#66a61e",
       "shape": "dot"
     },
@@ -2714,7 +2714,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Kaijogin is one Nagasaki custom written in three formularies",
-      "value": 18,
+      "value": 21,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -4199,7 +4199,7 @@
       "type": "reference",
       "group": "reference",
       "label": "Shiba 1933 and 1937 on nagegane - reading 2026-12-21",
-      "value": 22,
+      "value": 23,
       "color": "#66a61e",
       "shape": "dot"
     },
@@ -4235,7 +4235,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Shimai Soshitsu's testament splits a voyage stake across two or three ventures",
-      "value": 17,
+      "value": 18,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -4244,7 +4244,16 @@
       "type": "reference",
       "group": "reference",
       "label": "Shimai deeds - OCR pilot and print check 2026-12-09",
-      "value": 15,
+      "value": 16,
+      "color": "#66a61e",
+      "shape": "dot"
+    },
+    {
+      "id": "Shimai papers - editions, catalogues and the ten nagegane bonds",
+      "type": "reference",
+      "group": "reference",
+      "label": "Shimai papers - editions, catalogues and the ten nagegane bonds",
+      "value": 14,
       "color": "#66a61e",
       "shape": "dot"
     },
@@ -6665,7 +6674,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - HistorEE",
-      "value": 747,
+      "value": 748,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -6701,7 +6710,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - Japanese archives",
-      "value": 120,
+      "value": 122,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -6809,7 +6818,7 @@
       "type": "database",
       "group": "database",
       "label": "loss_mitigation_forms",
-      "value": 82,
+      "value": 83,
       "color": "#a6761d",
       "shape": "database"
     },
@@ -7391,6 +7400,10 @@
     {
       "from": "A lender's archive keeps the bonds that were not repaid",
       "to": "Shiba 1933 and 1937 on nagegane - reading 2026-12-21"
+    },
+    {
+      "from": "A lender's archive keeps the bonds that were not repaid",
+      "to": "Shimai papers - editions, catalogues and the ten nagegane bonds"
     },
     {
       "from": "A lender's archive keeps the bonds that were not repaid",
@@ -16666,6 +16679,10 @@
     },
     {
       "from": "Kaijogin is one Nagasaki custom written in three formularies",
+      "to": "Shimai papers - editions, catalogues and the ten nagegane bonds"
+    },
+    {
+      "from": "Kaijogin is one Nagasaki custom written in three formularies",
       "to": "The sea loan is a contingent claim not a loan"
     },
     {
@@ -22063,6 +22080,10 @@
     {
       "from": "MOC - Japanese archives",
       "to": "Shimai Soshitsu's testament splits a voyage stake across two or three ventures"
+    },
+    {
+      "from": "MOC - Japanese archives",
+      "to": "Shimai papers - editions, catalogues and the ten nagegane bonds"
     },
     {
       "from": "MOC - Japanese archives",
@@ -27998,6 +28019,42 @@
     },
     {
       "from": "Shimai deeds - OCR pilot and print check 2026-12-09",
+      "to": "loss_mitigation_forms"
+    },
+    {
+      "from": "Shimai papers - editions, catalogues and the ten nagegane bonds",
+      "to": "A lender's archive keeps the bonds that were not repaid"
+    },
+    {
+      "from": "Shimai papers - editions, catalogues and the ten nagegane bonds",
+      "to": "Estado da India sweep and sea-loan sources 2026-12-06"
+    },
+    {
+      "from": "Shimai papers - editions, catalogues and the ten nagegane bonds",
+      "to": "Kaijogin is one Nagasaki custom written in three formularies"
+    },
+    {
+      "from": "Shimai papers - editions, catalogues and the ten nagegane bonds",
+      "to": "MOC - HistorEE"
+    },
+    {
+      "from": "Shimai papers - editions, catalogues and the ten nagegane bonds",
+      "to": "MOC - Japanese archives"
+    },
+    {
+      "from": "Shimai papers - editions, catalogues and the ten nagegane bonds",
+      "to": "Shiba 1933 and 1937 on nagegane - reading 2026-12-21"
+    },
+    {
+      "from": "Shimai papers - editions, catalogues and the ten nagegane bonds",
+      "to": "Shimai Soshitsu's testament splits a voyage stake across two or three ventures"
+    },
+    {
+      "from": "Shimai papers - editions, catalogues and the ten nagegane bonds",
+      "to": "Shimai deeds - OCR pilot and print check 2026-12-09"
+    },
+    {
+      "from": "Shimai papers - editions, catalogues and the ten nagegane bonds",
       "to": "loss_mitigation_forms"
     },
     {

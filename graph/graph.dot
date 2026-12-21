@@ -473,6 +473,7 @@ digraph vault {
   "Shiho kenkyu 1928 - who answers for a ko and how it was defrauded" [fillcolor="#66a61e", fontcolor=white, shape=ellipse];
   "Shimai Soshitsu's testament splits a voyage stake across two or three ventures" [fillcolor="#e6ab02", fontcolor=white, shape=ellipse];
   "Shimai deeds - OCR pilot and print check 2026-12-09" [fillcolor="#66a61e", fontcolor=white, shape=ellipse];
+  "Shimai papers - editions, catalogues and the ten nagegane bonds" [fillcolor="#66a61e", fontcolor=white, shape=ellipse];
   "Shirka and shutafut coding and application 2026-12-04" [fillcolor="#66a61e", fontcolor=white, shape=ellipse];
   "Shiryo Net and the disaster survival rule" [fillcolor="#66a61e", fontcolor=white, shape=ellipse];
   "Silk Road documents - one site's archive in twelve institutions" [fillcolor="#66a61e", fontcolor=white, shape=ellipse];
@@ -901,6 +902,7 @@ digraph vault {
   "A lender's archive keeps the bonds that were not repaid" -> "MOC - Historiography and method";
   "A lender's archive keeps the bonds that were not repaid" -> "MOC - Japanese archives";
   "A lender's archive keeps the bonds that were not repaid" -> "Shiba 1933 and 1937 on nagegane - reading 2026-12-21";
+  "A lender's archive keeps the bonds that were not repaid" -> "Shimai papers - editions, catalogues and the ten nagegane bonds";
   "A lender's archive keeps the bonds that were not repaid" -> "Time-average optimization is a survivorship property not an intention";
   "A lender's archive keeps the bonds that were not repaid" -> "loss_mitigation_forms";
   "A long-horizon persistence coefficient bounds no relaxation time" -> "A significant persistence coefficient is evidence against its own licensing condition";
@@ -3219,6 +3221,7 @@ digraph vault {
   "Kaijogin is one Nagasaki custom written in three formularies" -> "MOC - Risk-sharing vs risk-pricing";
   "Kaijogin is one Nagasaki custom written in three formularies" -> "Shiba 1933 and 1937 on nagegane - reading 2026-12-21";
   "Kaijogin is one Nagasaki custom written in three formularies" -> "Shimai Soshitsu's testament splits a voyage stake across two or three ventures";
+  "Kaijogin is one Nagasaki custom written in three formularies" -> "Shimai papers - editions, catalogues and the ten nagegane bonds";
   "Kaijogin is one Nagasaki custom written in three formularies" -> "The sea loan is a contingent claim not a loan";
   "Kaijogin is one Nagasaki custom written in three formularies" -> "loss_mitigation_forms";
   "Kamer van Assurantie en Averij - Amsterdam" -> "Averijgrossen - the general average adjudications";
@@ -4569,6 +4572,7 @@ digraph vault {
   "MOC - Japanese archives" -> "Shiga University - the Omi merchant archives";
   "MOC - Japanese archives" -> "Shiho kenkyu 1928 - who answers for a ko and how it was defrauded";
   "MOC - Japanese archives" -> "Shimai Soshitsu's testament splits a voyage stake across two or three ventures";
+  "MOC - Japanese archives" -> "Shimai papers - editions, catalogues and the ten nagegane bonds";
   "MOC - Japanese archives" -> "Shiryo Net and the disaster survival rule";
   "MOC - Japanese archives" -> "Sumitomo Historical Archives - Kyoto";
   "MOC - Japanese archives" -> "The bakufu withdrew legal redress from sea loans to foreigners";
@@ -6053,6 +6057,15 @@ digraph vault {
   "Shimai deeds - OCR pilot and print check 2026-12-09" -> "The OCR text layer evidences a clause's presence, not its absence";
   "Shimai deeds - OCR pilot and print check 2026-12-09" -> "Two blind model transcribers agree where both are wrong - agreement is not a reference";
   "Shimai deeds - OCR pilot and print check 2026-12-09" -> "loss_mitigation_forms";
+  "Shimai papers - editions, catalogues and the ten nagegane bonds" -> "A lender's archive keeps the bonds that were not repaid";
+  "Shimai papers - editions, catalogues and the ten nagegane bonds" -> "Estado da India sweep and sea-loan sources 2026-12-06";
+  "Shimai papers - editions, catalogues and the ten nagegane bonds" -> "Kaijogin is one Nagasaki custom written in three formularies";
+  "Shimai papers - editions, catalogues and the ten nagegane bonds" -> "MOC - HistorEE";
+  "Shimai papers - editions, catalogues and the ten nagegane bonds" -> "MOC - Japanese archives";
+  "Shimai papers - editions, catalogues and the ten nagegane bonds" -> "Shiba 1933 and 1937 on nagegane - reading 2026-12-21";
+  "Shimai papers - editions, catalogues and the ten nagegane bonds" -> "Shimai Soshitsu's testament splits a voyage stake across two or three ventures";
+  "Shimai papers - editions, catalogues and the ten nagegane bonds" -> "Shimai deeds - OCR pilot and print check 2026-12-09";
+  "Shimai papers - editions, catalogues and the ten nagegane bonds" -> "loss_mitigation_forms";
   "Shirka and shutafut coding and application 2026-12-04" -> "Al-Sarakhsi's like one person is a unity of the partners not a legal person";
   "Shirka and shutafut coding and application 2026-12-04" -> "Blind re-coding workflow - operator, coder, application";
   "Shirka and shutafut coding and application 2026-12-04" -> "Castilian compania coding and application 2026-12-01";

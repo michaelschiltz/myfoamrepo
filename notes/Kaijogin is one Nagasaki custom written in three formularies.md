@@ -44,6 +44,7 @@ status: seed
 ## Where the Japanese deeds point inward
 
 - **Most Japanese deeds finance red-seal and Chinese voyages,** not Macao galliots: 十五官's ship (1614, the earliest dated deed), 西類子's ship, 小濱民部's 御朱印船 to Siam, 橋本十左衛門's ship to Cambodia (1631; かほちや, read in Matsutake 1989c, 33, on 2026-12-09), 平野藤次郎's ship to Cochinchina. Three of the sixteen loans involve Macao.
+- **A possible Portuguese borrower on the Japanese formulary (flagged 2026-12-21, unread).** The museum exhibited in 2023 a bond of 元和7年正月25日 «written in Japanese by the Portuguese ニコラオ». That is the date of MT-10 (Matsutake doc. 10), whose borrower Shiba took for a Japanese of 今町. If they are one document, the formulary followed the Hakata lender, not the borrower's nation. See [[Shimai papers - editions, catalogues and the ten nagegane bonds]].
 - **The organisation has no Portuguese counterpart in the corpus.**
   - Intermediaries borrow from the Shimai and lend on, owing «as collected», so the lender carries the onward borrower's default as well as the sea.
   - Several lenders can share one bond.
@@ -86,6 +87,7 @@ status: seed
 - [[Estado da India sweep and sea-loan sources 2026-12-06]]
 - [[Shiba 1933 and 1937 on nagegane - reading 2026-12-21]]
 - [[A lender's archive keeps the bonds that were not repaid]]
+- [[Shimai papers - editions, catalogues and the ten nagegane bonds]]
 - [[MOC - Risk-sharing vs risk-pricing]]
 - [[MOC - Japanese archives]]
 - [[MOC - HistorEE]]
