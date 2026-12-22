@@ -28,6 +28,7 @@ This is also the answer to the objection that the comparison reduces to two case
 
 - [[Galton's problem]]
 - [[Homoplasy is the finding not the noise]]
+- [[The better a rule survives the less its recurrence says about contact]]
 - [[The theory predicts recurrence not independent origins]]
 - [[The western family needs only plausible common descent not proven genealogy]]
 - [[The ortoq is the discriminating instrument]]

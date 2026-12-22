@@ -482,3 +482,7 @@ Project hub for the book. Atomic notes hang off both this project MOC and a them
 - [[Goods aboard and a share of loss are survivable apart and lethal together]] — the fifth round: goods on the comanda's ship cost a loss-free partner nothing, and with a share of loss they are lethal
 - [[Carrying one's own goods pays over a working life and loses over a century]] — the sixth round: over 25 years the gamble pays the typical agent, and over a century it ruins two in five (MS's conjecture)
 - [[Where the working partner bears the loss the venture stays on land]] — the seventh round, the first against the record: the test failed for want of loss acts at sea; loss on the agent sits with shops and fixed premises (exploratory)
+
+## Added 2026-12-22 — inference from recurrence
+
+- [[The better a rule survives the less its recurrence says about contact]] — the survival results lower what a rule's recurrence can say about transmission (Objective 1)

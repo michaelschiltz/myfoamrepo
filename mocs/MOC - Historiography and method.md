@@ -233,3 +233,7 @@ Where the sources for the European companies are and are not machine-readable is
 ## Added 2026-12-21 — which deeds survive
 
 - [[A lender's archive keeps the bonds that were not repaid]] — the Shimai and Suetsugu bonds license clauses and rates, not frequencies of default
+
+## Added 2026-12-22 — inference from recurrence
+
+- [[The better a rule survives the less its recurrence says about contact]] — the ceiling on what shared function can say, 1/*s*; Tucker 2004 on separate causes

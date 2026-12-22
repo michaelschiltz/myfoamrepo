@@ -592,6 +592,7 @@ digraph vault {
   "The ascent narrative is the Jensen error as historiography" [fillcolor="#e6ab02", fontcolor=white, shape=ellipse];
   "The asiento de averia is the pooling-to-corporation hinge" [fillcolor="#e6ab02", fontcolor=white, shape=ellipse];
   "The bakufu withdrew legal redress from sea loans to foreigners" [fillcolor="#e6ab02", fontcolor=white, shape=ellipse];
+  "The better a rule survives the less its recurrence says about contact" [fillcolor="#e6ab02", fontcolor=white, shape=ellipse];
   "The bidding ko transfers from the liquidity-constrained to the liquid" [fillcolor="#e6ab02", fontcolor=white, shape=ellipse];
   "The clearing records dataset has no archive yet" [fillcolor="#66a61e", fontcolor=white, shape=ellipse];
   "The coding commons must record stated rationale not only component presence" [fillcolor="#e6ab02", fontcolor=white, shape=ellipse];
@@ -2171,6 +2172,7 @@ digraph vault {
   "Divergent arbitrary particulars are the independence diagnostic" -> "Natie and kabu-nakama are a convergence pair";
   "Divergent arbitrary particulars are the independence diagnostic" -> "Simonsohn 2016 on East Syrian civil law and the Sasanian substrate";
   "Divergent arbitrary particulars are the independence diagnostic" -> "Split provenance into priority and independence";
+  "Divergent arbitrary particulars are the independence diagnostic" -> "The better a rule survives the less its recurrence says about contact";
   "Divergent arbitrary particulars are the independence diagnostic" -> "The coding commons must record stated rationale not only component presence";
   "Divergent arbitrary particulars are the independence diagnostic" -> "The ortoq is the discriminating instrument";
   "Divergent arbitrary particulars are the independence diagnostic" -> "The theory predicts recurrence not independent origins";
@@ -4256,6 +4258,7 @@ digraph vault {
   "MOC - HistorEE" -> "The amana-daman structure refuses to infer fault from loss";
   "MOC - HistorEE" -> "The ascent narrative is the Jensen error as historiography";
   "MOC - HistorEE" -> "The asiento de averia is the pooling-to-corporation hinge";
+  "MOC - HistorEE" -> "The better a rule survives the less its recurrence says about contact";
   "MOC - HistorEE" -> "The coding commons must record stated rationale not only component presence";
   "MOC - HistorEE" -> "The colony's immune boundary is a graded configuration not a wall";
   "MOC - HistorEE" -> "The comanda ad societatem shares the isqa's allocation but not its construction";
@@ -4435,6 +4438,7 @@ digraph vault {
   "MOC - Historiography and method" -> "The VOC-EIC digital asymmetry is an access regime not a survival difference";
   "MOC - Historiography and method" -> "The Yarkand deeds date a switch from a Chinese-model formulary to an Islamic one";
   "MOC - Historiography and method" -> "The ascent narrative is the Jensen error as historiography";
+  "MOC - Historiography and method" -> "The better a rule survives the less its recurrence says about contact";
   "MOC - Historiography and method" -> "The component sets are comparative concepts not descriptive categories";
   "MOC - Historiography and method" -> "The corporation is not the omega - the naties are an undisplaced niche";
   "MOC - Historiography and method" -> "The deficit reading of absence is the scalar ranking in evidentiary form";
@@ -7015,6 +7019,17 @@ digraph vault {
   "The bakufu withdrew legal redress from sea loans to foreigners" -> "MOC - Risk-sharing vs risk-pricing";
   "The bakufu withdrew legal redress from sea loans to foreigners" -> "The sea loan is a contingent claim not a loan";
   "The bakufu withdrew legal redress from sea loans to foreigners" -> "loss_mitigation_forms";
+  "The better a rule survives the less its recurrence says about contact" -> "Count degrees of freedom not cells";
+  "The better a rule survives the less its recurrence says about contact" -> "Divergent arbitrary particulars are the independence diagnostic";
+  "The better a rule survives the less its recurrence says about contact" -> "Galton's problem";
+  "The better a rule survives the less its recurrence says about contact" -> "Homoplasy is the finding not the noise";
+  "The better a rule survives the less its recurrence says about contact" -> "MOC - ERC Synergy Grant";
+  "The better a rule survives the less its recurrence says about contact" -> "MOC - HistorEE";
+  "The better a rule survives the less its recurrence says about contact" -> "MOC - Historiography and method";
+  "The better a rule survives the less its recurrence says about contact" -> "Outright loss narrows the share of loss a labour partner can survive at sea";
+  "The better a rule survives the less its recurrence says about contact" -> "The maritime Muslim channel can carry exposure but not the transmission test";
+  "The better a rule survives the less its recurrence says about contact" -> "The theory predicts recurrence not independent origins";
+  "The better a rule survives the less its recurrence says about contact" -> "Transmission versus independent recurrence is the load-bearing test";
   "The bidding ko transfers from the liquidity-constrained to the liquid" -> "Absorbing barrier";
   "The bidding ko transfers from the liquidity-constrained to the liquid" -> "Endogenised absorption has a sign";
   "The bidding ko transfers from the liquidity-constrained to the liquid" -> "Guard against reverse-teleology";

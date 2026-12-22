@@ -1454,7 +1454,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Count degrees of freedom not cells",
-      "value": 72,
+      "value": 74,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -1607,7 +1607,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Divergent arbitrary particulars are the independence diagnostic",
-      "value": 69,
+      "value": 72,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -2057,7 +2057,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Galton's problem",
-      "value": 54,
+      "value": 55,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -2390,7 +2390,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Homoplasy is the finding not the noise",
-      "value": 78,
+      "value": 79,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -3533,7 +3533,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Outright loss narrows the share of loss a labour partner can survive at sea",
-      "value": 17,
+      "value": 18,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -5320,6 +5320,15 @@
       "shape": "dot"
     },
     {
+      "id": "The better a rule survives the less its recurrence says about contact",
+      "type": "permanent",
+      "group": "seed",
+      "label": "The better a rule survives the less its recurrence says about contact",
+      "value": 18,
+      "color": "#e6ab02",
+      "shape": "dot"
+    },
+    {
       "id": "The bidding ko transfers from the liquidity-constrained to the liquid",
       "type": "permanent",
       "group": "seed",
@@ -5711,7 +5720,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "The maritime Muslim channel can carry exposure but not the transmission test",
-      "value": 31,
+      "value": 32,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -6008,7 +6017,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "The theory predicts recurrence not independent origins",
-      "value": 33,
+      "value": 35,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -6233,7 +6242,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Transmission versus independent recurrence is the load-bearing test",
-      "value": 60,
+      "value": 61,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -6611,7 +6620,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - ERC Synergy Grant",
-      "value": 100,
+      "value": 101,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -6674,7 +6683,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - HistorEE",
-      "value": 748,
+      "value": 750,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -6683,7 +6692,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - Historiography and method",
-      "value": 308,
+      "value": 310,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -12476,6 +12485,10 @@
     {
       "from": "Divergent arbitrary particulars are the independence diagnostic",
       "to": "Split provenance into priority and independence"
+    },
+    {
+      "from": "Divergent arbitrary particulars are the independence diagnostic",
+      "to": "The better a rule survives the less its recurrence says about contact"
     },
     {
       "from": "Divergent arbitrary particulars are the independence diagnostic",
@@ -20819,6 +20832,10 @@
     },
     {
       "from": "MOC - HistorEE",
+      "to": "The better a rule survives the less its recurrence says about contact"
+    },
+    {
+      "from": "MOC - HistorEE",
       "to": "The coding commons must record stated rationale not only component presence"
     },
     {
@@ -21532,6 +21549,10 @@
     {
       "from": "MOC - Historiography and method",
       "to": "The ascent narrative is the Jensen error as historiography"
+    },
+    {
+      "from": "MOC - Historiography and method",
+      "to": "The better a rule survives the less its recurrence says about contact"
     },
     {
       "from": "MOC - Historiography and method",
@@ -31852,6 +31873,50 @@
     {
       "from": "The bakufu withdrew legal redress from sea loans to foreigners",
       "to": "loss_mitigation_forms"
+    },
+    {
+      "from": "The better a rule survives the less its recurrence says about contact",
+      "to": "Count degrees of freedom not cells"
+    },
+    {
+      "from": "The better a rule survives the less its recurrence says about contact",
+      "to": "Divergent arbitrary particulars are the independence diagnostic"
+    },
+    {
+      "from": "The better a rule survives the less its recurrence says about contact",
+      "to": "Galton's problem"
+    },
+    {
+      "from": "The better a rule survives the less its recurrence says about contact",
+      "to": "Homoplasy is the finding not the noise"
+    },
+    {
+      "from": "The better a rule survives the less its recurrence says about contact",
+      "to": "MOC - ERC Synergy Grant"
+    },
+    {
+      "from": "The better a rule survives the less its recurrence says about contact",
+      "to": "MOC - HistorEE"
+    },
+    {
+      "from": "The better a rule survives the less its recurrence says about contact",
+      "to": "MOC - Historiography and method"
+    },
+    {
+      "from": "The better a rule survives the less its recurrence says about contact",
+      "to": "Outright loss narrows the share of loss a labour partner can survive at sea"
+    },
+    {
+      "from": "The better a rule survives the less its recurrence says about contact",
+      "to": "The maritime Muslim channel can carry exposure but not the transmission test"
+    },
+    {
+      "from": "The better a rule survives the less its recurrence says about contact",
+      "to": "The theory predicts recurrence not independent origins"
+    },
+    {
+      "from": "The better a rule survives the less its recurrence says about contact",
+      "to": "Transmission versus independent recurrence is the load-bearing test"
     },
     {
       "from": "The bidding ko transfers from the liquidity-constrained to the liquid",
