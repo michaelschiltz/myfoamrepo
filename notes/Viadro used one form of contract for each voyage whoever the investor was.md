@@ -17,7 +17,7 @@ That matters for counting. Three contracts on one ship look like one decision, a
 
 ## Three explanations, none sufficient
 
-- **Checking.** If the traveller's stake stood in for supervision, signs of supervision should arrive as the stake leaves. All 17 two-sided receipts of 1183–1202 are already settled under oath, and the first licence stands in a two-sided share (no. 451, 1200).
+- **Checking.** This is González de Lara's explanation (2011, 111–112). If the traveller's stake stood in for supervision, signs of supervision should arrive as the stake leaves. All 17 two-sided receipts of 1183–1202 are already settled under oath, and the first licence stands in a two-sided share (no. 451, 1200).
 - **Means.** In June 1207 he takes 38 *lire* for Durazzo with no stake stated, while money of his own is out on loan for 100 gold *hyperpera* payable there. He could have matched it.
 - **The notary's habit.** Two notaries each wrote both forms.
 

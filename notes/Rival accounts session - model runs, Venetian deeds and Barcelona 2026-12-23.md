@@ -44,6 +44,7 @@ Contracts, wills and estate receipts survive there from the same notaries and ye
 - "About 1184" rested on one deed. Shares were agreed at Venice in April 1182.
 - "No two-sided share after January 1204" was wrong: nos. 533 (1211) and 862 (1261).
 - The change of about 1200 was reported as a find. The codebooks had recorded it on 25 October. **Search the vault and the codebooks before calling a pattern new.**
+- The two-step change at Venice was presented as a find. González de Lara describes the sequence (2011, 111–112, 117), in a chapter the assistant had already read.
 - Several loans and shares had been counted twice, once as a contract and once as its receipt.
 
 ## Open

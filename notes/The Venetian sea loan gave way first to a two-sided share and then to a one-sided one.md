@@ -11,7 +11,7 @@ status: seed
 
 # The Venetian sea loan gave way first to a two-sided share and then to a one-sided one
 
-The usual story has the *commenda* replacing the sea loan at Venice. **The printed deeds show two changes about twenty years apart, and the first was to a contract in which the traveller also paid in.**
+The short version of the story has the *commenda* replacing the sea loan at Venice. **The printed deeds show two changes about twenty years apart, and the first was to a contract in which the traveller also paid in.**
 
 1. **By April 1182** contracts made at Venice for long round trips move from the fixed sum to the old two-sided share: the investor puts in two thirds, the traveller one third, and they halve the profit.
 2. **About 1200–1204** that form gives way to the one-sided share, in which the investor supplies everything and takes three quarters.
@@ -25,6 +25,8 @@ The usual story has the *commenda* replacing the sea loan at Venice. **The print
 The investor earns the same on his own money under both forms. What goes is the traveller's stake.
 
 ## Not new, and corrected by the older record
+
+**The sequence is González de Lara's.** She writes that the bilateral *commenda* "initially substituted" the sea loan and that the unilateral form had prevailed by the 1220s (2011, 111–112, 117). She explains the traveller's third as a check on undue risk, no longer needed once officials watched. What this note adds is the closer dating, the counts and the two late *compagnie*.
 
 **The second change was already in the codebooks.** The blind Venetian pass of 25 October 2026 recorded it: 26 of 28 distinct contracts recited before 1200 are bilateral, and 52 of the 53 sampled acknowledgments from 1200 are unilateral. The reading of 23 December covers more deeds and dates the change more closely.
 
@@ -59,4 +61,4 @@ The deeds were known before the question was put, so this describes and does not
 
 ## Source
 
-Morozzo della Rocca and Lombardo, *Documenti del commercio veneziano nei secoli XI–XIII* (1940; Zotero GXRRAIUK), and Lombardo and Morozzo della Rocca, *Nuovi documenti* (1953; ZF8GC4EM). Nos. 334, 337, 343, 349, 533 and 862 (II, 389) were checked on the page image. Project docs `claude/venice-before-1184-2026-12-23.md`, `claude/venice-where-payable-2026-12-23.md` and `claude/venice-who-lent-2026-12-23.md`. HistorEE_codebooks `records/NOTES-venetian-pass-coding-2026-10-25.md` (section 8) and `records/COLLATION-venetian-pass-open-reading-2026-12-23.md`.
+González de Lara, "Litigation Plus Regulation", in Koppell (ed.), *Origins of Shareholder Advocacy* (2011), 111–112, 117 (Zotero P7T4459J). Morozzo della Rocca and Lombardo, *Documenti del commercio veneziano nei secoli XI–XIII* (1940; Zotero GXRRAIUK), and Lombardo and Morozzo della Rocca, *Nuovi documenti* (1953; ZF8GC4EM). Nos. 334, 337, 343, 349, 533 and 862 (II, 389) were checked on the page image. Project docs `claude/venice-before-1184-2026-12-23.md`, `claude/venice-where-payable-2026-12-23.md` and `claude/venice-who-lent-2026-12-23.md`. HistorEE_codebooks `records/NOTES-venetian-pass-coding-2026-10-25.md` (section 8) and `records/COLLATION-venetian-pass-open-reading-2026-12-23.md`.
