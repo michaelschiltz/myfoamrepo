@@ -486,3 +486,14 @@ Project hub for the book. Atomic notes hang off both this project MOC and a them
 ## Added 2026-12-22 — inference from recurrence
 
 - [[The better a rule survives the less its recurrence says about contact]] — the survival results lower what a rule's recurrence can say about transmission (Objective 1)
+
+## Added 2026-12-23 — two accounts of the same contracts
+
+- [[Rival accounts session - model runs, Venetian deeds and Barcelona 2026-12-23]] — session record, rulings, mistakes, what stays closed
+- [[Survival bounds which contracts can last and does not say which people chose]] — the arithmetic of ruin stands; the step to why people chose a contract needs facts the record often lacks
+- [[Rival accounts are tested on the same deeds by how well each foretold them]] — K in place of *p*-values; the voyage is the unit; "undecided" is a result
+- [[A fixed debt larger than a man's goods ruins him where a share would not]] — ninth analysis: a sea loan of twice his goods ruins about half of all travellers in 25 voyages, the *comanda* none
+- [[A second start raises a ruined traveller's chances at little cost to the investor]] — tenth analysis: 46 per cent come through if dropped, 61 or 67 if taken up again
+- [[The Venetian sea loan gave way first to a two-sided share and then to a one-sided one]] — April 1182, then about 1200–1204; nos. 533 and 862 show the two-sided share living on as *compagnia*
+- [[Viadro used one form of contract for each voyage whoever the investor was]] — eleven voyages, 1197–1212; why three contracts on one ship are one decision
+- [[Where a fixed claim is paid decides how its value comes home]] — MS's idea of centre and edge, from flow of funds: holds for Barcelona, fails for Venice about 1183

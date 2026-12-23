@@ -195,3 +195,11 @@ Thematic hub for the instrument axis: risk-*sharing* forms that keep every party
 
 - [[Shiba 1933 and 1937 on nagegane - reading 2026-12-21]] — the commenda reading, and why a fixed premium on principal keeps `kaijogin` in the sea-loan family
 - [[Shimai Soshitsu's testament splits a voyage stake across two or three ventures]] — a cap, company, two or three places, and a reserve of half one's means, in Hakata in 1610
+
+## Added 2026-12-23 — two accounts of the same contracts
+
+- [[A fixed debt larger than a man's goods ruins him where a share would not]] — ninth analysis: a sea loan of twice his goods ruins about half of all travellers in 25 voyages, the *comanda* none
+- [[A second start raises a ruined traveller's chances at little cost to the investor]] — tenth analysis: 46 per cent come through if dropped, 61 or 67 if taken up again
+- [[The Venetian sea loan gave way first to a two-sided share and then to a one-sided one]] — April 1182, then about 1200–1204; nos. 533 and 862 show the two-sided share living on as *compagnia*
+- [[Viadro used one form of contract for each voyage whoever the investor was]] — eleven voyages, 1197–1212; why three contracts on one ship are one decision
+- [[Where a fixed claim is paid decides how its value comes home]] — MS's idea of centre and edge, from flow of funds: holds for Barcelona, fails for Venice about 1183

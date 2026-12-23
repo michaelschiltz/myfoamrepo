@@ -35,6 +35,12 @@ Held's corpus is one city and twenty-three years, and three notaries of markedly
 
 These are not straightforwardly contradictory — Pryor is describing what the *documents* say, the economists are using a modern label for a family — but they cannot both be safe to cite. **Anyone quoting "Venetian *collegantia* means the bilateral form" needs Pryor's page, not a secondary chain**, and should note that the term's modern usage has drifted the opposite way from its documentary one. The irony is worth keeping: this note is about a name that failed to carry its structure across eighty sea-miles, and the same name has now failed to carry it across a disciplinary boundary. See [[A migrated institution collects local names not local forms]].
 
+## Added 2026-12-23 — the documents and the economists are both right, about different years
+
+The printed Venetian deeds dissolve most of the disagreement. **The name goes with the older form, and the older form became rare.** The blind pass of 25 October 2026 found *collegantia* (in some spelling) in 13 of 20 profit-share acknowledgments dated before 1200 and in 3 of 150 dated later. Before 1200 the contract is mostly two-sided; from about 1200–1204 it is nearly always one-sided and has no name of its own. So Pryor describes the word, and the economists describe the contract that took over. The two-sided form survives here and there as *compagnia* (nos. 533 of 1211 and 862 of 1261). See [[The Venetian sea loan gave way first to a two-sided share and then to a one-sided one]].
+
+The caution stands: cite Pryor's page for the word. No. 71 of 1138 is a *collegancia* in which the traveller put in nothing (*nichil iactavi*), so "exclusively" is too strong for the twelfth century.
+
 ## Links
 
 - [[The commenda and the qirad do not separate on loss allocation]]

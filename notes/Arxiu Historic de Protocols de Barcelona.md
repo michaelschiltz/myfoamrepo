@@ -24,7 +24,11 @@ It is described as the largest historical notarial archive in the world, running
 
 **Layer 2, confirmed: images only, no transcription.** Two search modes, a dynamic filter over the database table and a form-based search. Registration is required for note-taking, annotation and downloads; consultation appears open.
 
-⚠️ Still unverified: how many protocols are imaged, and over what date range. Neither the platform's landing page nor the Col·legi's AHPB page states either, and the answer decides whether a remote workflow is possible at all. **This is a phone call, not a search** — the archive publishes a contact number and address for exactly this.
+**Coverage, settled 2026-12-23.** The archive counts 3,336 digitised volumes out of the more than 3,500 left by the 197 Barcelona notaries who began before 1451, with dates from 1296 to 1510 and more than 750,000 images. The last batch went up in July 2024 (<https://www.colegionotarial.org/ca/ahpb/arxiu-digital/fons-digitalitzats/>). A remote workflow is therefore possible for the medieval registers. The search fields were not tried, and no register was opened, because Barcelona is reserved for a sealed test ([[Rival accounts session - model runs, Venetian deeds and Barcelona 2026-12-23]]).
+
+**Finding aid.** Cases i Loscos, *Inventari de l'Arxiu Històric de Protocols de Barcelona* I (2001), lists the registers by notary. It mentions a database of wills to 1500 with about 12,000 cards (pp. 13–14), described by Pagarolas in *Lligall* 4 (1991), 127–135. ⚠️ Whether it still exists and can be searched by name is asked in a letter drafted for January 2027. The site's catalogue of *sealed* wills is a different thing.
+
+**Contact:** ahpb@catalunya.notariado.org.
 
 ## The licence is the constraint, and it is restrictive
 

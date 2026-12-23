@@ -23,7 +23,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "A claim set chosen after the coding reports the analyst",
-      "value": 19,
+      "value": 20,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -109,11 +109,20 @@
       "shape": "dot"
     },
     {
+      "id": "A fixed debt larger than a man's goods ruins him where a share would not",
+      "type": "permanent",
+      "group": "seed",
+      "label": "A fixed debt larger than a man's goods ruins him where a share would not",
+      "value": 14,
+      "color": "#e6ab02",
+      "shape": "dot"
+    },
+    {
       "id": "A forecast from the record pitted against a forecast from the code locates where model and history part",
       "type": "permanent",
       "group": "seed",
       "label": "A forecast from the record pitted against a forecast from the code locates where model and history part",
-      "value": 20,
+      "value": 21,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -131,7 +140,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "A lender's archive keeps the bonds that were not repaid",
-      "value": 15,
+      "value": 17,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -212,7 +221,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "A prediction is evidence only if its priority is committed",
-      "value": 20,
+      "value": 21,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -258,6 +267,15 @@
       "group": "seed",
       "label": "A scheme for extending the entity census",
       "value": 27,
+      "color": "#e6ab02",
+      "shape": "dot"
+    },
+    {
+      "id": "A second start raises a ruined traveller's chances at little cost to the investor",
+      "type": "permanent",
+      "group": "seed",
+      "label": "A second start raises a ruined traveller's chances at little cost to the investor",
+      "value": 12,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -311,7 +329,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Absorbing barrier",
-      "value": 64,
+      "value": 65,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -842,7 +860,7 @@
       "type": "reference",
       "group": "reference",
       "label": "Arxiu Historic de Protocols de Barcelona",
-      "value": 24,
+      "value": 26,
       "color": "#66a61e",
       "shape": "dot"
     },
@@ -1418,7 +1436,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Conditioning on survival is an ensemble operation",
-      "value": 30,
+      "value": 31,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -2543,7 +2561,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Insurance is a split-off from the sea loan not a coordinate mechanism",
-      "value": 18,
+      "value": 19,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -3191,7 +3209,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Narrative evidence of practice supports presence never absence",
-      "value": 16,
+      "value": 17,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -3362,7 +3380,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "No prior work runs historical loss rules through simulated survival",
-      "value": 11,
+      "value": 13,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -3533,7 +3551,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Outright loss narrows the share of loss a labour partner can survive at sea",
-      "value": 18,
+      "value": 19,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -3659,7 +3677,7 @@
       "type": "source",
       "group": "source",
       "label": "Polonio on the Barcelona maritime comandas 1349-1450",
-      "value": 8,
+      "value": 9,
       "color": "#7570b3",
       "shape": "dot"
     },
@@ -3830,7 +3848,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Ragusan collegantia is unilateral and Venetian collegantia is bilateral",
-      "value": 29,
+      "value": 31,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -4048,6 +4066,24 @@
       "label": "Ritual carries its function in its form and its circularity not in its content",
       "value": 38,
       "color": "#e6ab02",
+      "shape": "dot"
+    },
+    {
+      "id": "Rival accounts are tested on the same deeds by how well each foretold them",
+      "type": "permanent",
+      "group": "seed",
+      "label": "Rival accounts are tested on the same deeds by how well each foretold them",
+      "value": 13,
+      "color": "#e6ab02",
+      "shape": "dot"
+    },
+    {
+      "id": "Rival accounts session - model runs, Venetian deeds and Barcelona 2026-12-23",
+      "type": "reference",
+      "group": "reference",
+      "label": "Rival accounts session - model runs, Venetian deeds and Barcelona 2026-12-23",
+      "value": 20,
+      "color": "#66a61e",
       "shape": "dot"
     },
     {
@@ -4681,6 +4717,15 @@
       "shape": "dot"
     },
     {
+      "id": "Survival bounds which contracts can last and does not say which people chose",
+      "type": "permanent",
+      "group": "seed",
+      "label": "Survival bounds which contracts can last and does not say which people chose",
+      "value": 18,
+      "color": "#e6ab02",
+      "shape": "dot"
+    },
+    {
       "id": "Svenska Ostindiska Companiet - the Gothenburg archive",
       "type": "reference",
       "group": "reference",
@@ -5212,6 +5257,15 @@
       "shape": "dot"
     },
     {
+      "id": "The Venetian sea loan gave way first to a two-sided share and then to a one-sided one",
+      "type": "permanent",
+      "group": "seed",
+      "label": "The Venetian sea loan gave way first to a two-sided share and then to a one-sided one",
+      "value": 16,
+      "color": "#e6ab02",
+      "shape": "dot"
+    },
+    {
       "id": "The Virtual Record Treasury and reconstruction as method",
       "type": "reference",
       "group": "reference",
@@ -5324,7 +5378,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "The better a rule survives the less its recurrence says about contact",
-      "value": 18,
+      "value": 20,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -5405,7 +5459,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "The commenda family fixes the allocation of loss and proves it by the agent's oath",
-      "value": 27,
+      "value": 28,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -5756,7 +5810,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "The moratorium held because leaving the pool is not a one-period cost",
-      "value": 17,
+      "value": 18,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -5918,7 +5972,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "The record of non-survivors survives where failure was administered",
-      "value": 45,
+      "value": 46,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -5936,7 +5990,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "The sea loan is a contingent claim not a loan",
-      "value": 32,
+      "value": 34,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -5981,7 +6035,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "The survivor case should discriminate inside a single design",
-      "value": 23,
+      "value": 24,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -6143,7 +6197,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Time-average optimization is a survivorship property not an intention",
-      "value": 75,
+      "value": 76,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -6314,7 +6368,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "Unilateral and bilateral commenda collapse on profit and separate on loss",
-      "value": 26,
+      "value": 28,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -6373,6 +6427,15 @@
       "shape": "dot"
     },
     {
+      "id": "Viadro used one form of contract for each voyage whoever the investor was",
+      "type": "permanent",
+      "group": "seed",
+      "label": "Viadro used one form of contract for each voyage whoever the investor was",
+      "value": 16,
+      "color": "#e6ab02",
+      "shape": "dot"
+    },
+    {
       "id": "Visby and the Gotland sea law",
       "type": "reference",
       "group": "reference",
@@ -6415,6 +6478,15 @@
       "label": "Westfries Archief - the Hoorn and Enkhuizen chambers",
       "value": 10,
       "color": "#66a61e",
+      "shape": "dot"
+    },
+    {
+      "id": "Where a fixed claim is paid decides how its value comes home",
+      "type": "permanent",
+      "group": "seed",
+      "label": "Where a fixed claim is paid decides how its value comes home",
+      "value": 11,
+      "color": "#e6ab02",
       "shape": "dot"
     },
     {
@@ -6638,7 +6710,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - Ergodicity and the time-ensemble distinction",
-      "value": 267,
+      "value": 272,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -6683,7 +6755,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - HistorEE",
-      "value": 750,
+      "value": 766,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -6692,7 +6764,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - Historiography and method",
-      "value": 310,
+      "value": 318,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -6755,7 +6827,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - Risk-sharing vs risk-pricing",
-      "value": 262,
+      "value": 273,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -6818,7 +6890,7 @@
       "type": "database",
       "group": "database",
       "label": "organizational_forms",
-      "value": 61,
+      "value": 64,
       "color": "#a6761d",
       "shape": "database"
     },
@@ -6827,7 +6899,7 @@
       "type": "database",
       "group": "database",
       "label": "loss_mitigation_forms",
-      "value": 83,
+      "value": 86,
       "color": "#a6761d",
       "shape": "database"
     },
@@ -7287,6 +7359,34 @@
       "to": "Taleb 2012 on antifragility - loci for the time-ensemble distinction"
     },
     {
+      "from": "A fixed debt larger than a man's goods ruins him where a share would not",
+      "to": "A second start raises a ruined traveller's chances at little cost to the investor"
+    },
+    {
+      "from": "A fixed debt larger than a man's goods ruins him where a share would not",
+      "to": "MOC - Ergodicity and the time-ensemble distinction"
+    },
+    {
+      "from": "A fixed debt larger than a man's goods ruins him where a share would not",
+      "to": "MOC - HistorEE"
+    },
+    {
+      "from": "A fixed debt larger than a man's goods ruins him where a share would not",
+      "to": "MOC - Risk-sharing vs risk-pricing"
+    },
+    {
+      "from": "A fixed debt larger than a man's goods ruins him where a share would not",
+      "to": "Outright loss narrows the share of loss a labour partner can survive at sea"
+    },
+    {
+      "from": "A fixed debt larger than a man's goods ruins him where a share would not",
+      "to": "Survival bounds which contracts can last and does not say which people chose"
+    },
+    {
+      "from": "A fixed debt larger than a man's goods ruins him where a share would not",
+      "to": "The sea loan is a contingent claim not a loan"
+    },
+    {
       "from": "A forecast from the record pitted against a forecast from the code locates where model and history part",
       "to": "A prediction is evidence only if its priority is committed"
     },
@@ -7413,6 +7513,10 @@
     {
       "from": "A lender's archive keeps the bonds that were not repaid",
       "to": "Shimai papers - editions, catalogues and the ten nagegane bonds"
+    },
+    {
+      "from": "A lender's archive keeps the bonds that were not repaid",
+      "to": "Survival bounds which contracts can last and does not say which people chose"
     },
     {
       "from": "A lender's archive keeps the bonds that were not repaid",
@@ -7989,6 +8093,30 @@
     {
       "from": "A scheme for extending the entity census",
       "to": "organizational_forms"
+    },
+    {
+      "from": "A second start raises a ruined traveller's chances at little cost to the investor",
+      "to": "A fixed debt larger than a man's goods ruins him where a share would not"
+    },
+    {
+      "from": "A second start raises a ruined traveller's chances at little cost to the investor",
+      "to": "Absorbing barrier"
+    },
+    {
+      "from": "A second start raises a ruined traveller's chances at little cost to the investor",
+      "to": "MOC - HistorEE"
+    },
+    {
+      "from": "A second start raises a ruined traveller's chances at little cost to the investor",
+      "to": "MOC - Risk-sharing vs risk-pricing"
+    },
+    {
+      "from": "A second start raises a ruined traveller's chances at little cost to the investor",
+      "to": "The moratorium held because leaving the pool is not a one-period cost"
+    },
+    {
+      "from": "A second start raises a ruined traveller's chances at little cost to the investor",
+      "to": "Unilateral and bilateral commenda collapse on profit and separate on loss"
     },
     {
       "from": "A shared compilation never licenses an inference to shared practice",
@@ -9853,6 +9981,10 @@
     {
       "from": "Arxiu Historic de Protocols de Barcelona",
       "to": "Refusals are observations of the filter not inferences from survivors"
+    },
+    {
+      "from": "Arxiu Historic de Protocols de Barcelona",
+      "to": "Rival accounts session - model runs, Venetian deeds and Barcelona 2026-12-23"
     },
     {
       "from": "Arxiu Historic de Protocols de Barcelona",
@@ -18896,6 +19028,10 @@
     },
     {
       "from": "MOC - Ergodicity and the time-ensemble distinction",
+      "to": "A fixed debt larger than a man's goods ruins him where a share would not"
+    },
+    {
+      "from": "MOC - Ergodicity and the time-ensemble distinction",
       "to": "A heuristic is defended by its error distribution not by its accuracy"
     },
     {
@@ -18905,6 +19041,10 @@
     {
       "from": "MOC - Ergodicity and the time-ensemble distinction",
       "to": "A pooled null can hide trajectories that never return"
+    },
+    {
+      "from": "MOC - Ergodicity and the time-ensemble distinction",
+      "to": "A second start raises a ruined traveller's chances at little cost to the investor"
     },
     {
       "from": "MOC - Ergodicity and the time-ensemble distinction",
@@ -19201,6 +19341,10 @@
     {
       "from": "MOC - Ergodicity and the time-ensemble distinction",
       "to": "Stipend debtors live at the perpetuity point"
+    },
+    {
+      "from": "MOC - Ergodicity and the time-ensemble distinction",
+      "to": "Survival bounds which contracts can last and does not say which people chose"
     },
     {
       "from": "MOC - Ergodicity and the time-ensemble distinction",
@@ -19956,6 +20100,10 @@
     },
     {
       "from": "MOC - HistorEE",
+      "to": "A fixed debt larger than a man's goods ruins him where a share would not"
+    },
+    {
+      "from": "MOC - HistorEE",
       "to": "A forecast from the record pitted against a forecast from the code locates where model and history part"
     },
     {
@@ -19997,6 +20145,10 @@
     {
       "from": "MOC - HistorEE",
       "to": "A route clause conditions the investor's peril in three traditions"
+    },
+    {
+      "from": "MOC - HistorEE",
+      "to": "A second start raises a ruined traveller's chances at little cost to the investor"
     },
     {
       "from": "MOC - HistorEE",
@@ -20636,6 +20788,14 @@
     },
     {
       "from": "MOC - HistorEE",
+      "to": "Rival accounts are tested on the same deeds by how well each foretold them"
+    },
+    {
+      "from": "MOC - HistorEE",
+      "to": "Rival accounts session - model runs, Venetian deeds and Barcelona 2026-12-23"
+    },
+    {
+      "from": "MOC - HistorEE",
       "to": "Route Kolmogorov to ergodic theory not the theory of means"
     },
     {
@@ -20705,6 +20865,10 @@
     {
       "from": "MOC - HistorEE",
       "to": "Stora Kopparberg and the oldest-share claim"
+    },
+    {
+      "from": "MOC - HistorEE",
+      "to": "Survival bounds which contracts can last and does not say which people chose"
     },
     {
       "from": "MOC - HistorEE",
@@ -20797,6 +20961,10 @@
     {
       "from": "MOC - HistorEE",
       "to": "The Roman universitas makes the JSC case parallelism not convergence"
+    },
+    {
+      "from": "MOC - HistorEE",
+      "to": "The Venetian sea loan gave way first to a two-sided share and then to a one-sided one"
     },
     {
       "from": "MOC - HistorEE",
@@ -21133,6 +21301,14 @@
     {
       "from": "MOC - HistorEE",
       "to": "Vanhoyweghen Verbeken and Ginis 2026 on absorbing boundaries"
+    },
+    {
+      "from": "MOC - HistorEE",
+      "to": "Viadro used one form of contract for each voyage whoever the investor was"
+    },
+    {
+      "from": "MOC - HistorEE",
+      "to": "Where a fixed claim is paid decides how its value comes home"
     },
     {
       "from": "MOC - HistorEE",
@@ -21488,6 +21664,14 @@
     },
     {
       "from": "MOC - Historiography and method",
+      "to": "Rival accounts are tested on the same deeds by how well each foretold them"
+    },
+    {
+      "from": "MOC - Historiography and method",
+      "to": "Rival accounts session - model runs, Venetian deeds and Barcelona 2026-12-23"
+    },
+    {
+      "from": "MOC - Historiography and method",
       "to": "Rubin 2009 on the interest ban as a curb on overborrowing under Church insurance"
     },
     {
@@ -21505,6 +21689,10 @@
     {
       "from": "MOC - Historiography and method",
       "to": "Split provenance into priority and independence"
+    },
+    {
+      "from": "MOC - Historiography and method",
+      "to": "Survival bounds which contracts can last and does not say which people chose"
     },
     {
       "from": "MOC - Historiography and method",
@@ -21689,6 +21877,10 @@
     {
       "from": "MOC - Historiography and method",
       "to": "Van Dam's Beschryvinge - the VOC described by its own advocaat"
+    },
+    {
+      "from": "MOC - Historiography and method",
+      "to": "Viadro used one form of contract for each voyage whoever the investor was"
     },
     {
       "from": "MOC - Historiography and method",
@@ -22432,7 +22624,15 @@
     },
     {
       "from": "MOC - Risk-sharing vs risk-pricing",
+      "to": "A fixed debt larger than a man's goods ruins him where a share would not"
+    },
+    {
+      "from": "MOC - Risk-sharing vs risk-pricing",
       "to": "A route clause conditions the investor's peril in three traditions"
+    },
+    {
+      "from": "MOC - Risk-sharing vs risk-pricing",
+      "to": "A second start raises a ruined traveller's chances at little cost to the investor"
     },
     {
       "from": "MOC - Risk-sharing vs risk-pricing",
@@ -22724,6 +22924,10 @@
     },
     {
       "from": "MOC - Risk-sharing vs risk-pricing",
+      "to": "The Venetian sea loan gave way first to a two-sided share and then to a one-sided one"
+    },
+    {
+      "from": "MOC - Risk-sharing vs risk-pricing",
       "to": "The Yuan official-capital ship is a state commenda with an unrecorded loss rule"
     },
     {
@@ -22828,11 +23032,19 @@
     },
     {
       "from": "MOC - Risk-sharing vs risk-pricing",
+      "to": "Viadro used one form of contract for each voyage whoever the investor was"
+    },
+    {
+      "from": "MOC - Risk-sharing vs risk-pricing",
       "to": "Warichi and general average spread the incidence of an irreversible loss"
     },
     {
       "from": "MOC - Risk-sharing vs risk-pricing",
       "to": "Warichi re-randomises after absorption rather than diversifying"
+    },
+    {
+      "from": "MOC - Risk-sharing vs risk-pricing",
+      "to": "Where a fixed claim is paid decides how its value comes home"
     },
     {
       "from": "MOC - Risk-sharing vs risk-pricing",
@@ -26536,6 +26748,10 @@
     },
     {
       "from": "Ragusan collegantia is unilateral and Venetian collegantia is bilateral",
+      "to": "The Venetian sea loan gave way first to a two-sided share and then to a one-sided one"
+    },
+    {
+      "from": "Ragusan collegantia is unilateral and Venetian collegantia is bilateral",
       "to": "The commenda and the qirad do not separate on loss allocation"
     },
     {
@@ -27377,6 +27593,98 @@
     {
       "from": "Ritual carries its function in its form and its circularity not in its content",
       "to": "The isqa is Lindy because captive not because robust"
+    },
+    {
+      "from": "Rival accounts are tested on the same deeds by how well each foretold them",
+      "to": "A forecast from the record pitted against a forecast from the code locates where model and history part"
+    },
+    {
+      "from": "Rival accounts are tested on the same deeds by how well each foretold them",
+      "to": "A prediction is evidence only if its priority is committed"
+    },
+    {
+      "from": "Rival accounts are tested on the same deeds by how well each foretold them",
+      "to": "MOC - HistorEE"
+    },
+    {
+      "from": "Rival accounts are tested on the same deeds by how well each foretold them",
+      "to": "MOC - Historiography and method"
+    },
+    {
+      "from": "Rival accounts are tested on the same deeds by how well each foretold them",
+      "to": "Survival bounds which contracts can last and does not say which people chose"
+    },
+    {
+      "from": "Rival accounts are tested on the same deeds by how well each foretold them",
+      "to": "The better a rule survives the less its recurrence says about contact"
+    },
+    {
+      "from": "Rival accounts are tested on the same deeds by how well each foretold them",
+      "to": "Viadro used one form of contract for each voyage whoever the investor was"
+    },
+    {
+      "from": "Rival accounts session - model runs, Venetian deeds and Barcelona 2026-12-23",
+      "to": "A fixed debt larger than a man's goods ruins him where a share would not"
+    },
+    {
+      "from": "Rival accounts session - model runs, Venetian deeds and Barcelona 2026-12-23",
+      "to": "A lender's archive keeps the bonds that were not repaid"
+    },
+    {
+      "from": "Rival accounts session - model runs, Venetian deeds and Barcelona 2026-12-23",
+      "to": "A second start raises a ruined traveller's chances at little cost to the investor"
+    },
+    {
+      "from": "Rival accounts session - model runs, Venetian deeds and Barcelona 2026-12-23",
+      "to": "Arxiu Historic de Protocols de Barcelona"
+    },
+    {
+      "from": "Rival accounts session - model runs, Venetian deeds and Barcelona 2026-12-23",
+      "to": "MOC - HistorEE"
+    },
+    {
+      "from": "Rival accounts session - model runs, Venetian deeds and Barcelona 2026-12-23",
+      "to": "MOC - Historiography and method"
+    },
+    {
+      "from": "Rival accounts session - model runs, Venetian deeds and Barcelona 2026-12-23",
+      "to": "MOC - Risk-sharing vs risk-pricing"
+    },
+    {
+      "from": "Rival accounts session - model runs, Venetian deeds and Barcelona 2026-12-23",
+      "to": "No prior work runs historical loss rules through simulated survival"
+    },
+    {
+      "from": "Rival accounts session - model runs, Venetian deeds and Barcelona 2026-12-23",
+      "to": "Rival accounts are tested on the same deeds by how well each foretold them"
+    },
+    {
+      "from": "Rival accounts session - model runs, Venetian deeds and Barcelona 2026-12-23",
+      "to": "Survival bounds which contracts can last and does not say which people chose"
+    },
+    {
+      "from": "Rival accounts session - model runs, Venetian deeds and Barcelona 2026-12-23",
+      "to": "The Venetian sea loan gave way first to a two-sided share and then to a one-sided one"
+    },
+    {
+      "from": "Rival accounts session - model runs, Venetian deeds and Barcelona 2026-12-23",
+      "to": "The better a rule survives the less its recurrence says about contact"
+    },
+    {
+      "from": "Rival accounts session - model runs, Venetian deeds and Barcelona 2026-12-23",
+      "to": "Viadro used one form of contract for each voyage whoever the investor was"
+    },
+    {
+      "from": "Rival accounts session - model runs, Venetian deeds and Barcelona 2026-12-23",
+      "to": "Where a fixed claim is paid decides how its value comes home"
+    },
+    {
+      "from": "Rival accounts session - model runs, Venetian deeds and Barcelona 2026-12-23",
+      "to": "loss_mitigation_forms"
+    },
+    {
+      "from": "Rival accounts session - model runs, Venetian deeds and Barcelona 2026-12-23",
+      "to": "organizational_forms"
     },
     {
       "from": "Robotic V-cradle book scanners - Treventus and Qidenus",
@@ -29507,6 +29815,46 @@
       "to": "organizational_forms"
     },
     {
+      "from": "Survival bounds which contracts can last and does not say which people chose",
+      "to": "A claim set chosen after the coding reports the analyst"
+    },
+    {
+      "from": "Survival bounds which contracts can last and does not say which people chose",
+      "to": "A fixed debt larger than a man's goods ruins him where a share would not"
+    },
+    {
+      "from": "Survival bounds which contracts can last and does not say which people chose",
+      "to": "Conditioning on survival is an ensemble operation"
+    },
+    {
+      "from": "Survival bounds which contracts can last and does not say which people chose",
+      "to": "MOC - Ergodicity and the time-ensemble distinction"
+    },
+    {
+      "from": "Survival bounds which contracts can last and does not say which people chose",
+      "to": "MOC - HistorEE"
+    },
+    {
+      "from": "Survival bounds which contracts can last and does not say which people chose",
+      "to": "MOC - Historiography and method"
+    },
+    {
+      "from": "Survival bounds which contracts can last and does not say which people chose",
+      "to": "No prior work runs historical loss rules through simulated survival"
+    },
+    {
+      "from": "Survival bounds which contracts can last and does not say which people chose",
+      "to": "Rival accounts are tested on the same deeds by how well each foretold them"
+    },
+    {
+      "from": "Survival bounds which contracts can last and does not say which people chose",
+      "to": "The record of non-survivors survives where failure was administered"
+    },
+    {
+      "from": "Survival bounds which contracts can last and does not say which people chose",
+      "to": "Time-average optimization is a survivorship property not an intention"
+    },
+    {
       "from": "Svenska Ostindiska Companiet - the Gothenburg archive",
       "to": "Asiatisk Kompagni and the Danish trading companies"
     },
@@ -31445,6 +31793,42 @@
     {
       "from": "The VOC-EIC digital asymmetry is an access regime not a survival difference",
       "to": "Van Dam's Beschryvinge - the VOC described by its own advocaat"
+    },
+    {
+      "from": "The Venetian sea loan gave way first to a two-sided share and then to a one-sided one",
+      "to": "MOC - HistorEE"
+    },
+    {
+      "from": "The Venetian sea loan gave way first to a two-sided share and then to a one-sided one",
+      "to": "MOC - Risk-sharing vs risk-pricing"
+    },
+    {
+      "from": "The Venetian sea loan gave way first to a two-sided share and then to a one-sided one",
+      "to": "Ragusan collegantia is unilateral and Venetian collegantia is bilateral"
+    },
+    {
+      "from": "The Venetian sea loan gave way first to a two-sided share and then to a one-sided one",
+      "to": "The commenda family fixes the allocation of loss and proves it by the agent's oath"
+    },
+    {
+      "from": "The Venetian sea loan gave way first to a two-sided share and then to a one-sided one",
+      "to": "Unilateral and bilateral commenda collapse on profit and separate on loss"
+    },
+    {
+      "from": "The Venetian sea loan gave way first to a two-sided share and then to a one-sided one",
+      "to": "Viadro used one form of contract for each voyage whoever the investor was"
+    },
+    {
+      "from": "The Venetian sea loan gave way first to a two-sided share and then to a one-sided one",
+      "to": "Where a fixed claim is paid decides how its value comes home"
+    },
+    {
+      "from": "The Venetian sea loan gave way first to a two-sided share and then to a one-sided one",
+      "to": "loss_mitigation_forms"
+    },
+    {
+      "from": "The Venetian sea loan gave way first to a two-sided share and then to a one-sided one",
+      "to": "organizational_forms"
     },
     {
       "from": "The Virtual Record Treasury and reconstruction as method",
@@ -36351,6 +36735,42 @@
       "to": "Under absorption the time-average criterion is an ordering not a maximand"
     },
     {
+      "from": "Viadro used one form of contract for each voyage whoever the investor was",
+      "to": "MOC - HistorEE"
+    },
+    {
+      "from": "Viadro used one form of contract for each voyage whoever the investor was",
+      "to": "MOC - Historiography and method"
+    },
+    {
+      "from": "Viadro used one form of contract for each voyage whoever the investor was",
+      "to": "MOC - Risk-sharing vs risk-pricing"
+    },
+    {
+      "from": "Viadro used one form of contract for each voyage whoever the investor was",
+      "to": "Narrative evidence of practice supports presence never absence"
+    },
+    {
+      "from": "Viadro used one form of contract for each voyage whoever the investor was",
+      "to": "Rival accounts are tested on the same deeds by how well each foretold them"
+    },
+    {
+      "from": "Viadro used one form of contract for each voyage whoever the investor was",
+      "to": "The Venetian sea loan gave way first to a two-sided share and then to a one-sided one"
+    },
+    {
+      "from": "Viadro used one form of contract for each voyage whoever the investor was",
+      "to": "The survivor case should discriminate inside a single design"
+    },
+    {
+      "from": "Viadro used one form of contract for each voyage whoever the investor was",
+      "to": "loss_mitigation_forms"
+    },
+    {
+      "from": "Viadro used one form of contract for each voyage whoever the investor was",
+      "to": "organizational_forms"
+    },
+    {
       "from": "Visby and the Gotland sea law",
       "to": "A migrated institution collects local names not local forms"
     },
@@ -36537,6 +36957,30 @@
     {
       "from": "Westfries Archief - the Hoorn and Enkhuizen chambers",
       "to": "Zeeuws Archief - the Zeeland chamber and the MCC"
+    },
+    {
+      "from": "Where a fixed claim is paid decides how its value comes home",
+      "to": "Insurance is a split-off from the sea loan not a coordinate mechanism"
+    },
+    {
+      "from": "Where a fixed claim is paid decides how its value comes home",
+      "to": "MOC - HistorEE"
+    },
+    {
+      "from": "Where a fixed claim is paid decides how its value comes home",
+      "to": "MOC - Risk-sharing vs risk-pricing"
+    },
+    {
+      "from": "Where a fixed claim is paid decides how its value comes home",
+      "to": "Polonio on the Barcelona maritime comandas 1349-1450"
+    },
+    {
+      "from": "Where a fixed claim is paid decides how its value comes home",
+      "to": "The Venetian sea loan gave way first to a two-sided share and then to a one-sided one"
+    },
+    {
+      "from": "Where a fixed claim is paid decides how its value comes home",
+      "to": "The sea loan is a contingent claim not a loan"
     },
     {
       "from": "Where ko rules name a bearer beyond the drawer's security it follows the drafting regime",

@@ -201,3 +201,9 @@ Hubbed at [[MOC - Defending the ergodicity claim]]; listed here because the sour
 
 - [[Carrying one's own goods pays over a working life and loses over a century]] — HistorEE_models: the working partner's own goods aboard, 25 against 100 years
 - [[Where the working partner bears the loss the venture stays on land]] — the record: sea peril on the investor, loss on the agent only on land or with capital of his own (exploratory)
+
+## Added 2026-12-23 — two accounts of the same contracts
+
+- [[Survival bounds which contracts can last and does not say which people chose]] — the arithmetic of ruin stands; the step to why people chose a contract needs facts the record often lacks
+- [[A fixed debt larger than a man's goods ruins him where a share would not]] — ninth analysis: a sea loan of twice his goods ruins about half of all travellers in 25 voyages, the *comanda* none
+- [[A second start raises a ruined traveller's chances at little cost to the investor]] — tenth analysis: 46 per cent come through if dropped, 61 or 67 if taken up again

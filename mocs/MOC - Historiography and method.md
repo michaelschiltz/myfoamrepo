@@ -237,3 +237,10 @@ Where the sources for the European companies are and are not machine-readable is
 ## Added 2026-12-22 — inference from recurrence
 
 - [[The better a rule survives the less its recurrence says about contact]] — the ceiling on what shared function can say, 1/*s*; Tucker 2004 on separate causes
+
+## Added 2026-12-23 — two accounts of the same contracts
+
+- [[Survival bounds which contracts can last and does not say which people chose]] — the arithmetic of ruin stands; the step to why people chose a contract needs facts the record often lacks
+- [[Rival accounts are tested on the same deeds by how well each foretold them]] — K in place of *p*-values; the voyage is the unit; "undecided" is a result
+- [[Viadro used one form of contract for each voyage whoever the investor was]] — eleven voyages, 1197–1212; why three contracts on one ship are one decision
+- [[Rival accounts session - model runs, Venetian deeds and Barcelona 2026-12-23]] — session record, rulings, mistakes, what stays closed
