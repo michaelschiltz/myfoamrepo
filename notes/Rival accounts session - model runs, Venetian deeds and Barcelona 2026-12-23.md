@@ -36,7 +36,7 @@ Record of a long session of 22–23 December 2026 between MS and a claude.ai cha
 
 Contracts, wills and estate receipts survive there from the same notaries and years, about 1370–1435. Nearly all the medieval registers are online ([[Arxiu Historic de Protocols de Barcelona]]). Two things decide whether a test is possible: how many separate voyages there are, and how many borrowers also left a will. Letters asking this are drafted to Damien Coulon and to the archive, for January 2027.
 
-**Closed until the test is sealed:** unread deeds of Barcelona, Mallorca and Valencia; Garcia i Sanz and Ferrer i Mallol, *Assegurances i canvis marítims* (1983); Ferrer i Mallol's summaries of Joan Nadal's registers; Hancock's results by destination and by type of trader; Caffa (Balard); Ragusa.
+**Closed until the test is sealed:** unread deeds of Barcelona, Mallorca and Valencia; Garcia i Sanz and Ferrer i Mallol, *Assegurances i canvis marítims* (1983); Ferrer i Mallol's summaries of Joan Nadal's registers; Hancock's results by destination and by type of trader; Caffa (Balard); Ragusa, including Tenenti and Tenenti, *Il prezzo del rischio* (1985), and Villanti (2022) beyond p. 240.
 
 ## Mistakes made and repaired
 

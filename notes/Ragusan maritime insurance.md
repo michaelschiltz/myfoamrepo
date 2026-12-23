@@ -26,7 +26,7 @@ Because it would complete a set the survey has been assembling without planning 
 
 **An insurance series exists as such.** A separate notarial register, *Noli e sicurità*, was opened in 1563, a few years before the law (Villanti 2022, 239). The archive's inventory lists it as `HR-DADU-54`, *Naula et securitas*, 1563–1755, and has a second series of policies, `HR-DADU-45`, 1554–1807. Earlier contracts, from the end of the fourteenth century, are in the notaries' general books; they are Villanti's subject.
 
-**Prices.** Tenenti and Tenenti, *Il prezzo del rischio. L'assicurazione mediterranea vista da Ragusa, 1563–1591* (Rome, 1985), work from this register (cited by Villanti, 239, n. 8). Not seen yet.
+**Prices.** Tenenti and Tenenti, *Il prezzo del rischio. L'assicurazione mediterranea vista da Ragusa, 1563–1591* (Rome, 1985), work from this register (cited by Villanti, 239, n. 8). Not seen. **Closed until the test is sealed**, introduction included, so its prices are not used for the information account (agreed 2026-12-23).
 
 ⚠️ The text of the law has not been read here, and only the opening pages of Villanti (237–240) were. His deeds stay closed with the rest of Ragusa until the test is sealed ([[Rival accounts session - model runs, Venetian deeds and Barcelona 2026-12-23]]).
 
