@@ -20,6 +20,8 @@ That is closer to the French model than to the German: **a single frame, many cu
 
 ⚠️ Extent of digitisation, reuse terms and any API are unestablished and should not be assumed from the descriptive coverage. The descriptive layer is national; the image layer is almost certainly not.
 
+**Dubrovnik, checked 2026-12-23:** no medieval register was found online as images. Some wills have been scanned, but for the archive's reading-room system. Details at [[Drzavni arhiv u Dubrovniku]]. The other Croatian archives were not checked.
+
 ## Why Croatia is the last European country in this survey and not the least
 
 Because [[Drzavni arhiv u Dubrovniku]] is a first-rank repository for a family the census already codes, and the rest of Dalmatia is the corroborating set around it. **This is not a marginal national pass appended for completeness** — it is the archive behind `Ragusan collegantia is unilateral and Venetian collegantia is bilateral`, which is an argued claim in the vault resting on a repository nobody in this project has visited.
@@ -34,4 +36,4 @@ Because [[Drzavni arhiv u Dubrovniku]] is a first-rank repository for a family t
 
 ## Source
 
-Croatian archives survey, 11 September 2026. ARHiNET and Hrvatski državni arhiv pages.
+Croatian archives survey, 11 September 2026. ARHiNET and Hrvatski državni arhiv pages. Dubrovnik checked again 23 December 2026.

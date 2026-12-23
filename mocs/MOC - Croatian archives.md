@@ -23,8 +23,8 @@ Country hub under [[MOC - European archives and digital collections]]. **Infrast
 ## Dubrovnik
 
 - [[Drzavni arhiv u Dubrovniku]]
-- [[The Ragusan chancery and notarial series]] — *Diversa Cancellariae*, *Diversa Notariae*, **`Debita Notariae`**, *Testamenta*, *Lamenta*, *Acta Consilii Rogatorum*. **A public registration system, not a notary's private protocol** — which makes maritime obligations findable by series address rather than by research programme
-- [[Ragusan maritime insurance]] — statute and instruments in the same building, for the same period ⚠️ unverified
+- [[The Ragusan chancery and notarial series]] — *Diversa Cancellariae*, *Diversa Notariae*, **`Debita Notariae`**, *Testamenta*, *Lamenta*, *Acta Consilii Rogatorum*. **A public registration system, not a notary's private protocol** — which makes maritime obligations findable by series address rather than by research programme. Codes and dates added 2026-12-23
+- [[Ragusan maritime insurance]] — statute of 1568 and an insurance series from 1563 in the same building
 - [[The Dubrovnik quarantine of 1377]] — the paradigm **hazard** institution: compulsory, collective, and with no fund at all
 - [[The Ottoman documents at Dubrovnik]] — 15,000 of them, and the hinge to the Ottoman survey
 
@@ -45,10 +45,12 @@ Country hub under [[MOC - European archives and digital collections]]. **Infrast
 
 ## Open questions
 
-- The Ragusan insurance ordinance's date and text, and whether an insurance series exists as such
+- ~~The Ragusan insurance ordinance's date, and whether an insurance series exists as such~~ **Answered 2026-12-23**: 5 March 1568, and yes, from 1563. Its text is still to be read. See [[Ragusan maritime insurance]]
 - ~~Are the Ottoman documents catalogued to item level, and in what script?~~ **Answered in the Ottoman pass** — partly to item level, in three scripts. See [[MOC - Ottoman archives]]
 - Do the Dalmatian notariates follow Venice or Ragusa?
-- Access, photography and reproduction terms at Dubrovnik — unestablished, and the trip most worth costing in Europe
+- ~~Are the medieval registers at Dubrovnik online?~~ **Not as far as found, 2026-12-23**; some wills are scanned for the reading room. See [[Drzavni arhiv u Dubrovniku]]
+- Photography and reproduction terms at Dubrovnik — unestablished, and the trip most worth costing in Europe
+- Do sea loans survive in number in *Debita Notariae*, beside the *collegantia*?
 
 ## Links
 

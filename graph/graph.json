@@ -113,7 +113,7 @@
       "type": "permanent",
       "group": "seed",
       "label": "A fixed debt larger than a man's goods ruins him where a share would not",
-      "value": 14,
+      "value": 15,
       "color": "#e6ab02",
       "shape": "dot"
     },
@@ -860,7 +860,7 @@
       "type": "reference",
       "group": "reference",
       "label": "Arxiu Historic de Protocols de Barcelona",
-      "value": 26,
+      "value": 27,
       "color": "#66a61e",
       "shape": "dot"
     },
@@ -1481,7 +1481,7 @@
       "type": "reference",
       "group": "reference",
       "label": "Croatian archives online - ARHiNET and the access layer",
-      "value": 11,
+      "value": 12,
       "color": "#66a61e",
       "shape": "dot"
     },
@@ -1697,7 +1697,7 @@
       "type": "reference",
       "group": "reference",
       "label": "Drzavni arhiv u Dubrovniku",
-      "value": 27,
+      "value": 30,
       "color": "#66a61e",
       "shape": "dot"
     },
@@ -3857,7 +3857,7 @@
       "type": "reference",
       "group": "reference",
       "label": "Ragusan maritime insurance",
-      "value": 10,
+      "value": 13,
       "color": "#66a61e",
       "shape": "dot"
     },
@@ -4082,7 +4082,7 @@
       "type": "reference",
       "group": "reference",
       "label": "Rival accounts session - model runs, Venetian deeds and Barcelona 2026-12-23",
-      "value": 20,
+      "value": 23,
       "color": "#66a61e",
       "shape": "dot"
     },
@@ -5198,7 +5198,7 @@
       "type": "reference",
       "group": "reference",
       "label": "The Ragusan chancery and notarial series",
-      "value": 20,
+      "value": 22,
       "color": "#66a61e",
       "shape": "dot"
     },
@@ -6656,7 +6656,7 @@
       "type": "moc",
       "group": "moc",
       "label": "MOC - Croatian archives",
-      "value": 37,
+      "value": 39,
       "color": "#d95f02",
       "shape": "dot"
     },
@@ -13005,6 +13005,10 @@
     {
       "from": "Drzavni arhiv u Dubrovniku",
       "to": "Archivio di Stato di Venezia"
+    },
+    {
+      "from": "Drzavni arhiv u Dubrovniku",
+      "to": "Arxiu Historic de Protocols de Barcelona"
     },
     {
       "from": "Drzavni arhiv u Dubrovniku",
@@ -26784,6 +26788,10 @@
     },
     {
       "from": "Ragusan maritime insurance",
+      "to": "Rival accounts session - model runs, Venetian deeds and Barcelona 2026-12-23"
+    },
+    {
+      "from": "Ragusan maritime insurance",
       "to": "The Ragusan chancery and notarial series"
     },
     {
@@ -31556,6 +31564,10 @@
     },
     {
       "from": "The Ragusan chancery and notarial series",
+      "to": "A fixed debt larger than a man's goods ruins him where a share would not"
+    },
+    {
+      "from": "The Ragusan chancery and notarial series",
       "to": "Archivio di Stato di Genova"
     },
     {
@@ -31577,6 +31589,10 @@
     {
       "from": "The Ragusan chancery and notarial series",
       "to": "Ragusan collegantia is unilateral and Venetian collegantia is bilateral"
+    },
+    {
+      "from": "The Ragusan chancery and notarial series",
+      "to": "Rival accounts session - model runs, Venetian deeds and Barcelona 2026-12-23"
     },
     {
       "from": "The Ragusan chancery and notarial series",

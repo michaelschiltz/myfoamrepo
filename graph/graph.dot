@@ -2292,6 +2292,7 @@ digraph vault {
   "Drelichman and Voth 2014 on the debts and defaults of Philip II" -> "MOC - HistorEE";
   "Drelichman and Voth 2014 on the debts and defaults of Philip II" -> "MOC - Risk-sharing vs risk-pricing";
   "Drzavni arhiv u Dubrovniku" -> "Archivio di Stato di Venezia";
+  "Drzavni arhiv u Dubrovniku" -> "Arxiu Historic de Protocols de Barcelona";
   "Drzavni arhiv u Dubrovniku" -> "MOC - Croatian archives";
   "Drzavni arhiv u Dubrovniku" -> "Ragusan collegantia is unilateral and Venetian collegantia is bilateral";
   "Drzavni arhiv u Dubrovniku" -> "The Ottoman documents at Dubrovnik";
@@ -5736,6 +5737,7 @@ digraph vault {
   "Ragusan maritime insurance" -> "MOC - Croatian archives";
   "Ragusan maritime insurance" -> "MOC - Risk-sharing vs risk-pricing";
   "Ragusan maritime insurance" -> "Pricing risk does not remove it";
+  "Ragusan maritime insurance" -> "Rival accounts session - model runs, Venetian deeds and Barcelona 2026-12-23";
   "Ragusan maritime insurance" -> "The Ragusan chancery and notarial series";
   "Rajasthan State Archives - Bikaner and the princely bahis" -> "Indian merchant account books - bahi khata and kadai kanakku";
   "Rajasthan State Archives - Bikaner and the princely bahis" -> "MOC - South Asian archives";
@@ -6929,12 +6931,14 @@ digraph vault {
   "The QDL corpus is conditioned on its funder's geography" -> "Persistence samples are conditioned on non-absorption";
   "The QDL corpus is conditioned on its funder's geography" -> "Refusals are observations of the filter not inferences from survivors";
   "The QDL corpus is conditioned on its funder's geography" -> "The VOC-EIC digital asymmetry is an access regime not a survival difference";
+  "The Ragusan chancery and notarial series" -> "A fixed debt larger than a man's goods ruins him where a share would not";
   "The Ragusan chancery and notarial series" -> "Archivio di Stato di Genova";
   "The Ragusan chancery and notarial series" -> "Drzavni arhiv u Dubrovniku";
   "The Ragusan chancery and notarial series" -> "Independence of apparatus is not independence of question";
   "The Ragusan chancery and notarial series" -> "MOC - Croatian archives";
   "The Ragusan chancery and notarial series" -> "National Records of Scotland";
   "The Ragusan chancery and notarial series" -> "Ragusan collegantia is unilateral and Venetian collegantia is bilateral";
+  "The Ragusan chancery and notarial series" -> "Rival accounts session - model runs, Venetian deeds and Barcelona 2026-12-23";
   "The Ragusan chancery and notarial series" -> "Stockholms stadsarkiv and the Swedish town records";
   "The Roman universitas makes the JSC case parallelism not convergence" -> "Count degrees of freedom not cells";
   "The Roman universitas makes the JSC case parallelism not convergence" -> "Divergent arbitrary particulars are the independence diagnostic";
