@@ -13,8 +13,8 @@ authors:
     given-names: Michael
     affiliation: "Hokkaido University"
     # orcid: "https://orcid.org/XXXX-XXXX-XXXX-XXXX"   # verify / add your ORCID
-repository-code: "https://github.com/michaelschiltz/myfoamrepo"
-url: "https://github.com/michaelschiltz/myfoamrepo"
+repository-code: "https://github.com/michaelschiltz/HistorEE_vault"
+url: "https://github.com/michaelschiltz/HistorEE_vault"
 doi: "10.5281/zenodo.21615889"
 identifiers:
   - type: doi

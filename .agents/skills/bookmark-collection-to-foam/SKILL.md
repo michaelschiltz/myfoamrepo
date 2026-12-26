@@ -1,14 +1,14 @@
 ---
 name: "bookmark-collection-to-foam"
-description: "Turn an online collection, finding aid, digital archive or book list (the page open in the browser, or a URL the user gives) into a reference note in the myfoamrepo Foam vault, linked to its MOCs."
+description: "Turn an online collection, finding aid, digital archive or book list (the page open in the browser, or a URL the user gives) into a reference note in the HistorEE_vault Foam vault, linked to its MOCs."
 metadata:
   version: "2026-12-05"
-  canonical: "myfoamrepo/.agents/skills/bookmark-collection-to-foam"
+  canonical: "HistorEE_vault/.agents/skills/bookmark-collection-to-foam"
 ---
 
 # Bookmark an online collection into the Foam vault
 
-The input is the page the user points to: the tab open in their browser where your environment can read it, otherwise a URL they give. It is a digital collection, archive portal, finding aid, or list of books or documents. The output is one note in the vault's `notes/` folder (the maintainer's clone is `~/GitHub/myfoamrepo`), written to the vault's own conventions and linked from the right MOC. The vault's rules override anything below if the two disagree.
+The input is the page the user points to: the tab open in their browser where your environment can read it, otherwise a URL they give. It is a digital collection, archive portal, finding aid, or list of books or documents. The output is one note in the vault's `notes/` folder (the maintainer's clone is `~/GitHub/HistorEE_vault`), written to the vault's own conventions and linked from the right MOC. The vault's rules override anything below if the two disagree.
 
 **Environment.** This procedure is written for any coding agent and names operations, not tools. If `references/env-<your environment>.md` exists in this skill's folder (`env-claude-ai.md`, `env-claude-code.md`, …), read it for the concrete tool calls. It changes how you do a step, never what the step is; where the two seem to disagree, this file wins.
 
