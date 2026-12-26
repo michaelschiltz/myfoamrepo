@@ -26,16 +26,50 @@ FM_TYPE = re.compile(r"^type:\s*(\w+)", re.M)
 FM_STATUS = re.compile(r"^status:\s*(\w+)", re.M)
 FM_DB = re.compile(r"^database:\s*(.+)$", re.M)   # optional link(s) to HistorEE_codebooks datasets
 
-COLOR = {  # ColorBrewer Dark2 (colourblind-friendly qualitative scheme), by type / status
-    "moc":        "#d95f02",   # hubs                    Dark2-2 orange
-    "source":     "#7570b3",   # literature nodes        Dark2-3 purple
-    "reference":  "#66a61e",   # meta (tags.md)          Dark2-5 green
-    "developed":  "#1b9e77",   # mature notes            Dark2-1 teal
-    "seed":       "#e6ab02",   # seeded notes            Dark2-6 gold
-    "stub":       "#666666",   # concept stubs           Dark2-8 grey
-    "database":   "#a6761d",   # codebooks datasets      Dark2-7 brown
-    "default":    "#1b9e77",   # fallback                Dark2-1 teal
+# Colour by role (revised 2026-12-27). Three hues carry the vault's content: MOC
+# hubs, argument notes and sources; they were checked (OKLab ΔE) to stay apart
+# under protan, deutan and tritan colour-vision deficiency. An argument note's
+# status is a step from light to dark in its one hue, because stub -> seed ->
+# developed is a sequence, not a set of kinds. Everything that is
+# infrastructure (reference notes, codebooks datasets) is a neutral, set well
+# lighter or darker than the hues: a grey of a hue's own lightness collapses
+# into that hue for colour-blind readers. Superseded notes, and notes with no
+# status, are drawn as rings so that they cannot pass for a status.
+# The Foam graph in VS Code uses the same roles (.vscode/settings.json).
+SURFACE = "#f7f5f1"
+COLOR = {  # by group
+    "moc":        "#d95f02",   # hubs                                   orange
+    "stub":       "#5fb595",   # argument notes, status stub            light teal
+    "seed":       "#1b9e77",   # argument notes, status seed            teal
+    "developed":  "#0b5e47",   # argument notes, status developed       dark teal
+    "source":     "#7570b3",   # literature                             purple
+    "reference":  "#cfc9be",   # archives, editions, tooling, tags.md   light neutral
+    "database":   "#2f2c28",   # codebooks datasets (cylinder)          dark neutral
 }
+RING = {  # drawn hollow: fill = surface, border = this colour
+    "superseded": "#8a857c",   # retired notes                          grey ring
+    "default":    "#2f2c28",   # no recognised status                   dark dashed ring
+}
+
+def node_color(group):
+    """vis-network colour for a group: a fill, or a ring for superseded/unknown."""
+    if group in COLOR:
+        return COLOR[group]
+    border = RING["superseded"] if group == "superseded" else RING["default"]
+    return {"background": SURFACE, "border": border,
+            "highlight": {"background": SURFACE, "border": border}}
+
+def _lum(hexcol):
+    def ch(c):
+        c = int(c, 16) / 255
+        return c / 12.92 if c <= 0.04045 else ((c + 0.055) / 1.055) ** 2.4
+    r, g, b = (ch(hexcol[i:i + 2]) for i in (1, 3, 5))
+    return 0.2126 * r + 0.7152 * g + 0.0722 * b
+
+def label_ink(fill):
+    """Dark or white label, whichever contrasts more with the fill (DOT export)."""
+    y = _lum(fill)
+    return "#222222" if (y + 0.05) / (_lum("#222222") + 0.05) >= 1.05 / (y + 0.05) else "#ffffff"
 
 def classify(text, ntype):
     if ntype == "moc":
@@ -110,8 +144,12 @@ for a, b in edges:
 
 data = {
     "nodes": [{**v, "label": k, "value": deg[k] + 1,
-               "color": COLOR.get(v["group"], COLOR["default"]),
-               "shape": "database" if v["group"] == "database" else "dot"}
+               "color": node_color(v["group"]),
+               "shape": "database" if v["group"] == "database" else "dot",
+               **({"font": {"color": "#ffffff"}} if v["group"] == "database" else {}),
+               **({"borderWidth": 2} if v["group"] not in COLOR else {}),
+               **({"shapeProperties": {"borderDashes": [4, 3]}}
+                  if v["group"] not in COLOR and v["group"] != "superseded" else {})}
               for k, v in nodes.items()],
     "edges": [{"from": a, "to": b} for a, b in sorted(set(edges))],
 }
@@ -125,7 +163,14 @@ with open(os.path.join(OUT, "graph.dot"), "w", encoding="utf-8") as f:
     f.write('  node [style=filled, fontname="Helvetica", shape=ellipse];\n')
     for k, v in nodes.items():
         shape = "cylinder" if v["group"] == "database" else "ellipse"
-        f.write(f'  "{k}" [fillcolor="{COLOR.get(v["group"], COLOR["default"])}", fontcolor=white, shape={shape}];\n')
+        if v["group"] in COLOR:
+            fill = COLOR[v["group"]]
+            f.write(f'  "{k}" [fillcolor="{fill}", fontcolor="{label_ink(fill)}", shape={shape}];\n')
+        else:  # superseded / no status: a ring on the surface colour
+            border = RING["superseded"] if v["group"] == "superseded" else RING["default"]
+            style = "" if v["group"] == "superseded" else ', style="filled,dashed"'
+            f.write(f'  "{k}" [fillcolor="{SURFACE}", color="{border}", penwidth=2, '
+                    f'fontcolor="#222222", shape={shape}{style}];\n')
     for a, b in sorted(set(edges)):
         f.write(f'  "{a}" -> "{b}";\n')
     f.write("}\n")
@@ -150,13 +195,15 @@ html = """<!doctype html><html><head><meta charset="utf-8">
 </style></head><body>
 <div id="legend"><h1>Knowledge graph</h1>
   <div><span class="dot" style="background:#d95f02"></span>MOC hub</div>
-  <div><span class="dot" style="background:#1b9e77"></span>note (developed)</div>
-  <div><span class="dot" style="background:#e6ab02"></span>note (seed)</div>
-  <div><span class="dot" style="background:#666666"></span>concept stub</div>
-  <div><span class="dot" style="background:#7570b3"></span>source</div>
-  <div><span class="dot" style="background:#66a61e"></span>reference</div>
-  <div><span class="sq" style="background:#a6761d"></span>codebooks dataset (arrow = note → data)</div>
-  <div style="margin-top:6px;font-size:11px;color:#777">ColorBrewer Dark2 · colourblind-safe</div>
+  <div><span class="dot" style="background:#0b5e47"></span>argument note, developed</div>
+  <div><span class="dot" style="background:#1b9e77"></span>argument note, seed</div>
+  <div><span class="dot" style="background:#5fb595"></span>argument note, stub</div>
+  <div><span class="dot" style="background:#f7f5f1;border:2px solid #8a857c;width:6px;height:6px"></span>superseded</div>
+  <div><span class="dot" style="background:#f7f5f1;border:2px dashed #2f2c28;width:6px;height:6px"></span>no status</div>
+  <div><span class="dot" style="background:#7570b3"></span>source (literature)</div>
+  <div><span class="dot" style="background:#cfc9be"></span>reference (archives, editions, tooling)</div>
+  <div><span class="sq" style="background:#2f2c28"></span>codebooks dataset (arrow = note → data)</div>
+  <div style="margin-top:6px;font-size:11px;color:#777;max-width:230px">Three hues for content, checked for colour-vision deficiency; neutrals for infrastructure; darker teal = further developed.</div>
 </div>
 <div id="net"></div>
 <div id="tools">
@@ -182,7 +229,8 @@ const data = __DATA__;
 const HUBS = new Set(["MOC - HistorEE", "tags"]);
 const status = document.getElementById("status");
 const baseColor = {};
-data.nodes.forEach(n => { baseColor[n.id] = n.color; });
+const baseFont = {};  // datasets carry their label inside a dark cylinder, in white
+data.nodes.forEach(n => { baseColor[n.id] = n.color; baseFont[n.id] = (n.font && n.font.color) || "#222"; });
 const nodes = new vis.DataSet(data.nodes);
 const edges = new vis.DataSet(data.edges.map((e, i) => {
   const hub = HUBS.has(e.from) || HUBS.has(e.to);
@@ -192,7 +240,7 @@ const network = new vis.Network(document.getElementById("net"), {nodes, edges}, 
   layout:{randomSeed:7, improvedLayout:false},
   nodes:{shape:"dot", font:{size:14, face:"Helvetica"},
          scaling:{min:6, max:34, label:{enabled:true, min:11, max:30, drawThreshold:9, maxVisible:30}}},
-  edges:{color:{color:"#d8d2c7", highlight:"#d95f02"}, width:0.5, smooth:false},
+  edges:{color:{color:"#d8d2c7", highlight:"#5c5c5c"}, width:0.5, smooth:false},
   physics:{barnesHut:{gravitationalConstant:-26000, centralGravity:0.15, springLength:220,
                       springConstant:0.02, avoidOverlap:0.4},
            minVelocity:0.75, stabilization:{iterations:500, updateInterval:25}},
@@ -217,10 +265,10 @@ function isolate(id) {
   const keep = new Set(network.getConnectedNodes(id)); keep.add(id);
   nodes.update(data.nodes.map(n => ({id: n.id,
     color: keep.has(n.id) ? baseColor[n.id] : "#e4e0d8",
-    font: {color: keep.has(n.id) ? "#222" : "#c8c2b8"}})));
+    font: {color: keep.has(n.id) ? baseFont[n.id] : "#c8c2b8"}})));
 }
 function clearIsolation() {
-  nodes.update(data.nodes.map(n => ({id: n.id, color: baseColor[n.id], font: {color: "#222"}})));
+  nodes.update(data.nodes.map(n => ({id: n.id, color: baseColor[n.id], font: {color: baseFont[n.id]}})));
 }
 network.on("click", p => { p.nodes.length ? isolate(p.nodes[0]) : clearIsolation(); });
 

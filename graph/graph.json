@@ -6,7 +6,7 @@
       "group": "seed",
       "label": "A blind is a property of the channel not of the dataset",
       "value": 27,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -15,7 +15,7 @@
       "group": "seed",
       "label": "A blind re-coding is only blind if the value sets are",
       "value": 19,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -24,7 +24,7 @@
       "group": "seed",
       "label": "A claim set chosen after the coding reports the analyst",
       "value": 20,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -33,7 +33,7 @@
       "group": "seed",
       "label": "A coder's claim to have read a source in full is a self-report until a page count backs it",
       "value": 19,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -42,7 +42,7 @@
       "group": "seed",
       "label": "A coder's confidence is its opinion of its own reading - it tracks agreement not correctness",
       "value": 14,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -51,7 +51,7 @@
       "group": "stub",
       "label": "A common shock defeats the pool through its mean loading and the cross-section through its dispersion",
       "value": 14,
-      "color": "#666666",
+      "color": "#5fb595",
       "shape": "dot"
     },
     {
@@ -60,7 +60,7 @@
       "group": "seed",
       "label": "A concealed premium is evidence about the notary not about the price",
       "value": 20,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -69,7 +69,7 @@
       "group": "seed",
       "label": "A constant projection matrix has no ergodicity content",
       "value": 17,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -78,7 +78,7 @@
       "group": "seed",
       "label": "A contingency clause priced at zero is evidence for a time-average criterion",
       "value": 19,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -87,7 +87,7 @@
       "group": "seed",
       "label": "A decaying surname mean cannot separate one process from a mixture of lineages",
       "value": 15,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -96,7 +96,7 @@
       "group": "seed",
       "label": "A difference between coded forms is a difference of evidence, vocabulary or form",
       "value": 23,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -105,7 +105,7 @@
       "group": "seed",
       "label": "A fair wager lowers both trajectories which maysir forbids and skin in the game permits",
       "value": 27,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -114,7 +114,7 @@
       "group": "seed",
       "label": "A fixed debt larger than a man's goods ruins him where a share would not",
       "value": 15,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -123,7 +123,7 @@
       "group": "seed",
       "label": "A forecast from the record pitted against a forecast from the code locates where model and history part",
       "value": 21,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -132,7 +132,7 @@
       "group": "seed",
       "label": "A heuristic is defended by its error distribution not by its accuracy",
       "value": 28,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -141,7 +141,7 @@
       "group": "seed",
       "label": "A lender's archive keeps the bonds that were not repaid",
       "value": 17,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -150,7 +150,7 @@
       "group": "seed",
       "label": "A long-horizon persistence coefficient bounds no relaxation time",
       "value": 22,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -159,7 +159,7 @@
       "group": "seed",
       "label": "A merchant's estate abroad is where the Geniza and Guangzhou can be compared",
       "value": 14,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -168,7 +168,7 @@
       "group": "seed",
       "label": "A migrated institution collects local names not local forms",
       "value": 39,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -177,7 +177,7 @@
       "group": "seed",
       "label": "A numbered paragraph of a Rota decision may state the losing argument",
       "value": 9,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -186,8 +186,16 @@
       "group": "superseded",
       "label": "A perfectly correlated peril leaves only the time average",
       "value": 24,
-      "color": "#1b9e77",
-      "shape": "dot"
+      "color": {
+        "background": "#f7f5f1",
+        "border": "#8a857c",
+        "highlight": {
+          "background": "#f7f5f1",
+          "border": "#8a857c"
+        }
+      },
+      "shape": "dot",
+      "borderWidth": 2
     },
     {
       "id": "A persistence parameter stable across regime change indicts the measure",
@@ -195,7 +203,7 @@
       "group": "seed",
       "label": "A persistence parameter stable across regime change indicts the measure",
       "value": 30,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -204,7 +212,7 @@
       "group": "seed",
       "label": "A pledge secures an obligation and does not enlarge it",
       "value": 11,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -213,7 +221,7 @@
       "group": "seed",
       "label": "A pooled null can hide trajectories that never return",
       "value": 19,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -222,7 +230,7 @@
       "group": "seed",
       "label": "A prediction is evidence only if its priority is committed",
       "value": 21,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -231,7 +239,7 @@
       "group": "seed",
       "label": "A refutation that shares the estimand inherits the defect",
       "value": 33,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -240,7 +248,7 @@
       "group": "seed",
       "label": "A residual-bearer characteristic failed two blind tests for want of cases not for redundancy",
       "value": 16,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -249,7 +257,7 @@
       "group": "seed",
       "label": "A route clause conditions the investor's peril in three traditions",
       "value": 21,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -258,7 +266,7 @@
       "group": "seed",
       "label": "A scheme for extending the cooperative pooling census",
       "value": 42,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -267,7 +275,7 @@
       "group": "seed",
       "label": "A scheme for extending the entity census",
       "value": 27,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -276,7 +284,7 @@
       "group": "seed",
       "label": "A second start raises a ruined traveller's chances at little cost to the investor",
       "value": 12,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -285,7 +293,7 @@
       "group": "seed",
       "label": "A shared compilation never licenses an inference to shared practice",
       "value": 12,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -294,7 +302,7 @@
       "group": "seed",
       "label": "A significant persistence coefficient is evidence against its own licensing condition",
       "value": 46,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -303,7 +311,7 @@
       "group": "seed",
       "label": "A single throw of dice cannot be evaluated by its expectation",
       "value": 16,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -312,7 +320,7 @@
       "group": "seed",
       "label": "A stationary Gaussian AR(1) has no arrow of time",
       "value": 18,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -321,7 +329,7 @@
       "group": "reference",
       "label": "ASI epigraphy and the published corpora",
       "value": 10,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -330,7 +338,7 @@
       "group": "seed",
       "label": "Absorbing barrier",
       "value": 65,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -339,7 +347,7 @@
       "group": "seed",
       "label": "Absorption is a path-dependence mechanism distinct from reinforcement",
       "value": 34,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -348,7 +356,7 @@
       "group": "seed",
       "label": "Absorption without ergodicity economics is just ruin theory",
       "value": 44,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -357,7 +365,7 @@
       "group": "reference",
       "label": "Academia Sinica IHP - the Grand Secretariat archives in Taipei",
       "value": 9,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -366,7 +374,7 @@
       "group": "reference",
       "label": "Acta Turcarum - the Ottoman series at Dubrovnik",
       "value": 20,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -384,7 +392,7 @@
       "group": "seed",
       "label": "After 1400 Muslim China documents communal property not partnership",
       "value": 15,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -393,7 +401,7 @@
       "group": "seed",
       "label": "Agent-borne capital loss clusters in local contracts",
       "value": 15,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -402,7 +410,7 @@
       "group": "reference",
       "label": "Agentic research set-ups - the public landscape against the HistorEE protocol",
       "value": 17,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -420,7 +428,7 @@
       "group": "seed",
       "label": "Al-Sarakhsi's like one person is a unity of the partners not a legal person",
       "value": 17,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -429,7 +437,7 @@
       "group": "seed",
       "label": "Among isoelastic transforms only the logarithm has no boundary",
       "value": 19,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -438,7 +446,7 @@
       "group": "seed",
       "label": "Amsterdam notaries drafted ship-pledged and goods-pledged bodemerij as one instrument",
       "value": 8,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -447,7 +455,7 @@
       "group": "seed",
       "label": "An absorbing barrier breaks ergodicity by construction",
       "value": 74,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -465,7 +473,7 @@
       "group": "seed",
       "label": "Answering EU's failures with more psychology instantiates the complaint",
       "value": 28,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -474,7 +482,7 @@
       "group": "seed",
       "label": "Antifragility is defined by an ensemble Jensen gap",
       "value": 24,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -483,7 +491,7 @@
       "group": "seed",
       "label": "Antipater sorts communities by the Stoic theory of mixture",
       "value": 18,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -492,7 +500,7 @@
       "group": "reference",
       "label": "Antiquarian booksellers - the top tier and where economic history sits",
       "value": 9,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -501,7 +509,7 @@
       "group": "reference",
       "label": "Antwerp schepenregisters and the regesten",
       "value": 13,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -510,7 +518,7 @@
       "group": "reference",
       "label": "Archief Ieper - one charter and five accounts",
       "value": 13,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -519,7 +527,7 @@
       "group": "reference",
       "label": "Archief van de Stad Brussel",
       "value": 9,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -528,7 +536,7 @@
       "group": "reference",
       "label": "Archiv der Hansestadt Lubeck",
       "value": 21,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -537,7 +545,7 @@
       "group": "reference",
       "label": "Archives de Paris and the fire of 1871",
       "value": 17,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -546,7 +554,7 @@
       "group": "reference",
       "label": "Archives departementales de l'Herault - Montpellier",
       "value": 11,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -555,7 +563,7 @@
       "group": "reference",
       "label": "Archives departementales de la Gironde - Bordeaux",
       "value": 15,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -564,7 +572,7 @@
       "group": "reference",
       "label": "Archives departementales de la Haute-Garonne",
       "value": 11,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -573,7 +581,7 @@
       "group": "reference",
       "label": "Archives departementales de la Loire-Atlantique - Nantes",
       "value": 18,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -582,7 +590,7 @@
       "group": "reference",
       "label": "Archives departementales de la Seine-Maritime - Rouen",
       "value": 9,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -591,7 +599,7 @@
       "group": "reference",
       "label": "Archives departementales des Bouches-du-Rhone - Marseille",
       "value": 13,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -600,7 +608,7 @@
       "group": "reference",
       "label": "Archives departementales du Nord - the Chambre des comptes de Lille",
       "value": 13,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -609,7 +617,7 @@
       "group": "reference",
       "label": "Archives diplomatiques - La Courneuve and Nantes",
       "value": 11,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -618,7 +626,7 @@
       "group": "reference",
       "label": "Archives municipales de Bayonne - the Basque coast",
       "value": 8,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -627,7 +635,7 @@
       "group": "reference",
       "label": "Archives nationales - Paris and Pierrefitte",
       "value": 21,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -636,7 +644,7 @@
       "group": "reference",
       "label": "Archives nationales d'outre-mer - Aix-en-Provence",
       "value": 11,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -645,7 +653,7 @@
       "group": "reference",
       "label": "Archives nationales du monde du travail - Roubaix",
       "value": 18,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -654,7 +662,7 @@
       "group": "reference",
       "label": "Archivio Apostolico Vaticano",
       "value": 15,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -663,7 +671,7 @@
       "group": "reference",
       "label": "Archivio Storico Assicurazioni Generali - Trieste",
       "value": 12,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -672,7 +680,7 @@
       "group": "reference",
       "label": "Archivio Storico del Banco di Napoli",
       "value": 16,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -681,7 +689,7 @@
       "group": "reference",
       "label": "Archivio Storico del Monte dei Paschi di Siena",
       "value": 16,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -690,7 +698,7 @@
       "group": "reference",
       "label": "Archivio di Stato di Firenze",
       "value": 18,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -699,7 +707,7 @@
       "group": "reference",
       "label": "Archivio di Stato di Genova",
       "value": 23,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -708,7 +716,7 @@
       "group": "reference",
       "label": "Archivio di Stato di Lucca",
       "value": 12,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -717,7 +725,7 @@
       "group": "reference",
       "label": "Archivio di Stato di Milano - the Banco di Sant'Ambrogio",
       "value": 10,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -726,7 +734,7 @@
       "group": "reference",
       "label": "Archivio di Stato di Napoli",
       "value": 15,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -735,7 +743,7 @@
       "group": "reference",
       "label": "Archivio di Stato di Palermo",
       "value": 10,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -744,7 +752,7 @@
       "group": "reference",
       "label": "Archivio di Stato di Pisa",
       "value": 13,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -753,7 +761,7 @@
       "group": "reference",
       "label": "Archivio di Stato di Prato - the Datini archive",
       "value": 14,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -762,7 +770,7 @@
       "group": "reference",
       "label": "Archivio di Stato di Roma - the luoghi di monte",
       "value": 15,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -771,7 +779,7 @@
       "group": "reference",
       "label": "Archivio di Stato di Venezia",
       "value": 20,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -780,7 +788,7 @@
       "group": "reference",
       "label": "Archivo Foral de Bizkaia - the Consulado de Bilbao",
       "value": 17,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -789,7 +797,7 @@
       "group": "reference",
       "label": "Archivo General de Indias - Sevilla",
       "value": 23,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -798,7 +806,7 @@
       "group": "reference",
       "label": "Archivo General de Simancas",
       "value": 15,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -807,7 +815,7 @@
       "group": "reference",
       "label": "Archivo Historico Nacional - Madrid",
       "value": 12,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -816,7 +824,7 @@
       "group": "reference",
       "label": "Archivo Historico Provincial de Cadiz - notarial protocols and the Consulado",
       "value": 10,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -825,7 +833,7 @@
       "group": "reference",
       "label": "Archivo Historico Provincial de Sevilla - notarial protocols",
       "value": 24,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -834,7 +842,7 @@
       "group": "reference",
       "label": "Archivo de la Corona de Aragon - Barcelona",
       "value": 15,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -843,7 +851,7 @@
       "group": "seed",
       "label": "Arrow-Debreu dissolves time rather than neglecting it",
       "value": 23,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -852,7 +860,7 @@
       "group": "seed",
       "label": "Arthur's lock-in and capital lock-in are different objects",
       "value": 25,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -861,7 +869,7 @@
       "group": "reference",
       "label": "Arxiu Historic de Protocols de Barcelona",
       "value": 27,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -870,7 +878,7 @@
       "group": "reference",
       "label": "Arxiu del Regne de Mallorca",
       "value": 12,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -879,7 +887,7 @@
       "group": "reference",
       "label": "Arxiu del Regne de Valencia",
       "value": 9,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -888,7 +896,7 @@
       "group": "reference",
       "label": "Asiatisk Kompagni and the Danish trading companies",
       "value": 14,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -897,7 +905,7 @@
       "group": "seed",
       "label": "Attractor selection bounds what a persistence design can resolve",
       "value": 47,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -906,7 +914,7 @@
       "group": "reference",
       "label": "Averijgrossen - the general average adjudications",
       "value": 25,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -915,7 +923,7 @@
       "group": "reference",
       "label": "BT 41 BT 31 and the company files",
       "value": 13,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -924,7 +932,7 @@
       "group": "reference",
       "label": "Ba County archive - Sichuan Provincial Archives",
       "value": 11,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -933,7 +941,7 @@
       "group": "seed",
       "label": "Bad luck is what the ensemble average calls the modal trajectory",
       "value": 21,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -942,7 +950,7 @@
       "group": "reference",
       "label": "Bank of Japan Currency Museum - the Senpeikan documents",
       "value": 9,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -951,7 +959,7 @@
       "group": "seed",
       "label": "Barcelona law kept the commendatary's creditors off the comanda goods",
       "value": 11,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -960,7 +968,7 @@
       "group": "reference",
       "label": "Batavia civil rolls sample 2026-12-12",
       "value": 25,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -969,7 +977,7 @@
       "group": "reference",
       "label": "Bayerisches Hauptstaatsarchiv - Munchen",
       "value": 12,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -978,7 +986,7 @@
       "group": "reference",
       "label": "Begijnhof archives - where the beguinages records are",
       "value": 24,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -987,7 +995,7 @@
       "group": "reference",
       "label": "Belgian archives online - the access layers",
       "value": 27,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -996,7 +1004,7 @@
       "group": "reference",
       "label": "BelgicaPress and KBR - the thin full-text layer",
       "value": 13,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -1005,7 +1013,7 @@
       "group": "reference",
       "label": "Bergen and the Hanseatic Kontor",
       "value": 20,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -1014,7 +1022,7 @@
       "group": "reference",
       "label": "Berlin - the Turfan collection",
       "value": 14,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -1023,7 +1031,7 @@
       "group": "seed",
       "label": "Bernoulli split Sempronius's cargo by the logarithm and Roy by the probability of disaster",
       "value": 20,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -1032,7 +1040,7 @@
       "group": "seed",
       "label": "Bilateral names two different loss rules in Genoa and Catalonia",
       "value": 21,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -1041,7 +1049,7 @@
       "group": "reference",
       "label": "Blind re-coding workflow - operator, coder, application",
       "value": 35,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -1050,7 +1058,7 @@
       "group": "reference",
       "label": "Bodleian Library - the Oxford Genizah fragments",
       "value": 7,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -1059,7 +1067,7 @@
       "group": "reference",
       "label": "Bodmerei - where the German bottomry records are",
       "value": 19,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -1068,7 +1076,7 @@
       "group": "reference",
       "label": "Books are imaged and documents are not - the Japanese digital split",
       "value": 25,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -1077,7 +1085,7 @@
       "group": "seed",
       "label": "Borrow the diagnostics not the tree",
       "value": 39,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -1086,7 +1094,7 @@
       "group": "seed",
       "label": "Bottomry and respondentia are one institution named twice in English",
       "value": 16,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -1095,7 +1103,7 @@
       "group": "seed",
       "label": "Bottomry separates from the sea loan on recourse not on collateral",
       "value": 15,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -1104,7 +1112,7 @@
       "group": "reference",
       "label": "Bristol Archives",
       "value": 11,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -1113,7 +1121,7 @@
       "group": "reference",
       "label": "British Library - the India Office Records",
       "value": 20,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -1122,7 +1130,7 @@
       "group": "reference",
       "label": "British Library - the Stein collection",
       "value": 15,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -1131,7 +1139,7 @@
       "group": "reference",
       "label": "British archives online - the access layers",
       "value": 19,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -1140,7 +1148,7 @@
       "group": "seed",
       "label": "Brown tests equality where a risk reading predicts dispersion",
       "value": 21,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -1149,7 +1157,7 @@
       "group": "reference",
       "label": "C 66 - the Patent Rolls and the charters",
       "value": 12,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -1158,7 +1166,7 @@
       "group": "reference",
       "label": "CODH datasets - the open machine-learning layer",
       "value": 8,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -1167,7 +1175,7 @@
       "group": "reference",
       "label": "Cairo - what the Geniza trip does and does not need",
       "value": 11,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -1176,7 +1184,7 @@
       "group": "reference",
       "label": "Cairo Geniza - the deposit and its survival rule",
       "value": 26,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -1185,7 +1193,7 @@
       "group": "reference",
       "label": "Cambridge University Library - the Taylor-Schechter Genizah Collection",
       "value": 12,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -1194,7 +1202,7 @@
       "group": "seed",
       "label": "Capping interest at the principal is a ruin-barrier device",
       "value": 18,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -1203,7 +1211,7 @@
       "group": "seed",
       "label": "Carrying one's own goods pays over a working life and loses over a century",
       "value": 13,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -1212,7 +1220,7 @@
       "group": "reference",
       "label": "Casa di San Giorgio - the Genoese public debt archive",
       "value": 22,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -1221,7 +1229,7 @@
       "group": "reference",
       "label": "Castilian compania coding and application 2026-12-01",
       "value": 26,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -1230,7 +1238,7 @@
       "group": "seed",
       "label": "Castilian doctrine bars transfer of a share and succession by heirs",
       "value": 13,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -1239,7 +1247,7 @@
       "group": "seed",
       "label": "Castilian doctrine leaves the lost capital with its owner unless a pact shifts it",
       "value": 17,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -1248,7 +1256,7 @@
       "group": "seed",
       "label": "Castilian merchant practice held investors' capital for at least a year",
       "value": 12,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -1257,7 +1265,7 @@
       "group": "seed",
       "label": "Causal inference removes time as an interval where equilibrium removed it as iteration",
       "value": 20,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -1266,7 +1274,7 @@
       "group": "reference",
       "label": "Centrum for Naringslivshistoria - Stockholm",
       "value": 17,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -1275,7 +1283,7 @@
       "group": "reference",
       "label": "Chambre de commerce de Marseille - the 1599 archive",
       "value": 16,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -1284,7 +1292,7 @@
       "group": "reference",
       "label": "Chancery and the equity pleadings",
       "value": 13,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -1293,7 +1301,7 @@
       "group": "reference",
       "label": "Chettiar banking - the enquiry is public and the account books are not",
       "value": 13,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -1302,7 +1310,7 @@
       "group": "reference",
       "label": "Chinese archives - the Qing record divided by a sale and a strait",
       "value": 20,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -1311,7 +1319,7 @@
       "group": "reference",
       "label": "Chinese contracts - the private document boom and the market that feeds it",
       "value": 22,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -1320,7 +1328,7 @@
       "group": "reference",
       "label": "Chinese genealogies - Shanghai Library and FamilySearch",
       "value": 11,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -1329,7 +1337,7 @@
       "group": "reference",
       "label": "Chit funds and kuri - a living rotating association with no historical archive",
       "value": 10,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -1338,7 +1346,7 @@
       "group": "seed",
       "label": "Clark's institution-invariant law leaves heredity as the only carrier",
       "value": 19,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -1347,7 +1355,7 @@
       "group": "reference",
       "label": "Classifying cooperatives by function sorts activities not institutions",
       "value": 15,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -1356,7 +1364,7 @@
       "group": "reference",
       "label": "Coding categories and their legitimation literature",
       "value": 22,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -1365,7 +1373,7 @@
       "group": "seed",
       "label": "Comanda capital was mixed with the agent's own unless the contract said otherwise",
       "value": 15,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -1374,7 +1382,7 @@
       "group": "reference",
       "label": "Comanda coding collated with the editors' study 2026-11-01",
       "value": 12,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -1383,7 +1391,7 @@
       "group": "seed",
       "label": "Comanda names several contracts in the Catalan sources",
       "value": 18,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -1392,7 +1400,7 @@
       "group": "reference",
       "label": "Comanda primary pass coding and adjudication 2026-10-27",
       "value": 31,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -1401,7 +1409,7 @@
       "group": "reference",
       "label": "Comanda record eyeball check against the print 2026-11-20",
       "value": 13,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -1410,7 +1418,7 @@
       "group": "reference",
       "label": "Comanda records corrected from the Madurell translation 2026-11-03",
       "value": 14,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -1419,7 +1427,7 @@
       "group": "seed",
       "label": "Common shocks leave the cross-section a single realisation",
       "value": 16,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -1428,7 +1436,7 @@
       "group": "seed",
       "label": "Components cut across facets and only components carry a comparison",
       "value": 26,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -1437,7 +1445,7 @@
       "group": "seed",
       "label": "Conditioning on survival is an ensemble operation",
       "value": 31,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -1455,7 +1463,7 @@
       "group": "reference",
       "label": "Consulado de Burgos - the universidad de mercaderes",
       "value": 20,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -1464,7 +1472,7 @@
       "group": "seed",
       "label": "Cooperation is an averaging puzzle and sovereign repayment is a barrier puzzle",
       "value": 43,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -1473,7 +1481,7 @@
       "group": "seed",
       "label": "Count degrees of freedom not cells",
       "value": 74,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -1482,7 +1490,7 @@
       "group": "reference",
       "label": "Croatian archives online - ARHiNET and the access layer",
       "value": 12,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -1491,7 +1499,7 @@
       "group": "reference",
       "label": "DHARMA - an ERC Synergy project that produced a TEI corpus of inscriptions",
       "value": 14,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -1500,7 +1508,7 @@
       "group": "reference",
       "label": "Danxin archives - National Taiwan University",
       "value": 9,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -1509,7 +1517,7 @@
       "group": "seed",
       "label": "Darwin's bee series is a space-for-time substitution that licenses possibility not pathway",
       "value": 27,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -1527,7 +1535,7 @@
       "group": "seed",
       "label": "Decoupling substitutes proxy legibility for outcome legibility",
       "value": 21,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -1536,7 +1544,7 @@
       "group": "seed",
       "label": "Deep-roots variables are symplesiomorphies",
       "value": 65,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -1545,7 +1553,7 @@
       "group": "seed",
       "label": "Defending expected utility by axiomatics forfeits its normative claim",
       "value": 28,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -1554,7 +1562,7 @@
       "group": "reference",
       "label": "Delpher - the full-text layer",
       "value": 22,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -1563,7 +1571,7 @@
       "group": "reference",
       "label": "Desktop and portable capture - CZUR and ScanTent",
       "value": 15,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -1572,7 +1580,7 @@
       "group": "reference",
       "label": "Desolate Boedelkamer - Amsterdam",
       "value": 29,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -1581,7 +1589,7 @@
       "group": "reference",
       "label": "Deutsches Zeitungsportal - the German full-text layer",
       "value": 12,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -1590,7 +1598,7 @@
       "group": "seed",
       "label": "Deviation rather than shipwreck is what bodemerij litigation is about",
       "value": 5,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -1599,7 +1607,7 @@
       "group": "reference",
       "label": "Digitalarkivet and the Norwegian archives",
       "value": 9,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -1608,7 +1616,7 @@
       "group": "seed",
       "label": "Discipline the Whig epithet by pinning it to teleology and survivorship",
       "value": 11,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -1617,7 +1625,7 @@
       "group": "seed",
       "label": "Distinguish strong from weak ergodicity breaking",
       "value": 32,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -1626,7 +1634,7 @@
       "group": "seed",
       "label": "Divergent arbitrary particulars are the independence diagnostic",
       "value": 72,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -1635,7 +1643,7 @@
       "group": "seed",
       "label": "Diversification runs across bottoms not across partners",
       "value": 29,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -1644,7 +1652,7 @@
       "group": "seed",
       "label": "Do not claim history-dependence as the novelty",
       "value": 39,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -1662,7 +1670,7 @@
       "group": "reference",
       "label": "Doctrine as survival technology literature",
       "value": 29,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -1671,7 +1679,7 @@
       "group": "seed",
       "label": "Doctrine has been read as subsistence protection but never through the time average",
       "value": 46,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -1680,7 +1688,7 @@
       "group": "seed",
       "label": "Doctrine, deed and conduct are three layers and the time-average test needs all three",
       "value": 33,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -1698,7 +1706,7 @@
       "group": "reference",
       "label": "Drzavni arhiv u Dubrovniku",
       "value": 30,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -1707,7 +1715,7 @@
       "group": "reference",
       "label": "Drzavni arhiv u Splitu and the Dalmatian notariates",
       "value": 12,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -1716,7 +1724,7 @@
       "group": "reference",
       "label": "Drzavni arhiv u Zadru",
       "value": 13,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -1725,7 +1733,7 @@
       "group": "reference",
       "label": "Dunhuang she associations - bylaws for a funeral fund",
       "value": 16,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -1734,7 +1742,7 @@
       "group": "reference",
       "label": "Dutch archives online - the access layers",
       "value": 27,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -1743,7 +1751,7 @@
       "group": "reference",
       "label": "Duvel-i Ecnebiye - the Istanbul side of the Ragusan relationship",
       "value": 12,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -1752,7 +1760,7 @@
       "group": "seed",
       "label": "EE cannot rank across dynamics and the comparative project must not need it to",
       "value": 36,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -1761,7 +1769,7 @@
       "group": "reference",
       "label": "EIC digital corpus - what is online and on what terms",
       "value": 22,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -1770,7 +1778,7 @@
       "group": "reference",
       "label": "Echigo - the NIJL fonds behind the census's Echigo rows",
       "value": 11,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -1779,7 +1787,7 @@
       "group": "seed",
       "label": "Economics had its ensemble moment in 1738 and psychologized it",
       "value": 30,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -1797,7 +1805,7 @@
       "group": "seed",
       "label": "Endogenised absorption has a sign",
       "value": 20,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -1806,7 +1814,7 @@
       "group": "seed",
       "label": "Endogenous games rewrite the rules but never the player",
       "value": 16,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -1815,7 +1823,7 @@
       "group": "seed",
       "label": "Ensemble benchmarking of agents is biased against the honest",
       "value": 19,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -1824,7 +1832,7 @@
       "group": "seed",
       "label": "Entitlement by liability versus entitlement by membership",
       "value": 19,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -1833,7 +1841,7 @@
       "group": "seed",
       "label": "Entity shielding and owner shielding protect different trajectories",
       "value": 70,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -1842,7 +1850,7 @@
       "group": "stub",
       "label": "Entity-shielding",
       "value": 56,
-      "color": "#666666",
+      "color": "#5fb595",
       "shape": "dot"
     },
     {
@@ -1851,7 +1859,7 @@
       "group": "seed",
       "label": "Ergodicity breaking and order-dependence are independent axes",
       "value": 32,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -1860,7 +1868,7 @@
       "group": "seed",
       "label": "Ergodicity is indecomposability not randomness",
       "value": 40,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -1869,7 +1877,7 @@
       "group": "reference",
       "label": "Estado da India sweep and sea-loan sources 2026-12-06",
       "value": 24,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -1878,7 +1886,7 @@
       "group": "seed",
       "label": "Every utility function is growth-optimal under some dynamic",
       "value": 24,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -1887,7 +1895,7 @@
       "group": "seed",
       "label": "Extending a pool along kin proximity buys N without buying decorrelation",
       "value": 28,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -1896,7 +1904,7 @@
       "group": "reference",
       "label": "FS - the Registry of Friendly Societies",
       "value": 12,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -1905,7 +1913,7 @@
       "group": "seed",
       "label": "Fat tails do not require fat-tailed inputs",
       "value": 29,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -1923,7 +1931,7 @@
       "group": "reference",
       "label": "FelixArchief - Antwerp city archive",
       "value": 23,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -1932,7 +1940,7 @@
       "group": "reference",
       "label": "First Historical Archives of China - Beijing",
       "value": 13,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -1941,7 +1949,7 @@
       "group": "seed",
       "label": "Fitness decoupling may be a short-horizon artefact",
       "value": 26,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -1950,7 +1958,7 @@
       "group": "seed",
       "label": "Flows make the dynamic affine and affine maps do not commute",
       "value": 23,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -1968,7 +1976,7 @@
       "group": "seed",
       "label": "Ford and Kay concede the condition under which their objection lapses",
       "value": 31,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -1977,7 +1985,7 @@
       "group": "seed",
       "label": "Formalism refuses evidence of results and of reasons because neither discriminates",
       "value": 35,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -1986,7 +1994,7 @@
       "group": "seed",
       "label": "Forms are not independent observations when a village runs a portfolio",
       "value": 22,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -1995,7 +2003,7 @@
       "group": "reference",
       "label": "FranceArchives and the French access layers",
       "value": 16,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -2004,7 +2012,7 @@
       "group": "reference",
       "label": "Friedberg Genizah Project and Ktiv - the image union layer",
       "value": 19,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -2013,7 +2021,7 @@
       "group": "reference",
       "label": "Fuggerarchiv - Dillingen",
       "value": 25,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -2031,7 +2039,7 @@
       "group": "seed",
       "label": "GLOBALISE moves the HTR question from transcription to reading",
       "value": 15,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -2040,7 +2048,7 @@
       "group": "seed",
       "label": "GLOBALISE removes the HTR question for the VOC and leaves it standing for the EIC",
       "value": 29,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -2049,7 +2057,7 @@
       "group": "reference",
       "label": "GLOBALISE sweep and VOC bodemerij readings 2026-12-12",
       "value": 26,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -2058,7 +2066,7 @@
       "group": "reference",
       "label": "Gallica and RetroNews - the French full-text layer",
       "value": 15,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -2067,7 +2075,7 @@
       "group": "seed",
       "label": "Galton's problem applies to the apparatus not only to the institutions",
       "value": 21,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -2076,7 +2084,7 @@
       "group": "seed",
       "label": "Galton's problem",
       "value": 55,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -2085,7 +2093,7 @@
       "group": "seed",
       "label": "Galton-Watson is the extinction branch Peters named and did not develop",
       "value": 48,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -2103,7 +2111,7 @@
       "group": "reference",
       "label": "Geheimes Staatsarchiv Preussischer Kulturbesitz - Berlin",
       "value": 14,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -2112,7 +2120,7 @@
       "group": "reference",
       "label": "Gemeentearchief Zaanstad - the partenrederij country",
       "value": 15,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -2121,7 +2129,7 @@
       "group": "reference",
       "label": "Genchi hozon - keeping documents where they are",
       "value": 11,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -2130,7 +2138,7 @@
       "group": "seed",
       "label": "General average shares decisions where warichi shares hazards",
       "value": 19,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -2139,7 +2147,7 @@
       "group": "reference",
       "label": "Geniza partnership documents - where the census's isqa and qirad evidence sits",
       "value": 25,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -2148,7 +2156,7 @@
       "group": "seed",
       "label": "Genoese notaries drafted the commenda as equity and Catalan notaries as credit",
       "value": 20,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -2157,7 +2165,7 @@
       "group": "reference",
       "label": "German archives online - the federal access layers",
       "value": 14,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -2166,7 +2174,7 @@
       "group": "seed",
       "label": "Gharar excludes designed-in unverifiability",
       "value": 29,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -2184,7 +2192,7 @@
       "group": "seed",
       "label": "Goods aboard and a share of loss are survivable apart and lethal together",
       "value": 13,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -2193,7 +2201,7 @@
       "group": "reference",
       "label": "Google Deep Review - checks the derivation not the archive",
       "value": 6,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -2211,7 +2219,7 @@
       "group": "seed",
       "label": "Guard against reverse-teleology",
       "value": 42,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -2220,7 +2228,7 @@
       "group": "reference",
       "label": "Guild stele inscriptions - the huiguan's surviving record",
       "value": 18,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -2229,7 +2237,7 @@
       "group": "reference",
       "label": "Guildhall Library and the City livery companies",
       "value": 18,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -2238,7 +2246,7 @@
       "group": "reference",
       "label": "Gurema - the insolvent estate distributed among creditors",
       "value": 19,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -2247,7 +2255,7 @@
       "group": "reference",
       "label": "HCA - the High Court of Admiralty",
       "value": 16,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -2265,7 +2273,7 @@
       "group": "seed",
       "label": "Hanafi and Maliki law part on who may force the liquidation of a mudaraba",
       "value": 18,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -2283,7 +2291,7 @@
       "group": "reference",
       "label": "Handoff - the non-European archive survey",
       "value": 53,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -2292,7 +2300,7 @@
       "group": "reference",
       "label": "Hanse documents on the Memory of the World register",
       "value": 17,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -2301,7 +2309,7 @@
       "group": "seed",
       "label": "Harmless irrationality and costly ritual are licensed on opposite grounds",
       "value": 19,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -2319,7 +2327,7 @@
       "group": "reference",
       "label": "Het Scheepvaartmuseum - Amsterdam",
       "value": 9,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -2328,7 +2336,7 @@
       "group": "reference",
       "label": "Het Utrechts Archief",
       "value": 10,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -2337,7 +2345,7 @@
       "group": "seed",
       "label": "Hevia and Morquecho cite the plaintiffs' side of Genoese decisio 14",
       "value": 17,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -2355,7 +2363,7 @@
       "group": "seed",
       "label": "Hierocles values brothers for cooperating at a distance",
       "value": 16,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -2373,7 +2381,7 @@
       "group": "reference",
       "label": "Historiographical Institute - the Shiryo Hensanjo and the Dai Nihon series",
       "value": 10,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -2382,7 +2390,7 @@
       "group": "reference",
       "label": "Historisches Archiv der Stadt Koln and the 2009 collapse",
       "value": 17,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -2391,7 +2399,7 @@
       "group": "reference",
       "label": "Hof van Holland - the civil litigation record",
       "value": 22,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -2400,7 +2408,7 @@
       "group": "seed",
       "label": "Hold the rater fixed and vary the evidence",
       "value": 27,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -2409,7 +2417,7 @@
       "group": "seed",
       "label": "Homoplasy is the finding not the noise",
       "value": 79,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -2418,7 +2426,7 @@
       "group": "reference",
       "label": "Hrvatski drzavni arhiv - Zagreb",
       "value": 8,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -2436,7 +2444,7 @@
       "group": "reference",
       "label": "Huizhou documents - the largest private contract corpus",
       "value": 16,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -2445,7 +2453,7 @@
       "group": "reference",
       "label": "IDP - the digital reunification of a dispersed archive",
       "value": 19,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -2454,7 +2462,7 @@
       "group": "reference",
       "label": "IISG and NEHA - Amsterdam",
       "value": 22,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -2463,7 +2471,7 @@
       "group": "reference",
       "label": "ISAM Library Archive - the court register image collection",
       "value": 21,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -2472,7 +2480,7 @@
       "group": "seed",
       "label": "Identity-wrapper and perpetual-monopoly are distinct shielding facets",
       "value": 30,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -2481,7 +2489,7 @@
       "group": "seed",
       "label": "In solidum carries three senses that code differently",
       "value": 24,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -2490,7 +2498,7 @@
       "group": "seed",
       "label": "Independence of apparatus is not independence of question",
       "value": 37,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -2499,7 +2507,7 @@
       "group": "reference",
       "label": "Indian inscriptions - the endowment recorded in stone",
       "value": 15,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -2508,7 +2516,7 @@
       "group": "reference",
       "label": "Indian merchant account books - bahi khata and kadai kanakku",
       "value": 17,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -2517,7 +2525,7 @@
       "group": "seed",
       "label": "Individuation moves the absorbing barrier from the member to the unit",
       "value": 35,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -2526,7 +2534,7 @@
       "group": "reference",
       "label": "Insolvente Boedelskamer - Antwerp",
       "value": 29,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -2535,7 +2543,7 @@
       "group": "reference",
       "label": "Institut fur Stadtgeschichte Frankfurt",
       "value": 10,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -2544,7 +2552,7 @@
       "group": "reference",
       "label": "Institute of Oriental Manuscripts - St Petersburg",
       "value": 13,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -2553,7 +2561,7 @@
       "group": "seed",
       "label": "Institutions substitute state-verification for outcome-inference as ruin exposure rises",
       "value": 36,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -2562,7 +2570,7 @@
       "group": "seed",
       "label": "Insurance is a split-off from the sea loan not a coordinate mechanism",
       "value": 19,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -2571,7 +2579,7 @@
       "group": "reference",
       "label": "Invisible East - an open corpus for the eastern Islamicate documents",
       "value": 20,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -2580,7 +2588,7 @@
       "group": "seed",
       "label": "Islamic doctrine refuses risk-commodification at step one",
       "value": 38,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -2589,7 +2597,7 @@
       "group": "seed",
       "label": "Isqa qirad and commenda are a liability-variable triad",
       "value": 38,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -2598,7 +2606,7 @@
       "group": "reference",
       "label": "Isqa reading list to acquire",
       "value": 20,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -2607,7 +2615,7 @@
       "group": "reference",
       "label": "Istanbul Kadi Sicilleri - the published transliterations",
       "value": 16,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -2616,7 +2624,7 @@
       "group": "reference",
       "label": "Istanbul Muftulugu Seriyye Sicilleri Arsivi",
       "value": 24,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -2625,7 +2633,7 @@
       "group": "reference",
       "label": "Itinera Nova - the Leuven aldermen's registers",
       "value": 17,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -2634,7 +2642,7 @@
       "group": "reference",
       "label": "JTS Library - the Elkan Nathan Adler Geniza collection",
       "value": 9,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -2643,7 +2651,7 @@
       "group": "reference",
       "label": "Japan Search - the national metadata aggregator",
       "value": 16,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -2652,7 +2660,7 @@
       "group": "reference",
       "label": "Japanese archives - custody follows the house",
       "value": 36,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -2661,7 +2669,7 @@
       "group": "stub",
       "label": "Jensen gap",
       "value": 38,
-      "color": "#666666",
+      "color": "#5fb595",
       "shape": "dot"
     },
     {
@@ -2670,7 +2678,7 @@
       "group": "seed",
       "label": "Jensen supplies the gap but only the dynamic privileges the logarithm",
       "value": 52,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -2679,7 +2687,7 @@
       "group": "reference",
       "label": "Jichitaishi - the municipal histories as Japan's print layer 3",
       "value": 16,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -2688,7 +2696,7 @@
       "group": "reference",
       "label": "John Rylands Library - the Rylands Genizah Collection",
       "value": 5,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -2697,7 +2705,7 @@
       "group": "reference",
       "label": "Juridictions consulaires - the merchant courts",
       "value": 12,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -2706,7 +2714,7 @@
       "group": "reference",
       "label": "KADOC - religious archives at Leuven",
       "value": 16,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -2715,7 +2723,7 @@
       "group": "reference",
       "label": "Kadijski spisi - the kadi documents at Dubrovnik",
       "value": 17,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -2724,7 +2732,7 @@
       "group": "reference",
       "label": "Kaijogin coding and application 2026-12-08",
       "value": 15,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -2733,7 +2741,7 @@
       "group": "seed",
       "label": "Kaijogin is one Nagasaki custom written in three formularies",
       "value": 21,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -2742,7 +2750,7 @@
       "group": "reference",
       "label": "Kamer van Assurantie en Averij - Amsterdam",
       "value": 15,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -2751,7 +2759,7 @@
       "group": "reference",
       "label": "Kansallisarkisto - Finland",
       "value": 8,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -2760,7 +2768,7 @@
       "group": "reference",
       "label": "Kashgar Contractual Documents Collection - Xinjiang deeds with a merchant household's archive",
       "value": 15,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -2778,7 +2786,7 @@
       "group": "seed",
       "label": "Kuran's brake is a refusal of immortal entities",
       "value": 23,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -2787,7 +2795,7 @@
       "group": "reference",
       "label": "Kuyud-i Kadime Arsivi - Ankara",
       "value": 8,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -2796,7 +2804,7 @@
       "group": "reference",
       "label": "Kuzushiji OCR - the NDL and CODH stack",
       "value": 26,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -2805,7 +2813,7 @@
       "group": "seed",
       "label": "Kye is not a ROSCA and the equation is an artefact of comparison with mujin",
       "value": 28,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -2814,7 +2822,7 @@
       "group": "reference",
       "label": "Kyoto Institute Library and Archives - the Toji Hyakugo Monjo",
       "value": 5,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -2823,7 +2831,7 @@
       "group": "reference",
       "label": "Kyu-bakufu hikitsugisho - the Edo town magistrate records",
       "value": 19,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -2832,7 +2840,7 @@
       "group": "seed",
       "label": "Labour exchange is the pooling type the census cannot see",
       "value": 19,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -2841,7 +2849,7 @@
       "group": "reference",
       "label": "Landesarchiv Baden-Wurttemberg",
       "value": 8,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -2850,7 +2858,7 @@
       "group": "reference",
       "label": "Landesarchiv NRW and the Rhineland",
       "value": 11,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -2859,7 +2867,7 @@
       "group": "seed",
       "label": "Latin law lets the agent mix commended capital and Hanafi law does not",
       "value": 14,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -2877,7 +2885,7 @@
       "group": "seed",
       "label": "Legal scaffolding gives a pool collective properties it does not yet own",
       "value": 19,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -2886,7 +2894,7 @@
       "group": "seed",
       "label": "Legal violence is the weapon of the militarily insufficient",
       "value": 10,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -2895,7 +2903,7 @@
       "group": "reference",
       "label": "Leiden University Library - the Kong Koan archive of Batavia",
       "value": 12,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -2904,7 +2912,7 @@
       "group": "seed",
       "label": "Licensing the ensemble is a dynamical question not a metaphysical one",
       "value": 20,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -2913,7 +2921,7 @@
       "group": "reference",
       "label": "Liverpool Record Office and the Maritime Archives",
       "value": 11,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -2922,7 +2930,7 @@
       "group": "reference",
       "label": "Lloyd's and the marine insurance records",
       "value": 17,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -2931,7 +2939,7 @@
       "group": "seed",
       "label": "Lock-in and outcome-coupling are distinct bindings",
       "value": 44,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -2940,7 +2948,7 @@
       "group": "reference",
       "label": "Loghi - the KNAW-Nationaal Archief HTR pipeline",
       "value": 17,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -2949,7 +2957,7 @@
       "group": "seed",
       "label": "Lumpy loss alone closes the labour partner's share of loss at sea",
       "value": 18,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -2958,7 +2966,7 @@
       "group": "reference",
       "label": "MICOLL - Padua ERC tracing commercial-law terms is a transmission control not a rival",
       "value": 10,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -2967,7 +2975,7 @@
       "group": "reference",
       "label": "Maharashtra State Archives - the Peshwa Daftar",
       "value": 12,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -2976,7 +2984,7 @@
       "group": "seed",
       "label": "Maimonides divides partnership loss by head and al-Sarakhsi by capital",
       "value": 15,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -2985,7 +2993,7 @@
       "group": "seed",
       "label": "Mandeville's hive is the game-theoretic hive",
       "value": 18,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -2994,7 +3002,7 @@
       "group": "seed",
       "label": "Mare Liberum was a corporate legal weapon",
       "value": 12,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -3021,7 +3029,7 @@
       "group": "reference",
       "label": "Medici Archive Project - the BIA platform",
       "value": 10,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -3030,7 +3038,7 @@
       "group": "seed",
       "label": "Mercado's Seville-Indies partner answered for no more than his account",
       "value": 21,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -3039,7 +3047,7 @@
       "group": "reference",
       "label": "MiDRASH - the machine transcription of the Geniza",
       "value": 18,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -3048,7 +3056,7 @@
       "group": "reference",
       "label": "Milli Kutuphane - Ankara",
       "value": 10,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -3057,7 +3065,7 @@
       "group": "reference",
       "label": "Minna de Honkoku - crowdsourced transcription",
       "value": 10,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -3066,7 +3074,7 @@
       "group": "reference",
       "label": "Minutier central des notaires de Paris",
       "value": 17,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -3075,7 +3083,7 @@
       "group": "reference",
       "label": "Mitsui Bunko - the Mitsui house archive",
       "value": 18,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -3084,7 +3092,7 @@
       "group": "reference",
       "label": "Model-read mathematical manuscripts - Godel had a proof checker, Lighthouse a false-positive protocol",
       "value": 25,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -3093,7 +3101,7 @@
       "group": "reference",
       "label": "Modi script and the forty million documents",
       "value": 13,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -3102,7 +3110,7 @@
       "group": "reference",
       "label": "Monte delle doti coding session 2026-10-15",
       "value": 26,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -3111,7 +3119,7 @@
       "group": "seed",
       "label": "More than the sum requires a non-additive aggregation rule",
       "value": 19,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -3129,7 +3137,7 @@
       "group": "reference",
       "label": "Muhallefat and musadere - confiscation as an archive",
       "value": 12,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -3138,7 +3146,7 @@
       "group": "seed",
       "label": "Multiplicative amplification is indifferent to what it amplifies",
       "value": 20,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -3147,7 +3155,7 @@
       "group": "reference",
       "label": "Muslim merchants in China - the literature and where it is held",
       "value": 22,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -3156,7 +3164,7 @@
       "group": "seed",
       "label": "Musonius's bee dies alone - the Stoic hive argued from the member's ruin",
       "value": 23,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -3165,7 +3173,7 @@
       "group": "reference",
       "label": "NDL transmission service for individuals - the residency wall",
       "value": 13,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -3174,7 +3182,7 @@
       "group": "reference",
       "label": "NIJL Archives - the Shiryokan village and merchant fonds",
       "value": 15,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -3183,7 +3191,7 @@
       "group": "reference",
       "label": "NIJL Kokusho Database - the classical books union layer",
       "value": 11,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -3192,7 +3200,7 @@
       "group": "reference",
       "label": "NIYA TOCHARIAN - an FP7 fellowship testing Burrow's Tocharian substrate in Niya Prakrit",
       "value": 9,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -3201,7 +3209,7 @@
       "group": "seed",
       "label": "Naming a partner pledges his wealth trajectory to the company's credit",
       "value": 31,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -3210,7 +3218,7 @@
       "group": "seed",
       "label": "Narrative evidence of practice supports presence never absence",
       "value": 17,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -3219,7 +3227,7 @@
       "group": "seed",
       "label": "Natie and kabu-nakama are a convergence pair",
       "value": 26,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -3228,7 +3236,7 @@
       "group": "reference",
       "label": "Natie archives - where the Antwerp nations records are",
       "value": 32,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -3237,7 +3245,7 @@
       "group": "seed",
       "label": "Natie is a false cognate",
       "value": 26,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -3246,7 +3254,7 @@
       "group": "reference",
       "label": "Nationaal Archief - The Hague",
       "value": 20,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -3255,7 +3263,7 @@
       "group": "reference",
       "label": "National Archives of India - Abhilekh Patal",
       "value": 7,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -3264,7 +3272,7 @@
       "group": "reference",
       "label": "National Archives of Ireland PRONI and the Four Courts fire",
       "value": 10,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -3273,7 +3281,7 @@
       "group": "reference",
       "label": "National Archives of Japan - the Naikaku Bunko and the digital archive",
       "value": 10,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -3282,7 +3290,7 @@
       "group": "reference",
       "label": "National Diet Library - Digital Collections and the kotenseki OCR layer",
       "value": 14,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -3291,7 +3299,7 @@
       "group": "reference",
       "label": "National Library Sofia - the Oriental Department and the 1931 sale",
       "value": 13,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -3300,7 +3308,7 @@
       "group": "reference",
       "label": "National Library of China - the ancient books resource base",
       "value": 8,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -3309,7 +3317,7 @@
       "group": "reference",
       "label": "National Library of China and the Dunhuang Academy",
       "value": 8,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -3318,7 +3326,7 @@
       "group": "reference",
       "label": "National Library of Russia - the Firkovich and Antonin collections",
       "value": 6,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -3327,7 +3335,7 @@
       "group": "reference",
       "label": "National Library of Wales",
       "value": 7,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -3336,7 +3344,7 @@
       "group": "reference",
       "label": "National Palace Museum Taipei - the Qing palace memorials",
       "value": 12,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -3345,7 +3353,7 @@
       "group": "reference",
       "label": "National Records of Scotland",
       "value": 10,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -3354,7 +3362,7 @@
       "group": "seed",
       "label": "Naviganti - Latin Christendom rejected the sea loan too",
       "value": 29,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -3363,7 +3371,7 @@
       "group": "seed",
       "label": "Naviganti delayed the priced premium it is credited with dating",
       "value": 24,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -3372,7 +3380,7 @@
       "group": "stub",
       "label": "Never let the units slide from instruments to populations",
       "value": 66,
-      "color": "#666666",
+      "color": "#5fb595",
       "shape": "dot"
     },
     {
@@ -3381,7 +3389,7 @@
       "group": "seed",
       "label": "No prior work runs historical loss rules through simulated survival",
       "value": 13,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -3390,7 +3398,7 @@
       "group": "seed",
       "label": "No security secures against the peril",
       "value": 10,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -3399,7 +3407,7 @@
       "group": "seed",
       "label": "Non-ergodicity collapses the likelihood ratio on outcomes",
       "value": 34,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -3408,7 +3416,7 @@
       "group": "reference",
       "label": "Noord-Hollands Archief - Haarlem",
       "value": 15,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -3417,7 +3425,7 @@
       "group": "reference",
       "label": "Nordic archives online - the access layers",
       "value": 19,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -3426,7 +3434,7 @@
       "group": "reference",
       "label": "Norinsho 1938 - forty-three ko rulebooks in print",
       "value": 28,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -3435,7 +3443,7 @@
       "group": "seed",
       "label": "Nothing in the ergodic theorem fails in geometric Brownian motion",
       "value": 44,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -3444,7 +3452,7 @@
       "group": "seed",
       "label": "Of Taleb's accounts of dietary law only the minority rule is a mechanism",
       "value": 24,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -3453,7 +3461,7 @@
       "group": "reference",
       "label": "Okurasho 1915 - a Finance Ministry survey of mujin with eleven rulebooks",
       "value": 19,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -3462,7 +3470,7 @@
       "group": "reference",
       "label": "Old Uyghur contracts - the documentary layer under the ortoq",
       "value": 28,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -3471,7 +3479,7 @@
       "group": "seed",
       "label": "Old Uyghur ortok also names co-owners with recorded shares",
       "value": 15,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -3480,7 +3488,7 @@
       "group": "seed",
       "label": "Olivares's junta coded the asiento as a privileged company",
       "value": 19,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -3498,7 +3506,7 @@
       "group": "reference",
       "label": "Open-source HTR stack - eScriptorium Kraken Loghi",
       "value": 22,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -3507,7 +3515,7 @@
       "group": "reference",
       "label": "Orta sandigi records - the guild and Janissary chests",
       "value": 17,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -3516,7 +3524,7 @@
       "group": "reference",
       "label": "Osaka Museum of History - the Konoike family documents",
       "value": 15,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -3525,7 +3533,7 @@
       "group": "reference",
       "label": "Osaka University of Commerce - the Museum of Commercial History",
       "value": 6,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -3534,7 +3542,7 @@
       "group": "reference",
       "label": "Osmanli Arsivi - Istanbul",
       "value": 28,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -3543,7 +3551,7 @@
       "group": "seed",
       "label": "Outcome-coupling is the condition of legibility",
       "value": 25,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -3552,7 +3560,7 @@
       "group": "seed",
       "label": "Outright loss narrows the share of loss a labour partner can survive at sea",
       "value": 19,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -3561,7 +3569,7 @@
       "group": "reference",
       "label": "PARES - the access layer for the Spanish state archives",
       "value": 30,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -3570,7 +3578,7 @@
       "group": "reference",
       "label": "PRC archival access - photography forbidden and catalogues curated",
       "value": 15,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -3579,7 +3587,7 @@
       "group": "reference",
       "label": "Parlement de Paris - serie X",
       "value": 14,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -3588,7 +3596,7 @@
       "group": "reference",
       "label": "Path dependence literature",
       "value": 33,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -3597,7 +3605,7 @@
       "group": "seed",
       "label": "Path dependence requires naming the non-commuting operation",
       "value": 29,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -3606,7 +3614,7 @@
       "group": "seed",
       "label": "Permanent capital pools across voyages as well as across partners",
       "value": 22,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -3615,7 +3623,7 @@
       "group": "seed",
       "label": "Perpetual succession redefines the unit of survival from a line to a union of lines",
       "value": 26,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -3624,7 +3632,7 @@
       "group": "seed",
       "label": "Perpetuity splits into adaptation and petrification",
       "value": 23,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -3633,7 +3641,7 @@
       "group": "seed",
       "label": "Persistence samples are conditioned on non-absorption",
       "value": 76,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -3642,7 +3650,7 @@
       "group": "reference",
       "label": "Persistence stationarity and mobility literature",
       "value": 23,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -3651,7 +3659,7 @@
       "group": "seed",
       "label": "Persona ficta made the corporation a-moral ab initio",
       "value": 18,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -3669,7 +3677,7 @@
       "group": "seed",
       "label": "Peters's growth criterion is the boundary-free case of the first-passage ordering",
       "value": 20,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -3687,7 +3695,7 @@
       "group": "seed",
       "label": "Polyandry is pooling under an absorbing barrier",
       "value": 15,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -3696,7 +3704,7 @@
       "group": "seed",
       "label": "Pooling approaches the infinite ensemble and perpetual succession the infinite horizon",
       "value": 44,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -3705,7 +3713,7 @@
       "group": "seed",
       "label": "Pooling pays only where ventures grow on average",
       "value": 19,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -3714,7 +3722,7 @@
       "group": "seed",
       "label": "Pooling raises the rate and individuation draws the boundary",
       "value": 36,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -3723,7 +3731,7 @@
       "group": "seed",
       "label": "Pooling's sign is set by the correlation of its baskets",
       "value": 71,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -3732,7 +3740,7 @@
       "group": "seed",
       "label": "Practice answers the problem as posed and the proof says which problem that was",
       "value": 30,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -3741,7 +3749,7 @@
       "group": "reference",
       "label": "Prefectural and municipal archives - the monjokan network",
       "value": 9,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -3750,7 +3758,7 @@
       "group": "seed",
       "label": "Premiums overstate the total-loss hazard about threefold",
       "value": 9,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -3759,7 +3767,7 @@
       "group": "reference",
       "label": "Preservation-grade overhead scanners - Zeutschel and i2S",
       "value": 13,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -3768,7 +3776,7 @@
       "group": "seed",
       "label": "Pricing is orthogonal to mitigation mechanism not a stage of it",
       "value": 30,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -3777,7 +3785,7 @@
       "group": "seed",
       "label": "Pricing risk does not remove it",
       "value": 36,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -3786,7 +3794,7 @@
       "group": "reference",
       "label": "Primary against secondary coding workflow - three arms, reveal, application",
       "value": 25,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -3795,7 +3803,7 @@
       "group": "reference",
       "label": "Princeton Geniza Project - the documentary database",
       "value": 16,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -3804,7 +3812,7 @@
       "group": "seed",
       "label": "Prospect theory's parameters are neither population constants nor individual traits",
       "value": 21,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -3813,7 +3821,7 @@
       "group": "seed",
       "label": "Pure multiplicative dynamics are permutation-invariant",
       "value": 26,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -3822,7 +3830,7 @@
       "group": "reference",
       "label": "Qing grain price database - a denominator from the memorials",
       "value": 13,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -3831,7 +3839,7 @@
       "group": "reference",
       "label": "Qingshui River documents - forest contracts in shares",
       "value": 6,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -3840,7 +3848,7 @@
       "group": "reference",
       "label": "RD-test coding and re-test session 2026-10-22",
       "value": 25,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -3849,7 +3857,7 @@
       "group": "seed",
       "label": "Ragusan collegantia is unilateral and Venetian collegantia is bilateral",
       "value": 31,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -3858,7 +3866,7 @@
       "group": "reference",
       "label": "Ragusan maritime insurance",
       "value": 13,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -3867,7 +3875,7 @@
       "group": "reference",
       "label": "Rajasthan State Archives - Bikaner and the princely bahis",
       "value": 9,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -3885,7 +3893,7 @@
       "group": "seed",
       "label": "Rationality is a property of the policy not of the belief that produces it",
       "value": 38,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -3894,7 +3902,7 @@
       "group": "seed",
       "label": "Read the Nakai anomaly against the ie's horizon not the transaction's",
       "value": 21,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -3903,7 +3911,7 @@
       "group": "reference",
       "label": "Real Chancilleria de Valladolid",
       "value": 13,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -3912,7 +3920,7 @@
       "group": "seed",
       "label": "Recovery to the old configuration is not evidence of a single attractor",
       "value": 19,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -3930,7 +3938,7 @@
       "group": "seed",
       "label": "Refusals are observations of the filter not inferences from survivors",
       "value": 125,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -3939,7 +3947,7 @@
       "group": "seed",
       "label": "Regression was invented as a stationarity argument",
       "value": 19,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -3948,7 +3956,7 @@
       "group": "seed",
       "label": "Reinforcement selects an attractor the ensemble average never occupies",
       "value": 29,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -3957,7 +3965,7 @@
       "group": "reference",
       "label": "Rekihaku - the National Museum of Japanese History and khirin",
       "value": 9,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -3966,7 +3974,7 @@
       "group": "seed",
       "label": "Relief ko for a named person is claimed to be unattested outside Japan",
       "value": 22,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -3975,7 +3983,7 @@
       "group": "seed",
       "label": "Restate the cost puzzle as a question about a trajectory",
       "value": 29,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -3984,7 +3992,7 @@
       "group": "seed",
       "label": "Retained surplus gives a form a multiplicative trajectory of its own",
       "value": 25,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -3993,7 +4001,7 @@
       "group": "reference",
       "label": "Retrieval report workflow - reading the codebooks and the vault back as evidence",
       "value": 17,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -4002,7 +4010,7 @@
       "group": "seed",
       "label": "Retrodiction fails on non-invertibility not on induction",
       "value": 28,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -4011,7 +4019,7 @@
       "group": "seed",
       "label": "Ribbit mandates exposure rather than forbidding gain",
       "value": 28,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -4020,7 +4028,7 @@
       "group": "reference",
       "label": "Rigsarkivet Denmark - Daisy and Arkivalieronline",
       "value": 16,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -4029,7 +4037,7 @@
       "group": "reference",
       "label": "Rijksarchief in Belgie - the state archives network",
       "value": 20,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -4038,7 +4046,7 @@
       "group": "reference",
       "label": "Rijksarchief te Antwerpen and Beveren - the notarial series",
       "value": 19,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -4047,7 +4055,7 @@
       "group": "reference",
       "label": "Rijksarchief te Luik en Namen - the Walloon repositories",
       "value": 10,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -4056,7 +4064,7 @@
       "group": "reference",
       "label": "Riksarkivet Sweden - the national archives and the AI lab",
       "value": 16,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -4065,7 +4073,7 @@
       "group": "seed",
       "label": "Ritual carries its function in its form and its circularity not in its content",
       "value": 38,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -4074,7 +4082,7 @@
       "group": "seed",
       "label": "Rival accounts are tested on the same deeds by how well each foretold them",
       "value": 13,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -4083,7 +4091,7 @@
       "group": "reference",
       "label": "Rival accounts session - model runs, Venetian deeds and Barcelona 2026-12-23",
       "value": 23,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -4092,7 +4100,7 @@
       "group": "reference",
       "label": "Robotic V-cradle book scanners - Treventus and Qidenus",
       "value": 9,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -4101,7 +4109,7 @@
       "group": "seed",
       "label": "Route Kolmogorov to ergodic theory not the theory of means",
       "value": 32,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -4119,7 +4127,7 @@
       "group": "reference",
       "label": "Ryukoku University and the Otani collection",
       "value": 13,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -4128,7 +4136,7 @@
       "group": "reference",
       "label": "SIAS SIUSA and SAN - the Italian access layers",
       "value": 25,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -4137,7 +4145,7 @@
       "group": "seed",
       "label": "Salgado de Somoza separates the company's creditors from the partner's",
       "value": 14,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -4146,7 +4154,7 @@
       "group": "reference",
       "label": "Sarajevo - the Oriental Institute loss and the Gazi Husrev-beg Library",
       "value": 7,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -4155,7 +4163,7 @@
       "group": "seed",
       "label": "Scots partnership has legal personality and English partnership does not",
       "value": 16,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -4173,7 +4181,7 @@
       "group": "seed",
       "label": "Scuttling rewards fraud in the sea loan",
       "value": 23,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -4182,7 +4190,7 @@
       "group": "reference",
       "label": "Seitai chosa shiryo 36 - court-district reports on ko from Aomori, Tokushima and Okinawa",
       "value": 18,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -4191,7 +4199,7 @@
       "group": "seed",
       "label": "Selection frequency trades against organizational memory",
       "value": 16,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -4200,7 +4208,7 @@
       "group": "seed",
       "label": "Separate the sociological and the methodological claims about economics",
       "value": 22,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -4209,7 +4217,7 @@
       "group": "reference",
       "label": "Service historique de la Defense - Lorient and the Compagnie des Indes",
       "value": 16,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -4218,7 +4226,7 @@
       "group": "reference",
       "label": "Seville compania y factoria coding and application 2026-11-19",
       "value": 30,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -4227,7 +4235,7 @@
       "group": "reference",
       "label": "Shanxi piaohao records - letters, house rules and a collector's compilation",
       "value": 8,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -4236,7 +4244,7 @@
       "group": "reference",
       "label": "Shiba 1933 and 1937 on nagegane - reading 2026-12-21",
       "value": 23,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -4245,7 +4253,7 @@
       "group": "seed",
       "label": "Shielding raises the variance an entity can carry",
       "value": 18,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -4254,7 +4262,7 @@
       "group": "reference",
       "label": "Shiga University - the Omi merchant archives",
       "value": 10,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -4263,7 +4271,7 @@
       "group": "reference",
       "label": "Shiho kenkyu 1928 - who answers for a ko and how it was defrauded",
       "value": 17,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -4272,7 +4280,7 @@
       "group": "seed",
       "label": "Shimai Soshitsu's testament splits a voyage stake across two or three ventures",
       "value": 18,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -4281,7 +4289,7 @@
       "group": "reference",
       "label": "Shimai deeds - OCR pilot and print check 2026-12-09",
       "value": 16,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -4290,7 +4298,7 @@
       "group": "reference",
       "label": "Shimai papers - editions, catalogues and the ten nagegane bonds",
       "value": 14,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -4299,7 +4307,7 @@
       "group": "reference",
       "label": "Shirka and shutafut coding and application 2026-12-04",
       "value": 20,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -4308,7 +4316,7 @@
       "group": "reference",
       "label": "Shiryo Net and the disaster survival rule",
       "value": 13,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -4317,7 +4325,7 @@
       "group": "reference",
       "label": "Silk Road documents - one site's archive in twelve institutions",
       "value": 19,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -4326,7 +4334,7 @@
       "group": "reference",
       "label": "Silk Road in Rare Books - the thirty-three volumes behind the DSR essays",
       "value": 13,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -4335,7 +4343,7 @@
       "group": "reference",
       "label": "SilkRoadLanguageWeb - Leiden ERC dating the Indo-European entries into the Tarim Basin",
       "value": 11,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -4353,7 +4361,7 @@
       "group": "seed",
       "label": "Skin in the game is asymmetric in the mudaraba",
       "value": 38,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -4362,7 +4370,7 @@
       "group": "seed",
       "label": "Skin in the game",
       "value": 68,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -4380,7 +4388,7 @@
       "group": "seed",
       "label": "Social immunity is a consequence of individuation not evidence for it",
       "value": 24,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -4389,7 +4397,7 @@
       "group": "reference",
       "label": "Sogdian commercial documents - thin but not empty",
       "value": 15,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -4398,7 +4406,7 @@
       "group": "seed",
       "label": "Sort the persistence objections by what they cost the referee",
       "value": 36,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -4407,7 +4415,7 @@
       "group": "reference",
       "label": "Source editions - Cairo Geniza",
       "value": 8,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -4416,7 +4424,7 @@
       "group": "reference",
       "label": "Source editions - EIC",
       "value": 14,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -4425,7 +4433,7 @@
       "group": "reference",
       "label": "Source editions - Edo Japan",
       "value": 15,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -4434,7 +4442,7 @@
       "group": "reference",
       "label": "Source editions - Iberian Atlantic",
       "value": 8,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -4443,7 +4451,7 @@
       "group": "reference",
       "label": "Source editions - Italian and Mediterranean commerce",
       "value": 17,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -4452,7 +4460,7 @@
       "group": "reference",
       "label": "Source editions - Low Countries and the Hanse",
       "value": 12,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -4461,7 +4469,7 @@
       "group": "reference",
       "label": "Source editions - New Julfa and the Mongol ortoq",
       "value": 12,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -4470,7 +4478,7 @@
       "group": "reference",
       "label": "Source editions - Ottoman and Islamic law",
       "value": 15,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -4479,7 +4487,7 @@
       "group": "reference",
       "label": "Source editions - VOC",
       "value": 12,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -4488,7 +4496,7 @@
       "group": "reference",
       "label": "Source editions - late-imperial China",
       "value": 12,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -4497,7 +4505,7 @@
       "group": "reference",
       "label": "Source editions - maritime law compilations",
       "value": 10,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -4506,7 +4514,7 @@
       "group": "reference",
       "label": "South Asian archives - the colonial state kept the record and the merchants kept their own",
       "value": 16,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -4524,7 +4532,7 @@
       "group": "seed",
       "label": "Split provenance into priority and independence",
       "value": 39,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -4533,7 +4541,7 @@
       "group": "reference",
       "label": "Sri Lanka National Archives - the Dutch records and the thombos",
       "value": 10,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -4542,7 +4550,7 @@
       "group": "reference",
       "label": "Staatsarchiv Bremen",
       "value": 8,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -4551,7 +4559,7 @@
       "group": "reference",
       "label": "Staatsarchiv Hamburg",
       "value": 19,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -4560,7 +4568,7 @@
       "group": "reference",
       "label": "Stadsarchief Amsterdam - the notarial archive",
       "value": 39,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -4569,7 +4577,7 @@
       "group": "reference",
       "label": "Stadsarchief Brugge - the Hanse and the nations",
       "value": 14,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -4578,7 +4586,7 @@
       "group": "reference",
       "label": "Stadsarchief Gent - the begijnhoven and the guilds",
       "value": 10,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -4587,7 +4595,7 @@
       "group": "reference",
       "label": "Stadsarchief Mechelen",
       "value": 9,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -4596,7 +4604,7 @@
       "group": "reference",
       "label": "Stadsarchief Rotterdam - the notarial archive and scanning on demand",
       "value": 11,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -4605,7 +4613,7 @@
       "group": "reference",
       "label": "Stadtarchiv Augsburg and the Staatsarchiv",
       "value": 13,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -4614,7 +4622,7 @@
       "group": "reference",
       "label": "Stadtarchiv Leipzig and the fairs",
       "value": 10,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -4623,7 +4631,7 @@
       "group": "reference",
       "label": "Stadtarchiv Nurnberg",
       "value": 11,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -4632,7 +4640,7 @@
       "group": "reference",
       "label": "Stadtarchiv Stralsund and the Wendish towns",
       "value": 12,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -4641,7 +4649,7 @@
       "group": "seed",
       "label": "Stationarity is a precondition of ergodicity not a corollary",
       "value": 35,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -4650,7 +4658,7 @@
       "group": "reference",
       "label": "Stiftung Hanseatisches Wirtschaftsarchiv - Hamburg",
       "value": 11,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -4659,7 +4667,7 @@
       "group": "stub",
       "label": "Stipend debtors live at the perpetuity point",
       "value": 13,
-      "color": "#666666",
+      "color": "#5fb595",
       "shape": "dot"
     },
     {
@@ -4668,7 +4676,7 @@
       "group": "reference",
       "label": "Stockholms stadsarkiv and the Swedish town records",
       "value": 14,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -4686,7 +4694,7 @@
       "group": "reference",
       "label": "Stora Kopparberg - the 1288 share",
       "value": 19,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -4695,7 +4703,7 @@
       "group": "seed",
       "label": "Stora Kopparberg and the oldest-share claim",
       "value": 21,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -4704,7 +4712,7 @@
       "group": "reference",
       "label": "Sumitomo Historical Archives - Kyoto",
       "value": 10,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -4713,7 +4721,7 @@
       "group": "seed",
       "label": "Suretyship alone separates the mufawada from the inan partnership",
       "value": 18,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -4722,7 +4730,7 @@
       "group": "seed",
       "label": "Survival bounds which contracts can last and does not say which people chose",
       "value": 18,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -4731,7 +4739,7 @@
       "group": "reference",
       "label": "Svenska Ostindiska Companiet - the Gothenburg archive",
       "value": 12,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -4740,7 +4748,7 @@
       "group": "reference",
       "label": "Sweep 2026-11-24 - medieval and early modern statements of diversification",
       "value": 19,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -4749,7 +4757,7 @@
       "group": "seed",
       "label": "Syndication and the misma moneda are pooling not prudence",
       "value": 19,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -4758,7 +4766,7 @@
       "group": "reference",
       "label": "Taiwan Shiho - the colonial survey of Chinese associations and shares",
       "value": 13,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -4785,7 +4793,7 @@
       "group": "seed",
       "label": "Taleb reads survival as evidence about the survivor and we read it as evidence about the filter",
       "value": 57,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -4794,7 +4802,7 @@
       "group": "seed",
       "label": "Taleb secures the collective by exit and has no theory of pooling",
       "value": 29,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -4803,7 +4811,7 @@
       "group": "seed",
       "label": "Taleb specifies the firewall in chapter 4 and condemns it in chapter 23",
       "value": 22,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -4812,7 +4820,7 @@
       "group": "reference",
       "label": "Tamil Nadu Archives - the Madras records and the Dutch series",
       "value": 11,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -4821,7 +4829,7 @@
       "group": "reference",
       "label": "Tata Central Archives and the scarcity of Indian business archives",
       "value": 7,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -4839,7 +4847,7 @@
       "group": "reference",
       "label": "Tereke defterleri - the Ottoman estate inventory series",
       "value": 17,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -4848,7 +4856,7 @@
       "group": "seed",
       "label": "Terminal wealth is permutation-invariant but survival is not",
       "value": 33,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -4866,7 +4874,7 @@
       "group": "reference",
       "label": "The Adriatic scope edge - Kotor and the modern borders",
       "value": 8,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -4875,7 +4883,7 @@
       "group": "seed",
       "label": "The Afghan corpora offer loss allocation in tenancy not commenda",
       "value": 23,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -4884,7 +4892,7 @@
       "group": "seed",
       "label": "The Afghan corpora show partnership as traces because their archives are a landlord's and a granary's",
       "value": 25,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -4893,7 +4901,7 @@
       "group": "reference",
       "label": "The Anatolian court registers - museum to National Library to State Archives",
       "value": 18,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -4902,7 +4910,7 @@
       "group": "seed",
       "label": "The Anatomy five are descriptive categories of modern corporate law",
       "value": 25,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -4911,7 +4919,7 @@
       "group": "seed",
       "label": "The Antwerp phases separate on two cells and the boundary is textual",
       "value": 22,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -4920,7 +4928,7 @@
       "group": "seed",
       "label": "The Bamiyan granary wrote the liability rule into the grain transfer",
       "value": 15,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -4929,7 +4937,7 @@
       "group": "reference",
       "label": "The Bank of England Archive",
       "value": 11,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -4938,7 +4946,7 @@
       "group": "seed",
       "label": "The Batavia court ranked creditors without giving reasons",
       "value": 29,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -4947,7 +4955,7 @@
       "group": "reference",
       "label": "The Bazacle records - a custody problem",
       "value": 25,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -4956,7 +4964,7 @@
       "group": "seed",
       "label": "The Bodmerei shield was a default rule and Amsterdam contracted out of it",
       "value": 9,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -4965,7 +4973,7 @@
       "group": "reference",
       "label": "The British Newspaper Archive and the commercial full-text layer",
       "value": 14,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -4983,7 +4991,7 @@
       "group": "reference",
       "label": "The Business Archives Council and the UK business archives",
       "value": 13,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -4992,7 +5000,7 @@
       "group": "seed",
       "label": "The Catalan maritime comanda puts the whole capital loss on the investor",
       "value": 19,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -5019,7 +5027,7 @@
       "group": "reference",
       "label": "The Dubrovnik Ottoman documents in three scripts",
       "value": 15,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -5028,7 +5036,7 @@
       "group": "reference",
       "label": "The Dubrovnik quarantine of 1377",
       "value": 9,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -5037,7 +5045,7 @@
       "group": "seed",
       "label": "The Fugger diversified activity while concentrating the barrier",
       "value": 20,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -5082,7 +5090,7 @@
       "group": "reference",
       "label": "The German Wirtschaftsarchive - a distributed business archive",
       "value": 16,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -5091,7 +5099,7 @@
       "group": "seed",
       "label": "The Hanafi investor answers beyond his capital for the agent's purchases and the Maliki does not",
       "value": 14,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -5100,7 +5108,7 @@
       "group": "reference",
       "label": "The Khalili Bactrian documents - a private collection as the archive",
       "value": 10,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -5109,7 +5117,7 @@
       "group": "seed",
       "label": "The Kux carries transferability with unlimited liability",
       "value": 17,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -5118,7 +5126,7 @@
       "group": "reference",
       "label": "The London Archives",
       "value": 11,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -5127,7 +5135,7 @@
       "group": "seed",
       "label": "The Nakai ledger scores as losses what present value scores as gains",
       "value": 20,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -5136,7 +5144,7 @@
       "group": "reference",
       "label": "The National Archives - Kew",
       "value": 25,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -5145,7 +5153,7 @@
       "group": "reference",
       "label": "The Nordic thinness - what is actually missing",
       "value": 17,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -5154,7 +5162,7 @@
       "group": "seed",
       "label": "The OCR text layer evidences a clause's presence, not its absence",
       "value": 18,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -5163,7 +5171,7 @@
       "group": "reference",
       "label": "The Otani dispersal - Kyoto, Tokyo, Lushun, Seoul",
       "value": 11,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -5172,7 +5180,7 @@
       "group": "reference",
       "label": "The Ottoman documents at Dubrovnik",
       "value": 22,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -5181,7 +5189,7 @@
       "group": "reference",
       "label": "The Prize Papers - HCA 32 and the German money",
       "value": 21,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -5190,7 +5198,7 @@
       "group": "seed",
       "label": "The QDL corpus is conditioned on its funder's geography",
       "value": 27,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -5199,7 +5207,7 @@
       "group": "reference",
       "label": "The Ragusan chancery and notarial series",
       "value": 22,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -5208,7 +5216,7 @@
       "group": "seed",
       "label": "The Roman universitas makes the JSC case parallelism not convergence",
       "value": 34,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -5217,7 +5225,7 @@
       "group": "seed",
       "label": "The Sarta company held no common fund",
       "value": 8,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -5226,7 +5234,7 @@
       "group": "reference",
       "label": "The Silk Road layer 3 is a national editorial programme",
       "value": 23,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -5235,7 +5243,7 @@
       "group": "reference",
       "label": "The Silk Road record is documents and the census codes chronicles",
       "value": 19,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -5244,7 +5252,7 @@
       "group": "reference",
       "label": "The Sound Toll Registers",
       "value": 25,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -5253,7 +5261,7 @@
       "group": "seed",
       "label": "The VOC-EIC digital asymmetry is an access regime not a survival difference",
       "value": 58,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -5262,7 +5270,7 @@
       "group": "seed",
       "label": "The Venetian sea loan gave way first to a two-sided share and then to a one-sided one",
       "value": 16,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -5271,7 +5279,7 @@
       "group": "reference",
       "label": "The Virtual Record Treasury and reconstruction as method",
       "value": 13,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -5280,7 +5288,7 @@
       "group": "seed",
       "label": "The Wakker counterexample refutes expected log utility too",
       "value": 28,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -5289,7 +5297,7 @@
       "group": "seed",
       "label": "The Yarkand deeds date a switch from a Chinese-model formulary to an Islamic one",
       "value": 20,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -5298,7 +5306,7 @@
       "group": "seed",
       "label": "The Yuan official-capital ship is a state commenda with an unrecorded loss rule",
       "value": 13,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -5307,7 +5315,7 @@
       "group": "seed",
       "label": "The absorbing barrier is a second route to the hypothesis not a sharpening of the first",
       "value": 27,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -5316,7 +5324,7 @@
       "group": "seed",
       "label": "The alleenrecht is monopoly held as tradable property",
       "value": 18,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -5325,7 +5333,7 @@
       "group": "seed",
       "label": "The amana-daman structure refuses to infer fault from loss",
       "value": 37,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -5334,7 +5342,7 @@
       "group": "reference",
       "label": "The amirautes - a series across the coastal departments",
       "value": 28,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -5343,7 +5351,7 @@
       "group": "reference",
       "label": "The archives departementales system",
       "value": 16,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -5352,7 +5360,7 @@
       "group": "seed",
       "label": "The ascent narrative is the Jensen error as historiography",
       "value": 29,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -5361,7 +5369,7 @@
       "group": "seed",
       "label": "The asiento de averia is the pooling-to-corporation hinge",
       "value": 29,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -5370,7 +5378,7 @@
       "group": "seed",
       "label": "The bakufu withdrew legal redress from sea loans to foreigners",
       "value": 15,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -5379,7 +5387,7 @@
       "group": "seed",
       "label": "The better a rule survives the less its recurrence says about contact",
       "value": 20,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -5388,7 +5396,7 @@
       "group": "seed",
       "label": "The bidding ko transfers from the liquidity-constrained to the liquid",
       "value": 24,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -5397,7 +5405,7 @@
       "group": "reference",
       "label": "The clearing records dataset has no archive yet",
       "value": 20,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -5406,7 +5414,7 @@
       "group": "seed",
       "label": "The coding commons must record stated rationale not only component presence",
       "value": 58,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -5415,7 +5423,7 @@
       "group": "reference",
       "label": "The colonial enquiry as South Asia's layer 3",
       "value": 16,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -5424,7 +5432,7 @@
       "group": "seed",
       "label": "The colony's immune boundary is a graded configuration not a wall",
       "value": 19,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -5433,7 +5441,7 @@
       "group": "seed",
       "label": "The comanda ad societatem shares losses in the proportion of profits",
       "value": 20,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -5442,7 +5450,7 @@
       "group": "seed",
       "label": "The comanda ad societatem shares the isqa's allocation but not its construction",
       "value": 21,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -5451,7 +5459,7 @@
       "group": "seed",
       "label": "The commenda and the qirad do not separate on loss allocation",
       "value": 35,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -5460,7 +5468,7 @@
       "group": "seed",
       "label": "The commenda family fixes the allocation of loss and proves it by the agent's oath",
       "value": 28,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -5469,7 +5477,7 @@
       "group": "seed",
       "label": "The commenda splits a dynamic that has no utility representation",
       "value": 18,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -5478,7 +5486,7 @@
       "group": "seed",
       "label": "The component sets are comparative concepts not descriptive categories",
       "value": 29,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -5487,7 +5495,7 @@
       "group": "seed",
       "label": "The contingent asiento is a missing form in loss_mitigation_forms",
       "value": 16,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -5496,7 +5504,7 @@
       "group": "seed",
       "label": "The corporate components generalise expectations in time, socially and in substance",
       "value": 24,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -5505,7 +5513,7 @@
       "group": "seed",
       "label": "The corporation is not the omega - the naties are an undisplaced niche",
       "value": 39,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -5514,7 +5522,7 @@
       "group": "seed",
       "label": "The creditor limb of entity shielding has no witness",
       "value": 41,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -5523,7 +5531,7 @@
       "group": "seed",
       "label": "The deficit reading of absence is the scalar ranking in evidentiary form",
       "value": 48,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -5532,7 +5540,7 @@
       "group": "seed",
       "label": "The depersonalised share was produced by honour not by pooling logic",
       "value": 25,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -5541,7 +5549,7 @@
       "group": "seed",
       "label": "The determinate-contingent typology carries the richness",
       "value": 18,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -5550,7 +5558,7 @@
       "group": "seed",
       "label": "The double refusal of the sea loan is evidence about the filter not about independence",
       "value": 23,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -5559,7 +5567,7 @@
       "group": "seed",
       "label": "The durable-and-coupled cell is the underexplored one",
       "value": 15,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -5568,7 +5576,7 @@
       "group": "reference",
       "label": "The eight thousand sacks - the Grand Secretariat archives sold as waste paper",
       "value": 12,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -5577,7 +5585,7 @@
       "group": "seed",
       "label": "The ensemble average is the local descriptor of a barrier-shielded agent",
       "value": 35,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -5586,7 +5594,7 @@
       "group": "seed",
       "label": "The expectation value describes a pool that re-shares not a population",
       "value": 30,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -5595,7 +5603,7 @@
       "group": "seed",
       "label": "The facet codes are an anatomy and carry no theory",
       "value": 19,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -5604,7 +5612,7 @@
       "group": "seed",
       "label": "The fictive household supplied partition and perpetuity without legal personality",
       "value": 31,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -5613,7 +5621,7 @@
       "group": "seed",
       "label": "The four-step decoupling from participation to the veil",
       "value": 23,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -5622,7 +5630,7 @@
       "group": "seed",
       "label": "The fraterna and compagnia diverge in formation but converge at the barrier",
       "value": 17,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -5631,7 +5639,7 @@
       "group": "seed",
       "label": "The general-particular boundary is unverifiable and its leakage subsidises sailing",
       "value": 14,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -5640,7 +5648,7 @@
       "group": "seed",
       "label": "The growth-rate criterion is asymptotic and the horizon comparison cuts both ways",
       "value": 39,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -5649,7 +5657,7 @@
       "group": "seed",
       "label": "The heter iska restores the fixed return by evidentiary barrier",
       "value": 31,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -5658,7 +5666,7 @@
       "group": "seed",
       "label": "The hexagon is optimal only among neighbours",
       "value": 31,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -5667,7 +5675,7 @@
       "group": "seed",
       "label": "The hive models the corporation's emergent layer not the route by which it formed",
       "value": 33,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -5676,7 +5684,7 @@
       "group": "stub",
       "label": "The ie as entity-shielding",
       "value": 28,
-      "color": "#666666",
+      "color": "#5fb595",
       "shape": "dot"
     },
     {
@@ -5685,7 +5693,7 @@
       "group": "seed",
       "label": "The insolvent Company servant's estate followed him to his home chamber",
       "value": 17,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -5694,7 +5702,7 @@
       "group": "seed",
       "label": "The isqa is Lindy because captive not because robust",
       "value": 30,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -5703,7 +5711,7 @@
       "group": "seed",
       "label": "The isqa refuses the agent's shield",
       "value": 42,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -5712,7 +5720,7 @@
       "group": "seed",
       "label": "The isqa's bifurcation belongs to the Sasanian substrate question",
       "value": 15,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -5721,7 +5729,7 @@
       "group": "reference",
       "label": "The jajmani system has no archive",
       "value": 8,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -5730,7 +5738,7 @@
       "group": "reference",
       "label": "The joint Hindu family is a law-report institution",
       "value": 7,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -5739,7 +5747,7 @@
       "group": "seed",
       "label": "The laboratory tests the choice and the archive tests the pool",
       "value": 32,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -5748,7 +5756,7 @@
       "group": "seed",
       "label": "The land comanda gave way to the censal after 1348",
       "value": 11,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -5757,7 +5765,7 @@
       "group": "seed",
       "label": "The liability characteristics cannot express what Harris found",
       "value": 25,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -5766,7 +5774,7 @@
       "group": "seed",
       "label": "The liability principle was demoted from rule to maxim",
       "value": 12,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -5775,7 +5783,7 @@
       "group": "seed",
       "label": "The maritime Muslim channel can carry exposure but not the transmission test",
       "value": 32,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -5784,7 +5792,7 @@
       "group": "seed",
       "label": "The market selection literature is the project's nearest formal neighbour",
       "value": 31,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -5793,7 +5801,7 @@
       "group": "seed",
       "label": "The mita boundary separates two components not two points on a trajectory",
       "value": 41,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -5802,7 +5810,7 @@
       "group": "reference",
       "label": "The mita critiques establish five nulls and none is the estimand",
       "value": 20,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -5811,7 +5819,7 @@
       "group": "seed",
       "label": "The moratorium held because leaving the pool is not a one-period cost",
       "value": 18,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -5820,7 +5828,7 @@
       "group": "seed",
       "label": "The morphological matrix is dictated by the shape of the feature space",
       "value": 40,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -5829,7 +5837,7 @@
       "group": "seed",
       "label": "The mudaraba is revocable not locked in",
       "value": 21,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -5838,7 +5846,7 @@
       "group": "seed",
       "label": "The mujin's Buddhist name is not the rotating association's Buddhist descent",
       "value": 16,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -5847,7 +5855,7 @@
       "group": "seed",
       "label": "The mutual pole entered the library through the wrong census",
       "value": 11,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -5856,7 +5864,7 @@
       "group": "seed",
       "label": "The name rule sorts debtors and is not an early form of limited liability",
       "value": 21,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -5865,7 +5873,7 @@
       "group": "seed",
       "label": "The naties are a six-century Lindy institution",
       "value": 34,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -5874,7 +5882,7 @@
       "group": "seed",
       "label": "The notarial security clause is boilerplate and cannot carry a typology",
       "value": 20,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -5883,7 +5891,7 @@
       "group": "seed",
       "label": "The opgeld prices the peril without separating it from interest",
       "value": 5,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -5892,7 +5900,7 @@
       "group": "seed",
       "label": "The optimum does not identify the route that reached it",
       "value": 24,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -5901,7 +5909,7 @@
       "group": "seed",
       "label": "The ortoq is the discriminating instrument",
       "value": 45,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -5910,7 +5918,7 @@
       "group": "seed",
       "label": "The persistence coefficient fails even where the dynamics are ergodic",
       "value": 24,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -5919,7 +5927,7 @@
       "group": "seed",
       "label": "The persistence literature names non-ergodicity only in its geography branch",
       "value": 29,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -5928,7 +5936,7 @@
       "group": "seed",
       "label": "The proverbs of diversification state the rule and omit its conditions",
       "value": 28,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -5937,7 +5945,7 @@
       "group": "seed",
       "label": "The published critique never engages absorption",
       "value": 49,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -5946,7 +5954,7 @@
       "group": "seed",
       "label": "The qirad envelops the sea loan",
       "value": 24,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -5955,7 +5963,7 @@
       "group": "seed",
       "label": "The qirad's antecedents are Sasanian not Sogdian",
       "value": 38,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -5964,7 +5972,7 @@
       "group": "seed",
       "label": "The real cut is shielded-and-pooled versus unshielded",
       "value": 32,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -5973,7 +5981,7 @@
       "group": "seed",
       "label": "The record of non-survivors survives where failure was administered",
       "value": 46,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -5982,7 +5990,7 @@
       "group": "seed",
       "label": "The representative agent is the ergodicity assumption in costume",
       "value": 30,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -5991,7 +5999,7 @@
       "group": "seed",
       "label": "The sea loan is a contingent claim not a loan",
       "value": 34,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -6000,7 +6008,7 @@
       "group": "seed",
       "label": "The selective claim is falsifiable where the prescriptive claim is not",
       "value": 38,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -6009,7 +6017,7 @@
       "group": "reference",
       "label": "The smaller Geniza collections",
       "value": 8,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -6018,7 +6026,7 @@
       "group": "seed",
       "label": "The split is over whether the explanandum is a state or a trajectory",
       "value": 37,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -6027,7 +6035,7 @@
       "group": "seed",
       "label": "The stationarity presumption has four sources and only one is an adage",
       "value": 28,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -6036,7 +6044,7 @@
       "group": "seed",
       "label": "The survivor case should discriminate inside a single design",
       "value": 24,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -6045,7 +6053,7 @@
       "group": "seed",
       "label": "The sustainability criterion assumes the ergodicity it should be testing",
       "value": 16,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -6054,7 +6062,7 @@
       "group": "seed",
       "label": "The talha and the Zubusse are the same mechanism with opposite liability rules",
       "value": 18,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -6063,7 +6071,7 @@
       "group": "reference",
       "label": "The tasnif collections - subject classification over provenance",
       "value": 16,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -6072,7 +6080,7 @@
       "group": "seed",
       "label": "The theory predicts recurrence not independent origins",
       "value": 35,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -6081,7 +6089,7 @@
       "group": "reference",
       "label": "The three Kelly critiques establish different nulls",
       "value": 29,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -6090,7 +6098,7 @@
       "group": "seed",
       "label": "The three published critiques do not agree with each other",
       "value": 25,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -6099,7 +6107,7 @@
       "group": "seed",
       "label": "The time-average growth rate from cross-sections is a licensed space-for-time step",
       "value": 17,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -6108,7 +6116,7 @@
       "group": "seed",
       "label": "The tontine is pooling in form and dispersal in function",
       "value": 29,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -6117,7 +6125,7 @@
       "group": "seed",
       "label": "The tontine's chronology defeats the hazard-to-pricing staging",
       "value": 28,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -6126,7 +6134,7 @@
       "group": "seed",
       "label": "The unfalsifiability charge is really a scope-and-productivity charge",
       "value": 24,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -6135,7 +6143,7 @@
       "group": "seed",
       "label": "The utility mapping fails exactly where absorption begins",
       "value": 25,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -6144,7 +6152,7 @@
       "group": "seed",
       "label": "The waqf and the nación flamenca diverge only at legal personality",
       "value": 19,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -6153,7 +6161,7 @@
       "group": "seed",
       "label": "The waqf partition converts absence into refusal",
       "value": 25,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -6162,7 +6170,7 @@
       "group": "seed",
       "label": "The western family needs only plausible common descent not proven genealogy",
       "value": 37,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -6171,7 +6179,7 @@
       "group": "seed",
       "label": "The word ergodic carries four incompatible senses",
       "value": 43,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -6180,7 +6188,7 @@
       "group": "reference",
       "label": "Thjodskjalasafn Islands - Iceland",
       "value": 9,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -6189,7 +6197,7 @@
       "group": "seed",
       "label": "Three immune functions mark a pool that has become a person",
       "value": 27,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -6198,7 +6206,7 @@
       "group": "seed",
       "label": "Time-average optimization is a survivorship property not an intention",
       "value": 76,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -6207,7 +6215,7 @@
       "group": "seed",
       "label": "Time-average",
       "value": 48,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -6216,7 +6224,7 @@
       "group": "seed",
       "label": "Time-homogeneity not stationarity is what removes time",
       "value": 28,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -6234,7 +6242,7 @@
       "group": "stub",
       "label": "Toda's citation allegations must be checked before we cite Peters",
       "value": 22,
-      "color": "#666666",
+      "color": "#5fb595",
       "shape": "dot"
     },
     {
@@ -6243,7 +6251,7 @@
       "group": "seed",
       "label": "Toda's own example makes EE more falsifiable than expected utility",
       "value": 23,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -6252,7 +6260,7 @@
       "group": "reference",
       "label": "Tokyo Metropolitan Archives - the Edo town office and the shichibu tsumikin",
       "value": 10,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -6261,7 +6269,7 @@
       "group": "reference",
       "label": "Toyo Bunko and the Digital Silk Road - the expedition library not the finds",
       "value": 10,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -6270,7 +6278,7 @@
       "group": "reference",
       "label": "Toyonaka City - the Chokoji-mura documents",
       "value": 10,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -6279,7 +6287,7 @@
       "group": "seed",
       "label": "Transferable claims reconcile lock-in with member exit",
       "value": 35,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -6288,7 +6296,7 @@
       "group": "reference",
       "label": "Transkribus - managed HTR platform",
       "value": 20,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -6297,7 +6305,7 @@
       "group": "seed",
       "label": "Transmission versus independent recurrence is the load-bearing test",
       "value": 61,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -6306,7 +6314,7 @@
       "group": "reference",
       "label": "Tung Wah Coffin Home Archives - Hong Kong",
       "value": 11,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -6315,7 +6323,7 @@
       "group": "seed",
       "label": "Two blind model transcribers agree where both are wrong - agreement is not a reference",
       "value": 19,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -6324,7 +6332,7 @@
       "group": "reference",
       "label": "Typology and character coding literature",
       "value": 37,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -6333,7 +6341,7 @@
       "group": "seed",
       "label": "Under absorption pooling raises the probability of ruin to the power of the pool",
       "value": 64,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -6342,7 +6350,7 @@
       "group": "seed",
       "label": "Under absorption the time-average criterion is an ordering not a maximand",
       "value": 19,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -6351,7 +6359,7 @@
       "group": "seed",
       "label": "Under multiplicative dynamics the restoring force is an institutional achievement",
       "value": 22,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -6369,7 +6377,7 @@
       "group": "seed",
       "label": "Unilateral and bilateral commenda collapse on profit and separate on loss",
       "value": 28,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -6378,7 +6386,7 @@
       "group": "seed",
       "label": "Uyghur leases were written either as a fixed rent or as a crop share",
       "value": 17,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -6387,7 +6395,7 @@
       "group": "reference",
       "label": "VOC digital corpus - what is online and on what terms",
       "value": 43,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -6396,7 +6404,7 @@
       "group": "reference",
       "label": "VOCdata.nl - Pepping's finding list of VOC datasets and tools",
       "value": 3,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -6405,7 +6413,7 @@
       "group": "reference",
       "label": "Vakiflar Genel Mudurlugu Arsivi - Ankara",
       "value": 20,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -6432,7 +6440,7 @@
       "group": "seed",
       "label": "Viadro used one form of contract for each voyage whoever the investor was",
       "value": 16,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -6441,7 +6449,7 @@
       "group": "reference",
       "label": "Visby and the Gotland sea law",
       "value": 11,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -6450,7 +6458,7 @@
       "group": "seed",
       "label": "Voigtlander and Voth measured the relaxation time and reported a mixture",
       "value": 39,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -6459,7 +6467,7 @@
       "group": "seed",
       "label": "Warichi and general average spread the incidence of an irreversible loss",
       "value": 21,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -6468,7 +6476,7 @@
       "group": "seed",
       "label": "Warichi re-randomises after absorption rather than diversifying",
       "value": 26,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -6477,7 +6485,7 @@
       "group": "reference",
       "label": "Westfries Archief - the Hoorn and Enkhuizen chambers",
       "value": 10,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -6486,7 +6494,7 @@
       "group": "seed",
       "label": "Where a fixed claim is paid decides how its value comes home",
       "value": 11,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -6495,7 +6503,7 @@
       "group": "seed",
       "label": "Where ko rules name a bearer beyond the drawer's security it follows the drafting regime",
       "value": 21,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -6504,7 +6512,7 @@
       "group": "seed",
       "label": "Where the working partner bears the loss the venture stays on land",
       "value": 12,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -6513,7 +6521,7 @@
       "group": "seed",
       "label": "Which peril gets a clause is set by the tradition's doctrinal problem",
       "value": 23,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -6522,7 +6530,7 @@
       "group": "seed",
       "label": "Whiggish history of finance names the ascent narrative",
       "value": 29,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -6531,7 +6539,7 @@
       "group": "seed",
       "label": "Who answers for a ko member's default was drafted not given",
       "value": 24,
-      "color": "#e6ab02",
+      "color": "#1b9e77",
       "shape": "dot"
     },
     {
@@ -6540,7 +6548,7 @@
       "group": "reference",
       "label": "Yarkand legal documents - Arabic and Old Uyghur deeds under the Qarakhanids",
       "value": 15,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -6549,7 +6557,7 @@
       "group": "reference",
       "label": "Yui 1934 - the law of ko and who bears a member's default",
       "value": 17,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -6558,7 +6566,7 @@
       "group": "reference",
       "label": "Zeeuws Archief - the Zeeland chamber and the MCC",
       "value": 16,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -6567,7 +6575,7 @@
       "group": "reference",
       "label": "Zeutschel book-scanning range - the cradle decides not the camera",
       "value": 9,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -6576,7 +6584,7 @@
       "group": "reference",
       "label": "Zhang Chuanxi 1995 - the contract compilation behind the census's Chinese rows",
       "value": 21,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -6585,7 +6593,7 @@
       "group": "reference",
       "label": "Zigong salt contracts - shareholding in the wells",
       "value": 8,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -6594,7 +6602,7 @@
       "group": "stub",
       "label": "commenda",
       "value": 23,
-      "color": "#666666",
+      "color": "#5fb595",
       "shape": "dot"
     },
     {
@@ -6603,7 +6611,7 @@
       "group": "stub",
       "label": "isqa",
       "value": 27,
-      "color": "#666666",
+      "color": "#5fb595",
       "shape": "dot"
     },
     {
@@ -6612,7 +6620,7 @@
       "group": "stub",
       "label": "limited-liability",
       "value": 17,
-      "color": "#666666",
+      "color": "#5fb595",
       "shape": "dot"
     },
     {
@@ -6882,7 +6890,7 @@
       "group": "reference",
       "label": "tags",
       "value": 17,
-      "color": "#66a61e",
+      "color": "#cfc9be",
       "shape": "dot"
     },
     {
@@ -6891,8 +6899,11 @@
       "group": "database",
       "label": "organizational_forms",
       "value": 64,
-      "color": "#a6761d",
-      "shape": "database"
+      "color": "#2f2c28",
+      "shape": "database",
+      "font": {
+        "color": "#ffffff"
+      }
     },
     {
       "id": "loss_mitigation_forms",
@@ -6900,8 +6911,11 @@
       "group": "database",
       "label": "loss_mitigation_forms",
       "value": 86,
-      "color": "#a6761d",
-      "shape": "database"
+      "color": "#2f2c28",
+      "shape": "database",
+      "font": {
+        "color": "#ffffff"
+      }
     },
     {
       "id": "clearing_records",
@@ -6909,8 +6923,11 @@
       "group": "database",
       "label": "clearing_records",
       "value": 2,
-      "color": "#a6761d",
-      "shape": "database"
+      "color": "#2f2c28",
+      "shape": "database",
+      "font": {
+        "color": "#ffffff"
+      }
     }
   ],
   "edges": [
